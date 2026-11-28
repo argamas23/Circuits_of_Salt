@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cleaned Graph Visualization - Cytoscape</title>
+  <style>
+    button[aria-pressed="true"] { background: #315f9f; color: #fff; }
+  </style>
   <link rel="stylesheet" href="network_visualization.css" />
   <script src="lib/cytoscape-3.30.4/cytoscape.min.js"></script>
   <script src="lib/vis-9.1.2/vis-network.min.js"></script>
@@ -88,6 +91,8 @@
           <label class="toggle"><input id="show-edge-labels" type="checkbox" checked /> Edge names</label>
           <button id="layout-button" type="button">Run layout</button>
           <button id="focus-button" type="button">Salt</button>
+          <button id="salt-neighbours-button" type="button" aria-pressed="false">Salt + neighbours</button>
+          <button id="degree-neighbours-button" type="button" aria-pressed="false" title="Uses the degree values shown in node details for the complete graph">Degree 30+ + neighbours</button>
           <button id="reset-button" type="button">Reset view</button>
           <button id="export-button" type="button">Export PNG</button>
         </div>
@@ -282,6 +287,8 @@
         { selector: '.highlight', style: { 'border-width': 3, 'z-index': 20 } },
         { selector: 'edge.highlight', style: { 'width': 5, 'opacity': 1, 'z-index': 20 } },
         { selector: '.neighbor', style: { 'border-width': 3, 'z-index': 15 } },
+        { selector: 'node.presentation-focus', style: { 'font-weight': 'bold', 'border-width': 3, 'opacity': 1, 'text-opacity': 1, 'z-index': 20 } },
+        { selector: 'edge.presentation-focus', style: { 'width': 5, 'opacity': 1, 'text-opacity': 1, 'z-index': 20 } },
         {
           selector: 'node.paper-export',
           style: {
@@ -538,8 +545,40 @@
       document.getElementById('counts').textContent = viewLabel + visibleNodes + ' nodes, ' + visibleEdges + ' edges, weight ' + totalWeight.toFixed(1) + ' | ' + supportSummary;
     }
 
+    let presentationMode = null;
+
     function clearHighlight() {
-      cy.elements().removeClass('faded highlight neighbor');
+      presentationMode = null;
+      document.getElementById('salt-neighbours-button').setAttribute('aria-pressed', 'false');
+      document.getElementById('degree-neighbours-button').setAttribute('aria-pressed', 'false');
+      cy.elements().removeClass('faded highlight neighbor presentation-focus');
+    }
+
+    function showPresentation(mode) {
+      clearHighlight();
+      const visible = cy.elements().not('.hidden');
+      const seeds = visible.nodes().filter(function(node) {
+        return mode === 'salt' ? node.id() === 'salt' : node.data('degree') >= 30;
+      });
+      if (!seeds.length) return;
+      const nodes = seeds.union(seeds.connectedEdges().intersection(visible.edges()).connectedNodes());
+      const edges = visible.edges().filter(function(edge) {
+        return nodes.contains(edge.source()) && nodes.contains(edge.target());
+      });
+      const focus = nodes.union(edges);
+      cy.batch(function() {
+        visible.not(focus).addClass('faded');
+        focus.addClass('presentation-focus');
+        seeds.addClass('highlight');
+      });
+      presentationMode = mode;
+      document.getElementById(mode === 'salt' ? 'salt-neighbours-button' : 'degree-neighbours-button')
+        .setAttribute('aria-pressed', 'true');
+    }
+
+    function togglePresentation(mode) {
+      if (presentationMode === mode) clearHighlight();
+      else showPresentation(mode);
     }
 
     function applyFilters(fit) {
@@ -602,6 +641,7 @@
       });
 
       updateCounts();
+      if (presentationMode) showPresentation(presentationMode);
       if (fit) fitVisible();
     }
 
@@ -670,18 +710,21 @@
       const visible = cy.elements().not('.hidden');
       if (!visible.length) return;
       const positions = capturePositions(visible.nodes());
-      visible.addClass('paper-export');
+      const presentationExport = Boolean(presentationMode);
+      if (!presentationExport) visible.addClass('paper-export');
       const paperSelect = document.getElementById('paper-view');
-      const paperName = paperSelect.value === 'ALL' ? 'main-graph' : paperSelect.value.toLowerCase();
+      const paperName = presentationExport ? presentationMode + '-neighbours' : (paperSelect.value === 'ALL' ? 'main-graph' : paperSelect.value.toLowerCase());
       const coreName = document.getElementById('core-only').checked ? '-core' : '';
-      const overviewExport = paperSelect.value === 'ALL';
-      const tightExport = !overviewExport;
+      const overviewExport = !presentationExport && paperSelect.value === 'ALL';
+      const tightExport = !presentationExport && !overviewExport;
       if (overviewExport) visible.addClass('overview-export');
       let exportPadding = cy.collection();
       try {
-        clearHighlight();
-        await runExportLayout(visible);
-        fitVisible();
+        if (!presentationExport) {
+          clearHighlight();
+          await runExportLayout(visible);
+          fitVisible();
+        }
         await new Promise(function(resolve) {
           requestAnimationFrame(function() { requestAnimationFrame(resolve); });
         });
@@ -696,8 +739,10 @@
       } finally {
         exportPadding.remove();
         visible.removeClass('paper-export overview-export');
-        restorePositions(positions);
-        fitVisible();
+        if (!presentationExport) {
+          restorePositions(positions);
+          fitVisible();
+        }
       }
     }
 
@@ -871,6 +916,8 @@
     document.getElementById('reset-button').addEventListener('click', resetView);
     document.getElementById('layout-button').addEventListener('click', runLayout);
     document.getElementById('focus-button').addEventListener('click', showResearchFocus);
+    document.getElementById('salt-neighbours-button').addEventListener('click', function() { togglePresentation('salt'); });
+    document.getElementById('degree-neighbours-button').addEventListener('click', function() { togglePresentation('degree'); });
     document.getElementById('export-button').addEventListener('click', exportPng);
     document.getElementById('filter-type').addEventListener('change', function() { applyFilters(true); });
     document.getElementById('filter-relation').addEventListener('change', function() { applyFilters(true); });
