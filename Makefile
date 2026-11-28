@@ -24,6 +24,10 @@ run: check-book
 
 graph:
 	$(PYTHON) pipeline/rebuild_graph.py
+	$(PYTHON) pipeline/validate_evidence.py
+	$(PYTHON) pipeline/analyze_normalization.py
+	$(PYTHON) pipeline/analyze_network.py
+	$(PYTHON) pipeline/analyze_salt.py
 	$(PYTHON) pipeline/audit_salt_recall.py
 
 validation-auto:

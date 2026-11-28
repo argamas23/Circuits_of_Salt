@@ -7,7 +7,10 @@ import os
 import re
 import shutil
 from collections import defaultdict
+from html import escape
 from pathlib import Path
+
+from normalize_entities import CANONICAL_TYPES, COMMODITIES, normalize_edges, self_check as normalization_self_check
 
 from graph_rules import (
     BAD_COMMODITY_TERMS,
@@ -220,14 +223,37 @@ def mapped_legacy_relation(raw: str) -> str:
 
 
 def load_entity_types() -> dict[str, str]:
-    if not ENTITIES_PATH.exists():
-        return {}
-    with ENTITIES_PATH.open(encoding="utf-8") as f:
-        return {clean_entity(row["entity"]): row.get("type", "CONCEPT") for row in json.load(f)}
+    entity_types = {}
+    if ENTITIES_PATH.exists():
+        with ENTITIES_PATH.open(encoding="utf-8") as f:
+            entity_types.update({clean_entity(row["entity"]): row.get("type", "CONCEPT") for row in json.load(f)})
+    reference = Path(OUTPUT_DIR) / "normalization_reference_entity_types.csv"
+    if reference.exists():
+        # Renamed output labels must not erase the input types used by pre-normalization pruning.
+        with reference.open(newline="", encoding="utf-8") as f:
+            entity_types.update({row["Entity"]: row["Type"] for row in csv.DictReader(f)})
+    return entity_types
+
+
+def preserve_input_types(path: Path, node_types: dict[str, str]) -> None:
+    existing = {}
+    if path.exists():
+        with path.open(newline="", encoding="utf-8") as f:
+            existing = {row["Entity"]: row["Type"] for row in csv.DictReader(f)}
+    missing = sorted(node_types.keys() - existing.keys())
+    if missing:
+        needs_header = not path.exists()
+        with path.open("a", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            if needs_header:
+                writer.writerow(["Entity", "Type"])
+            writer.writerows((node, node_types[node]) for node in missing)
 
 
 def classify_entity(entity: str, entity_types: dict[str, str]) -> str:
     words = set(re.findall(r"[a-z]+", entity))
+    if entity in COMMODITIES:
+        return "COMMODITY"
     if ENTITY_TYPE_OVERRIDES.get(entity, ("",))[0] == "CONCEPT":
         return "CONCEPT"
     is_group = bool(
@@ -323,6 +349,22 @@ def classify_entity(entity: str, entity_types: dict[str, str]) -> str:
 
 
 def self_check() -> None:
+    from tempfile import TemporaryDirectory
+
+    with TemporaryDirectory() as directory:
+        reference = Path(directory) / "types.csv"
+        preserve_input_types(reference, {"old label": "LOCATION"})
+        preserve_input_types(reference, {"old label": "PERSON", "new label": "GROUP"})
+        with reference.open(newline="", encoding="utf-8") as f:
+            assert {row["Entity"]: row["Type"] for row in csv.DictReader(f)} == {"old label": "LOCATION", "new label": "GROUP"}
+        saved = reference.read_bytes()
+        preserve_input_types(reference, {"old label": "PERSON", "new label": "GROUP"})
+        assert reference.read_bytes() == saved
+    payload = [{"label": "salt\\water\n</script>"}]
+    fixture = '<script type="application/json" id="test-data">\n[]\n</script><!-- DATA_END -->'
+    rendered = replace_html_data(fixture, "test-data", payload)
+    embedded = rendered.split("\n", 1)[1].rsplit("\n", 1)[0]
+    assert json.loads(embedded) == payload and "</script>" not in embedded
     stale_types = {
         "supreme affairs of tibet": "LOCATION",
         "tibetan horsemen": "LOCATION",
@@ -371,10 +413,10 @@ def self_check() -> None:
 
 
 def replace_html_data(html: str, data_id: str, rows: list[dict]) -> str:
-    payload = json.dumps(rows, ensure_ascii=False)
+    payload = json.dumps(rows, ensure_ascii=False).replace("<", "\\u003c")
     return re.sub(
         rf'(<script type="application/json" id="{data_id}">)\s*\n.*?\n(</script><!-- [A-Z_]+_END -->)',
-        rf"\1\n{payload}\n\2",
+        lambda match: match[1] + "\n" + payload + "\n" + match[2],
         html,
         flags=re.S,
     )
@@ -455,6 +497,7 @@ def graph_stats(edge_rows: dict[tuple[str, str, str], dict]) -> tuple[dict[str, 
 
 def main() -> None:
     self_check()
+    normalization_self_check()
     entity_types = load_entity_types()
     edge_rows: dict[tuple[str, str, str], dict] = {}
     strict_review = []
@@ -498,7 +541,8 @@ def main() -> None:
                         key = (source, relation, target)
                         item = edge_rows.setdefault(
                             key,
-                            {"weight": 0.0, "confidence": 0.0, "books": set(), "evidence": set(), "raw": set()},
+                            {"weight": 0.0, "confidence": 0.0, "books": set(), "evidence": set(), "raw": set(),
+                             "raw_sources": set(), "raw_targets": set()},
                         )
                         try:
                             item["weight"] += float(row.get("Weight") or 1)
@@ -509,6 +553,8 @@ def main() -> None:
                         except ValueError:
                             pass
                         item["books"].add(book)
+                        item["raw_sources"].add(row.get("Source", ""))
+                        item["raw_targets"].add(row.get("Target", ""))
                         if row.get("Evidence"):
                             item["evidence"].add(row["Evidence"].strip())
                         if row.get("Relation"):
@@ -517,6 +563,7 @@ def main() -> None:
     degree, weighted = graph_stats(edge_rows)
     focus_component = reachable_from_focus(edge_rows)
     node_types = {node: classify_entity(node, entity_types) for node in degree}
+    preserve_input_types(Path(OUTPUT_DIR) / "normalization_reference_entity_types.csv", node_types)
     scoped_nodes = {
         node
         for (source, _, target), item in edge_rows.items()
@@ -537,6 +584,9 @@ def main() -> None:
         if key[0] not in trimmed_nodes and key[2] not in trimmed_nodes
     }
 
+    edge_rows = normalize_edges(edge_rows, lambda node: classify_entity(node, entity_types), Path(OUTPUT_DIR))
+    node_types = {node: CANONICAL_TYPES.get(node, classify_entity(node, entity_types)) for key in edge_rows for node in (key[0], key[2])}
+
     degree, weighted = graph_stats(edge_rows)
     focus_component = reachable_from_focus(edge_rows)
     component_size = component_sizes(edge_rows)
@@ -554,7 +604,7 @@ def main() -> None:
         size = 10 + math.sqrt(max(node_weight, 1)) * 3 + math.sqrt(max(node_degree, 1)) * 2
         if is_core:
             size = max(size, 22)
-        title = f"<strong>{node}</strong><br>Type: {node_type}<br>Circuit: {circuit}<br>Degree: {node_degree}<br>Weighted degree: {node_weight:.1f}"
+        title = f"<strong>{escape(node)}</strong><br>Type: {node_type}<br>Circuit: {circuit}<br>Degree: {node_degree}<br>Weighted degree: {node_weight:.1f}"
         if is_focus:
             title = title.replace("<br>Type:", "<br>Research focus<br>Type:")
         item = {
@@ -633,13 +683,18 @@ def main() -> None:
                 "score": round(score, 4),
                 "books": books,
                 "evidence": evidence,
+                "originals": item["originals"],
+                "rawSources": sorted(item["raw_sources"]),
+                "rawTargets": sorted(item["raw_targets"]),
                 "arrows": "to",
                 "font": {"size": 10, "align": "middle", "strokeWidth": 3, "strokeColor": "#ffffff"},
                 "title": (
-                    f"{source} -> {target}<br>Relation: {relation}<br>Support: {support_label}"
+                    f"{escape(source)} -> {escape(target)}<br>Relation: {relation}<br>Support: {support_label}"
                     f"<br>Circuit: {circuit}"
-                    f"<br>Score: {score:.2f}<br>Weight: {weight:.1f}<br>Confidence: {confidence:.2f}<br>Books: {', '.join(books)}"
-                    f"<br>Evidence: {'|'.join(evidence)}<br>Raw relations: {'|'.join(raw)}"
+                    f"<br>Score: {score:.2f}<br>Weight: {weight:.1f}<br>Confidence: {confidence:.2f}<br>Books: {escape(', '.join(books))}"
+                    f"<br>Evidence: {escape('|'.join(evidence))}<br>Raw relations: {escape('|'.join(raw))}"
+                    f"<br>Original source labels: {escape(' | '.join(sorted(item['raw_sources'])))}"
+                    f"<br>Original target labels: {escape(' | '.join(sorted(item['raw_targets'])))}"
                 ),
             }
         )
@@ -689,7 +744,7 @@ def main() -> None:
 
     with (Path(OUTPUT_DIR) / "cleaned_aggregated_edges.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["Source", "Target", "MappedRelation", "Circuit", "Weight", "Confidence", "Score", "RawRelations", "SourceType", "TargetType", "Books", "Evidence"])
+        writer.writerow(["Source", "Target", "MappedRelation", "Circuit", "Weight", "Confidence", "Score", "RawRelations", "SourceType", "TargetType", "Books", "Evidence", "OriginalEdges"])
         type_by_node = {node["id"]: node["type"] for node in nodes}
         for edge in edges:
             writer.writerow([
@@ -705,6 +760,7 @@ def main() -> None:
                 type_by_node.get(edge["to"], ""),
                 "|".join(edge["books"]),
                 "|".join(edge["evidence"]),
+                json.dumps(edge["originals"], ensure_ascii=False),
             ])
 
     with (Path(OUTPUT_DIR) / "strict_legacy_edge_review.csv").open("w", newline="", encoding="utf-8") as f:

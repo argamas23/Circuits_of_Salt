@@ -22,10 +22,14 @@ def main():
         rows.append({"removed": node, "degree": graph.degree(node),
                      "baseline_components": baseline, "components": components,
                      "increase": components - baseline,
-                     "plotted": graph.degree(node) >= 4})
+                     "plotted": (graph.degree(node) >= 4 and node not in {"tibetan salt", "indian salt"})
+                                or node in {"rice", "blankets"}})
     rows.sort(key=lambda row: (-row["increase"], -row["degree"], row["removed"]))
     plotted = [row for row in rows if row["plotted"]]
+    assert {"rice", "blankets"} <= {row["removed"] for row in plotted}
+    assert not {"tibetan salt", "indian salt"} & {row["removed"] for row in plotted}
     by_node = {row["removed"]: row for row in rows}
+    replacement_degrees = f"rice (degree {by_node['rice']['degree']}) and blankets (degree {by_node['blankets']['degree']})"
     for original in read_csv(DATA / "salt_analysis/salt_commodity_removal_comparison.csv"):
         if original["view"] == "validated" and original["present"] == "True":
             assert by_node[original["removed"]]["components"] == int(original["components"])
@@ -35,7 +39,6 @@ def main():
         component.remove_node(row["removed"])
         assert row["increase"] == nx.number_connected_components(component) - 1
     assert {"salt", "grain", "tea", "barley", "pashm", "wool"} <= {r["removed"] for r in plotted}
-    assert by_node["salt"]["increase"] == 16 and len(rows) == 146
 
     plt.rcParams.update({"font.family": "DejaVu Sans", "svg.fonttype": "none",
                          "pdf.fonttype": 42, "text.color": INK, "axes.labelcolor": INK})
@@ -44,10 +47,10 @@ def main():
     removal_panel(ax, plotted, baseline, "Commodity removal and network fragmentation")
     ax.set_title("Commodity removal and network fragmentation", loc="left",
                  fontsize=15, weight="bold", color=INK, pad=64)
-    ax.text(0, 1.085, f"{len(plotted)} commodity-labelled nodes with at least four distinct neighbours",
+    ax.text(0, 1.085, f"{len(plotted)} selected nodes; {replacement_degrees} included",
             transform=ax.transAxes, fontsize=10, color="#586570")
     fig.text(.24, .068, "Selection uses degree before removal, not the fragmentation result.", fontsize=9)
-    fig.text(.24, .046, "Each node is removed independently. Stored labels and salt variants remain separate.",
+    fig.text(.24, .046, "Independent removal after audited normalization; distinct salt varieties remain separate.",
              fontsize=8.5, color="#586570")
     save(fig, "commodity_removal_extended")
     with (OUT / "commodity_removal_all_nodes.csv").open("w", newline="") as handle:
@@ -55,15 +58,16 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
     caption = (
-        f"Expanded commodity-node removal comparison. All {len(plotted)} commodity-labelled nodes "
-        "with at least four distinct neighbours in the validated, undirected graph are shown. "
+        f"Expanded commodity-node removal comparison. The {len(plotted)} plotted commodity nodes "
+        "are selected at degree four or above in the validated, undirected graph, with "
+        f"{replacement_degrees} explicitly included to replace Tibetan salt and Indian salt in the display. "
+        "The omitted salt nodes remain in the graph and the complete results CSV. "
         "Selection uses degree in the original graph, independently of the removal result. "
         f"Bars show the change from {baseline} connected components after independently removing "
         "each node and its incident links. Rows are ordered by component increase, then by degree "
-        "and label. Salt yields an increase of 16 (141 to 157 components). Results for all 146 "
-        "commodity-labelled nodes are provided in commodity_removal_all_nodes.csv. Labels and "
-        "entity types are retained from the dataset; salt variants, animal labels and transport "
-        "terms remain distinct nodes. No entity merging or reclassification was performed. "
+        f"and label. Salt yields a change of {by_node['salt']['increase']:+d} ({baseline} to {by_node['salt']['components']} components). Results for all {len(rows)} "
+        "commodity-labelled nodes are provided in commodity_removal_all_nodes.csv. Labels use "
+        "audited alias consolidation and explicit commodity-list splitting. Distinct salt varieties remain separate. "
         "This measures fragmentation of the reconstructed relation graph, not observed "
         "historical disruption or relative trade volume.\n"
     )

@@ -1,0 +1,161 @@
+Alias,CanonicalEntities,Type,Action,Reason
+food grain,grain,COMMODITY,merge,Generic food cereal category; the Dolpo supply passage uses food grains without naming a different commodity
+food grains,grain,COMMODITY,merge,Generic food cereal category; retain named cereals such as barley and rice separately
+foodgrain,grain,COMMODITY,merge,Joined spelling of food grain
+foodgrains,grain,COMMODITY,merge,Joined plural spelling of food grain
+boats,boat,COMMODITY,merge,Singular and plural of the commodity class; original mentions retain individual boats
+clothes to wear,clothes,COMMODITY,merge,Purpose phrase adds no different commodity
+young yak,yak,COMMODITY,merge,Age is retained in the original mention rather than a separate commodity node
+young goats,goats,COMMODITY,merge,Age is retained in the original mention rather than a separate commodity node
+thousanns of mules,mules,COMMODITY,merge,OCR quantity phrase for mules; retain original quantity wording
+four camels from abdall,camels,COMMODITY,merge,Quantity and ownership qualify camels; retain both in the original assertion
+"10,000 maunds of wood annually",wood,COMMODITY,merge,Quantity and frequency qualify wood; retain both in the original assertion
+argol (yak-dung),yak-dung,COMMODITY,merge,CentralAsia Tibet Vol2 explicitly defines argol as yak-dung used for fuel
+argol,yak-dung,COMMODITY,merge,CentralAsia Tibet Vol2 explicitly defines argol as yak-dung used for fuel
+unrefined sugar (ghuv),unrefined sugar,COMMODITY,merge,Parenthesis supplies the local name of the same unrefined sugar
+tibetan wool in pongdzu,tibetan wool,COMMODITY,merge,Trading location qualifies Tibetan wool; do not invent a new geographic relation
+woollen goods,woolen goods,COMMODITY,merge,Orthographic variant; keep goods distinct from wool fibre
+dairy products,dairy produce,COMMODITY,merge,Produce and products name the same generic dairy commodity class
+tea plantations,tea plantation,LOCATION,merge,Singular and plural of plantation class; not an alias of the tea commodity
+tea plantation,tea plantation,LOCATION,keep,Production site is distinct from the tea commodity
+bengin tea-plantation,bengin tea-plantation,LOCATION,keep,The Gazetteer describes a named plantation and its employment; it is a site rather than tea
+big salt lake of ayag-kum-kiill,big salt lake of ayag-kum-kiill,LOCATION,keep,Explicitly named lake is a place rather than the salt commodity
+punjab salt mines,punjab salt mines,LOCATION,keep,Region-qualified extraction sites are distinct from salt
+salt market,salt market,LOCATION,keep,Marketplace is distinct from the salt commodity
+salt production,salt production,CONCEPT,keep,Production activity is distinct from the commodity produced
+distribution of salt,distribution of salt,CONCEPT,keep,Distribution activity is distinct from the commodity distributed
+salt mining in the punjab,salt mining in the punjab,CONCEPT,keep,Mining activity is distinct from the mined commodity
+tsakalho salt taxes,tsakalho salt taxes,CONCEPT,keep,Fiscal levy is distinct from the salt commodity
+walnut oil revenue,walnut oil revenue,CONCEPT,keep,Revenue is distinct from the commodity oil
+duties on goods imported and expo.rtoa,duties on goods imported and expo.rtoa,CONCEPT,keep,Fiscal duty is distinct from goods; retain unresolved OCR wording
+movements of goods from namche bazar across the nangpa la to kyabrak,movements of goods from namche bazar across the nangpa la to kyabrak,CONCEPT,keep,Movement is an activity rather than a commodity; keep the span for source review
+british capital,british capital,CONCEPT,keep,Financial capital is distinct from a physical commodity
+availability of a reasonable amount of cash,availability of a reasonable amount of cash,CONCEPT,keep,Availability is an economic condition rather than a commodity identity
+kashmiri goat,kashmiri goat,COMMODITY,keep,Animal breed is a commodity rather than a location
+kashmiri shawl,kashmiri shawl,COMMODITY,keep,Manufactured product is distinct from Kashmir as a place
+tibetan buddhists,tibetan buddhists,GROUP,keep,Religious population is distinct from a location
+ladakhi buddhists,ladakhi buddhists,GROUP,keep,Religious population is distinct from a location
+nepalis,nepalis,GROUP,keep,Demonym denotes people rather than Nepal as a place
+foresters,foresters,GROUP,keep,Forestry workers are distinct from forests as places
+chinese rulers of tibet,chinese rulers of tibet,GROUP,keep,Rulers denote actors rather than the territory governed
+salt lake,salt lakes,LOCATION,merge,Singular and plural of salt lake class; not an alias of salt
+salt mines,salt mines,LOCATION,keep,Extraction sites are distinct from the salt commodity
+salt pans,salt pans,LOCATION,keep,Extraction sites are distinct from the salt commodity
+salt quarries,salt quarries,LOCATION,keep,Extraction sites are distinct from the salt commodity
+labor market,labour market,CONCEPT,merge,American and British spelling of the same concept
+land-revenue,land revenue,CONCEPT,merge,Hyphenation variant of land revenue
+the land revenue,land revenue,CONCEPT,merge,Article variant of the same fiscal concept
+in leh,leh,LOCATION,merge,Stray preposition before a named place
+tukche,tukuche,LOCATION,merge,Spelling variant of the named Thakali settlement in the Nepal sources
+thakali village oftukche,tukuche,LOCATION,merge,OCR-joined place description names the same Tukche settlement
+the ughen-daria,ughen-daria,LOCATION,merge,Article before the same named river
+the yarkand-daria,yarkand-daria,LOCATION,merge,Article before the same named river
+the river tarim,tarim river,LOCATION,merge,Word-order variant of the named Tarim River
+the western himalayas,western himalayas,LOCATION,merge,Article before the same named region
+the west himalayas,western himalayas,LOCATION,merge,West and western describe the same named Himalayan region here
+the kashmir state,kashmir state,LOCATION,merge,Article before the named historical state; do not collapse state and broader region
+the town of osh,osh,LOCATION,merge,Place-class description of named Osh
+the district of osh,osh district,LOCATION,merge,Remove article; preserve district versus town distinction
+yanghi-ko11,yanghi-koll,LOCATION,merge,Digit-one OCR substitution for lowercase l in the same named place
+trail1,traill,PERSON,merge,Digit-one OCR substitution in the name of Commissioner Traill; British Garhwal identifies his office
+m. petrovsky,consul petrovsky,PERSON,merge,CentralAsia Tibet Vol1 identifies Nicolai Fedorovitch Petrovsky as the consul-general
+macartney,mr. macartney,PERSON,merge,CentralAsia Tibet Vol1 identifies George Macartney as the same British agent at Kashgar
+bhotiya,bhotias,GROUP,merge,Spelling and singular class-label variant; preserve geographically qualified Bhotia groups
+bhotiyas,bhotias,GROUP,merge,Spelling variant of the Bhotia group label
+bhotiyae,bhotias,GROUP,merge,OCR ending of Bhotiya in Himalayan Gazetteer; preserve original form
+hhotias,bhotias,GROUP,merge,OCR initial-letter substitution in the Bhotia group label
+the bhotiyas,bhotias,GROUP,merge,Article and spelling variant of the Bhotia group label
+bhotiya villages,bhotia villages,LOCATION,merge,Spelling variant of Bhotia village class; not the Bhotia people node
+gorkhas,gurkhas,GROUP,merge,Orthographic variant of the generic Gurkha group; named dynasties remain separate
+gurkhalis,gurkhas,GROUP,merge,Alternative Gurkha group label in the British Garhwal conquest passages
+sherpa,sherpas,GROUP,merge,Singular class-label and plural ethnic-group form; scoped Sherpa groups remain separate
+nepali traders,nepalese traders,GROUP,merge,Nepali and Nepalese are interchangeable geographic adjectives for this trader class
+sherpa merchants,sherpa traders,GROUP,merge,Merchant and trader class labels with identical Sherpa scope; no claim of individual identity
+thakali merchants,thakali traders,GROUP,merge,Merchant and trader class labels with identical Thakali scope
+khumbu merchants,khumbu traders,GROUP,merge,Merchant and trader class labels with identical Khumbu scope
+mugu bhotias,bhotias of mugu,GROUP,merge,Word-order variant of Bhotias explicitly scoped to Mugu
+the british,british,GROUP,merge,Article before the named collective group
+the tibetans,tibetans,GROUP,merge,Article before the same named ethnic group class
+lopmen,lop-men,GROUP,merge,Hyphenation variant of the inhabitants of Lop; distinct from the place
+the british government,british government,GROUP,merge,Article before the same named institution
+nepal government,government of nepal,GROUP,merge,Word-order variant of the same named national institution
+the himalayan hill states' regional council,himalayan hill states' regional council,GROUP,merge,Article before the same named council; Unicode apostrophes normalize uniformly
+the chang-pa tribe,chang-pa,GROUP,merge,Tribe descriptor explicitly names Chang-pa; do not merge all Tibetan pastoralist groups
+traders of the kamali zone,traders of the karnali zone,GROUP,merge,OCR rn-to-m substitution in Karnali in the same Nepal source section
+village-communities,village-community,GROUP,merge,Singular and plural of the same community class; individual village names remain separate
+cossack,cossacks,GROUP,merge,Singular and plural of the same actor class; Buriat Cossacks remain separate
+the cossacks,cossacks,GROUP,merge,Article variant of the same actor class
+grain,grain,COMMODITY,keep,Generic cereal category; named cereals remain separate to preserve granularity
+barley,barley,COMMODITY,keep,Named cereal subtype is not an alias of generic grain
+oats,oats,COMMODITY,keep,Cereal commodity is distinct from goats despite similar spelling
+goats,goats,COMMODITY,keep,Animal commodity is distinct from oats despite similar spelling
+rice,rice,COMMODITY,keep,Named cereal subtype is not an alias of generic grain
+corn,corn,COMMODITY,keep,Named cereal subtype; maize is its synonym
+maize,corn,COMMODITY,merge,Maize and corn name the same cereal commodity
+raw wool,raw wool,COMMODITY,keep,Explicit processing state; do not silently pool with every wool product
+coarse wool,coarse wool,COMMODITY,keep,Explicit grade retained at the current subtype scale
+fresh meat,fresh meat,COMMODITY,keep,Explicit product state retained; not a spelling alias
+best-quality pashm,best-quality pashm,COMMODITY,keep,Explicit quality grade retained; original source passage requires review before pooling grades
+cotton clothes,cotton clothes,COMMODITY,keep,Clothing is a manufactured product distinct from cotton cloth fabric
+cotton cloth,cotton cloth,COMMODITY,keep,Fabric is distinct from manufactured cotton clothes
+woolen blankets,woolen blankets,COMMODITY,keep,Material-specific blanket subtype retained
+unrefined sugar,unrefined sugar,COMMODITY,keep,Explicit refining state distinct from generic sugar
+sugar candy,sugar candy,COMMODITY,keep,Manufactured product distinct from sugar as a raw commodity
+tibetan salt,tibetan salt,COMMODITY,keep,The Nepal source explicitly contrasts Tibetan and Indian salt markets and prices
+indian salt,indian salt,COMMODITY,keep,The Nepal source explicitly contrasts Tibetan and Indian salt markets and prices
+rock salt,rock salt,COMMODITY,keep,Explicit salt form retained; pooled-salt sensitivity tests the broader commodity scale
+himalayan salt,himalayan salt,COMMODITY,keep,Origin-qualified salt subtype retained; pooled-salt sensitivity tests aggregation
+refined salt,refined salt,COMMODITY,keep,Explicit refining state retained; pooled-salt sensitivity tests aggregation
+wild camel,wild camel,COMMODITY,keep,Wild population is distinct from domestic caravan camels
+chang-luk sheep,chang-luk sheep,COMMODITY,keep,Named animal breed is not a spelling alias of all sheep
+pack-horses,pack-horses,COMMODITY,keep,Explicit transport-role subtype retained
+commission,commission,GROUP,keep,A commission is an institution rather than the individual commissioner
+commissioner,commissioner,GROUP,review,Office title requires source and jurisdiction; not an alias of a commission
+miners,miners,GROUP,keep,Mining workers are distinct from mines despite similar spelling
+mines,mines,LOCATION,keep,Extraction sites are distinct from miners despite similar spelling
+highlanders,highlanders,GROUP,keep,People are distinct from the highlands they inhabit
+highlands,highlands,LOCATION,keep,Geographic class is distinct from its inhabitants
+estate,estate,LOCATION,keep,Property holding is distinct from a political state
+state,state,LOCATION,review,An unspecified political state needs identification; not an alias of an estate
+tarali traders,tarali traders,GROUP,keep,Tarali and Thakali designate different scoped groups; do not merge on spelling similarity
+thakali traders,thakali traders,GROUP,keep,Thakali and Tarali designate different scoped groups
+dolpo villagers,dolpo villagers,GROUP,keep,Residents are distinct from Dolpo villages as places
+dolpo villages,dolpo villages,LOCATION,keep,Places are distinct from their residents
+tarangpur villagers,tarangpur villagers,GROUP,keep,Residents are distinct from the named village
+tarangpur village,tarangpur village,LOCATION,keep,The village is distinct from its residents
+trans-himalayan trade,trans-himalayan trade,CONCEPT,keep,Trading activity is distinct from the traders who conduct it
+trans-himalayan traders,trans-himalayan traders,GROUP,keep,Actors are distinct from the activity of trans-Himalayan trade
+river,river,LOCATION,review,Generic referents can identify different rivers in different sources
+the river,the river,LOCATION,review,Resolve the actual named river from source context instead of merging all rivers
+lake,lake,LOCATION,review,Generic referents can identify different lakes in different sources
+the lake,the lake,LOCATION,review,Resolve the actual named lake from source context instead of merging all lakes
+the lakes,the lakes,LOCATION,review,Plural generic referent requires source-specific identification
+government,government,GROUP,review,Unqualified governments may represent different states and periods
+the government,the government,GROUP,review,Resolve the named institution and period from source context
+lama,lama,PERSON,review,An unqualified title does not identify a unique person
+the lama,the lama,PERSON,review,An unqualified title does not identify a unique person
+lamas,lamas,GROUP,review,Plural clergy class is distinct from an unidentified individual lama
+raja,raja,PERSON,review,Unqualified title can identify different rulers and periods
+the raja,the raja,GROUP,review,Unqualified title needs a named ruler and period before consolidation
+men,men,GROUP,review,Unqualified actor group needs source-specific scope
+the men,the men,GROUP,review,Unqualified actor group needs source-specific scope
+bank,bank,CONCEPT,review,Could be a river bank or an institution; source-specific interpretation required
+the bank,the bank,CONCEPT,review,Could be a river bank or an institution; source-specific interpretation required
+party,party,CONCEPT,review,Unqualified parties can represent different actor groups
+the party,the party,CONCEPT,review,Unqualified parties can represent different actor groups
+hill state,hill state,LOCATION,review,An unnamed state is not necessarily the same entity as other hill states
+hill states,hill states,LOCATION,review,Plural political class is not the identity of an unnamed individual state
+the hill state,the hill state,LOCATION,review,Resolve the named state and period from source context
+lop-nor,lop-nor,LOCATION,review,The name can refer to the lake or surrounding region; review the relation context
+lop-nor lake,lop-nor lake,LOCATION,review,Resolve lake versus regional use of Lop-nor before merging
+tarim,tarim,CONCEPT,review,The name can refer to the river or wider basin; preserve explicit basin labels
+tarim basin,tarim basin,LOCATION,keep,Named drainage basin is distinct from the river itself
+nakkchu,nakkchu,CONCEPT,review,Settlement and provincial usages require source-specific identification
+nakkchu province,nakkchu province,LOCATION,keep,Province is a distinct administrative scale from an unqualified settlement
+people of dolpo,people of dolpo,GROUP,review,Residents and trader or ethnic subgroups are overlapping rather than identical populations
+dolpo traders,dolpo traders,GROUP,keep,Trader subset is distinct from all residents of Dolpo
+humlis,humlis,GROUP,review,Check resident versus ethnic and upper-valley scope before merging with Humla people
+humla people,humla people,GROUP,review,The evidence specifically discusses upper Humla; scope is not established by the generic label
+champas,champas,GROUP,review,Possible Chang-pa variant in Rupshu; verify the source-specific ethnic scope before merging
+drogpa,drogpa,GROUP,review,Pastoralist ethnonyms can have broader scope than Chang-pa; spelling similarity alone is insufficient
+drokpas,drokpas,GROUP,review,Pastoralist ethnonyms can have broader scope than Chang-pa; spelling similarity alone is insufficient

@@ -164,8 +164,8 @@ def main():
     subgraph = graph.subgraph(selected).copy()
     comparisons = [r for r in read_csv(inputs[1]) if r["view"] == "validated" and r["present"] == "True"]
     comparisons.sort(key=lambda r: (-(int(r["components"]) - baseline), r["removed"]))
-    assert baseline == 141 and graph.degree("salt") == 44
-    assert len(subgraph) == 45 and subgraph.number_of_edges() == 56
+    neighbour_count = graph.degree("salt")
+    assert len(subgraph) == neighbour_count + 1
     for row in comparisons:
         remaining = graph.copy()
         remaining.remove_node(row["removed"])
@@ -177,22 +177,22 @@ def main():
     removal_panel(fig.add_axes([.74, .52, .225, .32]), comparisons, baseline)
     overview_panel(fig.add_axes([.71, .19, .27, .23]), graph, subgraph, positions, compact=True)
     legend(fig, y=.105)
-    fig.text(.05, .075, "A: induced subgraph of salt + all 44 immediate neighbours; dashed lines connect neighbours.", fontsize=9)
+    fig.text(.05, .075, f"A: induced subgraph of salt + all {neighbour_count} immediate neighbours; dashed lines connect neighbours.", fontsize=9)
     fig.text(.05, .052, "B: independent removal of one commodity at a time. Inset: all validated nodes and links; blue = salt's neighbours.", fontsize=9)
-    fig.text(.05, .029, "Source-derived, undirected relation graph; layout is non-geographical. Stored labels and entity types are retained.", fontsize=9, color="#586570")
+    fig.text(.05, .029, "Source-derived, undirected relation graph with audited entity normalization; layout is non-geographical.", fontsize=9, color="#586570")
     save(fig, "salt_abstract_composite")
 
     fig = plt.figure(figsize=(12, 10))
     salt_panel(fig.add_axes([.025, .19, .95, .68]), graph, subgraph)
     legend(fig, y=.08)
-    fig.text(.055, .055, "Selection: salt and all 44 immediate neighbours; all 56 links among selected nodes retained.", fontsize=9)
-    fig.text(.055, .032, "Dashed lines: neighbour-to-neighbour links. Stored types and labels retained; layout is non-geographical.", fontsize=9)
+    fig.text(.055, .055, f"Selection: salt and all {neighbour_count} immediate neighbours; all {subgraph.number_of_edges()} links among selected nodes retained.", fontsize=9)
+    fig.text(.055, .032, "Dashed lines: neighbour-to-neighbour links. Audited entity normalization; layout is non-geographical.", fontsize=9)
     save(fig, "salt_neighbourhood")
 
     fig, ax = plt.subplots(figsize=(8, 5.5))
     fig.subplots_adjust(left=.16, right=.9, top=.76, bottom=.2)
     removal_panel(ax, comparisons, baseline, "Commodity removal and network fragmentation")
-    fig.text(.16, .045, "Each commodity is removed independently from the same validated graph.", fontsize=9, color="#586570")
+    fig.text(.16, .045, "Each node is removed independently; distinct salt varieties remain separate.", fontsize=9, color="#586570")
     save(fig, "commodity_removal")
 
     fig, ax = plt.subplots(figsize=(12, 9))
@@ -200,7 +200,7 @@ def main():
     overview_panel(ax, graph, subgraph, positions)
     fig.text(.04, .915, f"{len(graph):,} nodes · {graph.number_of_edges():,} undirected links · {baseline} components", fontsize=11)
     fig.legend(handles=[Patch(color=GOLD, label="Salt / neighbourhood links"),
-                        Patch(color="#315f78", label="Salt's 44 neighbours"),
+                        Patch(color="#315f78", label=f"Salt's {neighbour_count} neighbours"),
                         Patch(color="#bcc5cd", label="Other nodes and links")],
                loc="lower center", bbox_to_anchor=(.5, .08), ncol=3, frameon=False)
     fig.text(.04, .055, "All components retained. Each component is laid out separately and packed for display; spacing is not a measured distance.", fontsize=9)
@@ -220,15 +220,17 @@ def main():
             writer.writerow([row["removed"], baseline, row["components"], int(row["components"]) - baseline])
     caption = (
         "Figure 1. Salt's connective position in the reconstructed Himalayan relation network. "
-        "(A) Node-induced subgraph containing salt and all 44 immediate neighbours in the validated graph "
-        "(45 nodes, 56 undirected links). All links among selected nodes are retained; dashed links connect "
+        f"(A) Node-induced subgraph containing salt and all {neighbour_count} immediate neighbours in the validated graph "
+        f"({len(subgraph)} nodes, {subgraph.number_of_edges()} undirected links). All links among selected nodes are retained; dashed links connect "
         "neighbours to one another. Colour and shape indicate stored entity type; gold highlights salt. "
-        "Labels and types are reproduced from the existing dataset without editorial correction. "
+        "Labels use the pipeline's audited entity normalization. "
         "(B) Increase in connected components after independent removal of selected commodity nodes "
-        "from the full validated graph (baseline: 141 components). Salt: +16; grain: +5; tea: +4; "
-        "barley and pashm: +1 each; wool: 0. The inset retains all 1,171 nodes and 1,184 links, "
+        f"from the full validated graph (baseline: {baseline} components). "
+        + "; ".join(f"{r['removed']}: {int(r['components']) - baseline:+d}" for r in comparisons) + ". "
+        f"The inset retains all {len(graph):,} nodes and {graph.number_of_edges():,} links, "
         "highlighting salt and its immediate neighbours. Components are laid out separately for display. "
         "The graph uses the existing analysis's undirected aggregation of source-derived relations. "
+        "Salt denotes the generic salt node; distinct salt varieties remain separate. Pooled-salt results are reported in the normalization sensitivity analysis. "
         "Links do not necessarily represent physical trade routes, and positions are non-geographical. "
         "Node removal measures structural sensitivity of this reconstructed graph, not observed historical disruption.\n"
     )

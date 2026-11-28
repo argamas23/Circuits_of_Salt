@@ -1,17 +1,5 @@
 [
   {
-    "entity": "10,000 maunds of wood annually",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "260 young goats",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "28 pathi of salt and r50 in cash",
     "type": "COMMODITY",
     "circuit": "Salt anchor",
@@ -30,7 +18,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "a young yak",
+    "entity": "a few other commodities",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -153,7 +141,7 @@
     "entity": "all the land in the state",
     "type": "LOCATION",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "all trade leaving tingri for lhasa",
@@ -171,7 +159,7 @@
     "entity": "almora merchants",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "amdo",
@@ -216,12 +204,6 @@
     "confidence": 0.8
   },
   {
-    "entity": "argol (yak-dung)",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "arka-tagh",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -243,7 +225,7 @@
     "entity": "askot",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "assam",
@@ -283,8 +265,8 @@
   },
   {
     "entity": "availability of a reasonable amount of cash",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
+    "type": "CONCEPT",
+    "circuit": "Conceptual context",
     "confidence": 1.0
   },
   {
@@ -333,7 +315,7 @@
     "entity": "banjbagar",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "bank",
@@ -366,25 +348,13 @@
     "confidence": 1.0
   },
   {
-    "entity": "barley, buckwheat and oats",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "barley, wooden wares and other basic necessities",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "bash-koll",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
   },
   {
-    "entity": "baskets to the owner’s house",
+    "entity": "baskets to the owner's house",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
@@ -408,7 +378,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "beds, warm clothes, and provisions",
+    "entity": "beds",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -439,7 +409,7 @@
   },
   {
     "entity": "bengin tea-plantation",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Commodity circuits",
     "confidence": 0.8
   },
@@ -453,7 +423,7 @@
     "entity": "bethus",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "bhabar",
@@ -582,30 +552,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "bhotiya",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "bhotiya villages",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "bhotiyae",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "bhotiyas",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "bhuksas",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -619,7 +565,7 @@
   },
   {
     "entity": "big salt lake of ayag-kum-kiill",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
@@ -649,15 +595,15 @@
   },
   {
     "entity": "blankets",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
     "entity": "blue chinese cloth",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "boat",
@@ -697,7 +643,7 @@
   },
   {
     "entity": "british capital",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 0.8
   },
@@ -742,6 +688,12 @@
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 0.8
+  },
+  {
+    "entity": "buckwheat",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "buckwheat, turnips, or other vegetables",
@@ -825,12 +777,6 @@
     "entity": "byins",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
-  },
-  {
-    "entity": "camel",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -954,6 +900,12 @@
     "confidence": 1.0
   },
   {
+    "entity": "cattle",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "cavalry force",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -1005,7 +957,7 @@
     "entity": "champas",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "chandrpur",
@@ -1035,7 +987,7 @@
     "entity": "chang-pa goats",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "chang-thang sheep's wool",
@@ -1191,17 +1143,23 @@
     "entity": "chinese government",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "chinese officials",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
+  },
+  {
+    "entity": "chinese porcelain cups",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "chinese rulers of tibet",
-    "type": "LOCATION",
+    "type": "GROUP",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -1261,8 +1219,8 @@
   },
   {
     "entity": "cigarettes",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -1290,25 +1248,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "cloth, chinese porcelain cups, and knives",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "cloth, cigarettes, sugar and a few other commodities",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "clothes",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "clothes to wear",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -1410,9 +1350,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "cossack",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "entity": "corn",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -1422,7 +1362,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "cotton cloth, shoes, tea, oil, soap, cigarettes and various household goods",
+    "entity": "cotton cloth",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -1443,7 +1383,7 @@
     "entity": "country",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "court of nepal",
@@ -1530,15 +1470,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "dairy produce and meat",
+    "entity": "dairy produce",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "dairy products",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
     "confidence": 1.0
   },
   {
@@ -1681,7 +1615,7 @@
   },
   {
     "entity": "distribution of salt",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Salt anchor",
     "confidence": 0.8
   },
@@ -1755,7 +1689,7 @@
     "entity": "dolpo desa",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "dolpo district",
@@ -1869,7 +1803,7 @@
     "entity": "drokpas at pongdzu",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "dunes",
@@ -1879,8 +1813,8 @@
   },
   {
     "entity": "duties on goods imported and expo.rtoa",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
+    "type": "CONCEPT",
+    "circuit": "Conceptual context",
     "confidence": 0.8
   },
   {
@@ -2106,12 +2040,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "food grains",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "food in boxes and sacks",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -2122,12 +2050,6 @@
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
-  },
-  {
-    "entity": "foodgrains",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
   },
   {
     "entity": "foot of the snows",
@@ -2185,8 +2107,8 @@
   },
   {
     "entity": "foresters",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 0.8
   },
   {
@@ -2200,18 +2122,6 @@
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 0.8
-  },
-  {
-    "entity": "four camels from abdall",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "four horses",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
   },
   {
     "entity": "four orongo antelopes",
@@ -2257,8 +2167,8 @@
   },
   {
     "entity": "fuel",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -2271,7 +2181,7 @@
     "entity": "gamsali",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "gangee forest division",
@@ -2307,7 +2217,7 @@
     "entity": "garhwal and china",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "garhwal bhhbar",
@@ -2430,12 +2340,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "gorkhas",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "gova",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -2475,7 +2379,7 @@
     "entity": "government personnel",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "governor of nakk-chu",
@@ -2485,12 +2389,6 @@
   },
   {
     "entity": "grain",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "grain and cloth",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -2511,12 +2409,6 @@
     "entity": "grain-salt-rice circuit",
     "type": "CONCEPT",
     "circuit": "Salt anchor",
-    "confidence": 1.0
-  },
-  {
-    "entity": "grains",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -2580,16 +2472,10 @@
     "confidence": 1.0
   },
   {
-    "entity": "gurkhalis",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "gurkhas",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "gurkhas of nepal",
@@ -2676,12 +2562,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "hhotias",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
     "entity": "high caste groups from the plains",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -2695,14 +2575,14 @@
   },
   {
     "entity": "highlanders",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
     "entity": "highlands",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -2715,7 +2595,7 @@
     "entity": "hill states",
     "type": "LOCATION",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "hill-men",
@@ -2743,12 +2623,6 @@
   },
   {
     "entity": "himalayan hill states' regional council",
-    "type": "GROUP",
-    "circuit": "Political economy",
-    "confidence": 0.8
-  },
-  {
-    "entity": "himalayan hill states’ regional council",
     "type": "GROUP",
     "circuit": "Political economy",
     "confidence": 0.8
@@ -2820,16 +2694,16 @@
     "confidence": 1.0
   },
   {
+    "entity": "home-brewed beer",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "honey and milk products",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 0.8
-  },
-  {
-    "entity": "horse",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
   },
   {
     "entity": "horses",
@@ -2871,7 +2745,7 @@
     "entity": "hundred and eighteenth from the founder of the dynasty",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "huniya",
@@ -2901,7 +2775,7 @@
     "entity": "ihli river",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "illveh-chimen",
@@ -2943,12 +2817,6 @@
     "entity": "in cash and kind",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "in leh",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
     "confidence": 0.8
   },
   {
@@ -3255,7 +3123,7 @@
     "entity": "karan traders",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "karaul",
@@ -3295,14 +3163,14 @@
   },
   {
     "entity": "kashmiri goat",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 0.8
   },
   {
     "entity": "kashmiri shawl",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -3315,7 +3183,7 @@
     "entity": "kashmiri subjects",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "kashmiris",
@@ -3438,12 +3306,6 @@
     "confidence": 0.8
   },
   {
-    "entity": "khumbu merchants",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "khumbu sherpas",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -3453,7 +3315,7 @@
     "entity": "khumbu traders",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "khumjung",
@@ -3471,7 +3333,7 @@
     "entity": "khunigadh valley",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "king of ladakh",
@@ -3532,6 +3394,12 @@
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 0.8
+  },
+  {
+    "entity": "knives",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "kohala-srinagar cart-road",
@@ -3603,7 +3471,7 @@
     "entity": "kumaon and the neighbouring provinces",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "kurban",
@@ -3666,12 +3534,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "labor market",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "labour",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -3679,7 +3541,7 @@
   },
   {
     "entity": "labour market",
-    "type": "LOCATION",
+    "type": "CONCEPT",
     "circuit": "Route/place circuits",
     "confidence": 1.0
   },
@@ -3697,8 +3559,8 @@
   },
   {
     "entity": "ladakhi buddhists",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 0.8
   },
   {
@@ -3753,7 +3615,7 @@
     "entity": "lamas",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "land",
@@ -3771,6 +3633,12 @@
     "entity": "land ownership",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
+    "confidence": 1.0
+  },
+  {
+    "entity": "land revenue",
+    "type": "CONCEPT",
+    "circuit": "Political economy",
     "confidence": 1.0
   },
   {
@@ -3795,12 +3663,6 @@
     "entity": "land, cattle or ahle to collect leaves from a forest",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "land-revenue",
-    "type": "CONCEPT",
-    "circuit": "Political economy",
     "confidence": 1.0
   },
   {
@@ -3831,7 +3693,7 @@
     "entity": "lau-lan",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "ledges and gravel tongues",
@@ -3906,12 +3768,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "livestock and fuel",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "lo",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -3933,7 +3789,7 @@
     "entity": "local population",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "local salt-trade",
@@ -4002,12 +3858,6 @@
     "confidence": 0.8
   },
   {
-    "entity": "lopmen",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
     "entity": "lord curzon",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -4044,19 +3894,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "m. petrovsky",
-    "type": "PERSON",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "ma bufang",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "macartney",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
@@ -4105,12 +3943,6 @@
   },
   {
     "entity": "main strength",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "maize",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
@@ -4182,7 +4014,7 @@
     "confidence": 0.8
   },
   {
-    "entity": "mandi, simla and suket’s northern tip, tattapani",
+    "entity": "mandi, simla and suket's northern tip, tattapani",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
     "confidence": 0.8
@@ -4345,14 +4177,14 @@
   },
   {
     "entity": "miners",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
     "entity": "mines",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 0.8
   },
   {
@@ -4489,8 +4321,8 @@
   },
   {
     "entity": "movements of goods from namche bazar across the nangpa la to kyabrak",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
+    "type": "CONCEPT",
+    "circuit": "Conceptual context",
     "confidence": 1.0
   },
   {
@@ -4503,7 +4335,7 @@
     "entity": "mr. macartney",
     "type": "PERSON",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "mr. shore",
@@ -4515,6 +4347,12 @@
     "entity": "muafidnrs",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
+    "confidence": 1.0
+  },
+  {
+    "entity": "mufflers",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -4530,12 +4368,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "mugu bhotias",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 0.8
-  },
-  {
     "entity": "mugu people",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -4545,6 +4377,12 @@
     "entity": "mugu traders",
     "type": "GROUP",
     "circuit": "Social actors",
+    "confidence": 1.0
+  },
+  {
+    "entity": "mules",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 0.8
   },
   {
@@ -4605,7 +4443,7 @@
     "entity": "nan dkeshari",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "nanga parbat central chain",
@@ -4665,18 +4503,12 @@
     "entity": "nep61",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "nepal",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "nepal government",
-    "type": "GROUP",
-    "circuit": "Political economy",
     "confidence": 1.0
   },
   {
@@ -4716,15 +4548,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "nepali traders",
+    "entity": "nepalis",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
-    "entity": "nepalis",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -4743,12 +4569,6 @@
     "entity": "newars",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "nine camels",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -4818,6 +4638,12 @@
     "confidence": 1.0
   },
   {
+    "entity": "oats",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "of the states",
     "type": "LOCATION",
     "circuit": "Political economy",
@@ -4828,6 +4654,12 @@
     "type": "GROUP",
     "circuit": "Social actors",
     "confidence": 0.8
+  },
+  {
+    "entity": "oil",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "older men with trade connections to tibet",
@@ -4866,6 +4698,24 @@
     "confidence": 1.0
   },
   {
+    "entity": "osh",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
+    "confidence": 0.8
+  },
+  {
+    "entity": "osh district",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
+    "confidence": 0.8
+  },
+  {
+    "entity": "other basic necessities",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "other places and peoples",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -4878,10 +4728,16 @@
     "confidence": 1.0
   },
   {
+    "entity": "other woolen goods",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "outer hills",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "outlay over forest management and improvement",
@@ -4968,12 +4824,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "pashm, or 'cashmere",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "pass in the east",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -5043,7 +4893,7 @@
     "entity": "peasant traders",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "peasants",
@@ -5115,13 +4965,13 @@
     "entity": "pindar",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "pindar valley",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "pindri",
@@ -5245,8 +5095,8 @@
   },
   {
     "entity": "provisions",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -5275,7 +5125,7 @@
   },
   {
     "entity": "punjab salt mines",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 0.8
   },
@@ -5361,7 +5211,7 @@
     "entity": "raja of mundi",
     "type": "PERSON",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "raja surma sen",
@@ -5403,7 +5253,7 @@
     "entity": "rana",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "ravine",
@@ -5481,7 +5331,7 @@
     "entity": "relatives of the ruler and other state officials",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "remote borders with tibet and china",
@@ -5826,18 +5676,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "salt from the lakes in trucks",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
-    "confidence": 0.8
-  },
-  {
-    "entity": "salt lake",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
-    "confidence": 1.0
-  },
-  {
     "entity": "salt lakes",
     "type": "LOCATION",
     "circuit": "Salt anchor",
@@ -5845,37 +5683,37 @@
   },
   {
     "entity": "salt market",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
   {
     "entity": "salt mines",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
   {
     "entity": "salt mining in the punjab",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Salt anchor",
     "confidence": 0.8
   },
   {
     "entity": "salt pans",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
   {
     "entity": "salt production",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Salt anchor",
     "confidence": 0.8
   },
   {
     "entity": "salt quarries",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
@@ -5901,7 +5739,7 @@
     "entity": "sampo singhi",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "sand-dune",
@@ -6006,12 +5844,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "sheep and goats",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "sheep and goats or horses",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
@@ -6027,7 +5859,7 @@
     "entity": "shen-shen or lau-lan",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "shepherds",
@@ -6048,33 +5880,21 @@
     "confidence": 1.0
   },
   {
-    "entity": "sherpa",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "sherpa merchants",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "sherpa traders",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "sherpa women",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "sherpas",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -6099,6 +5919,12 @@
     "entity": "shigatse",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
+    "confidence": 1.0
+  },
+  {
+    "entity": "shoes",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -6147,6 +5973,12 @@
     "entity": "sirkin",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
+    "confidence": 1.0
+  },
+  {
+    "entity": "soap",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -6372,6 +6204,12 @@
     "confidence": 0.8
   },
   {
+    "entity": "sweaters",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
     "entity": "ta-tien-lu",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -6499,8 +6337,8 @@
   },
   {
     "entity": "tarim basin",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -6558,26 +6396,8 @@
     "confidence": 1.0
   },
   {
-    "entity": "tea and home-brewed beer",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "tea and tobacco",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "tea plantation",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "tea plantations",
-    "type": "COMMODITY",
+    "type": "LOCATION",
     "circuit": "Commodity circuits",
     "confidence": 1.0
   },
@@ -6642,12 +6462,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "thakali merchants",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "thakali settlements",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -6657,12 +6471,6 @@
     "entity": "thakali traders",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
-    "entity": "thakali village oftukche",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -6693,7 +6501,7 @@
     "entity": "tharali",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "that was well established",
@@ -6711,7 +6519,7 @@
     "entity": "the ancient inhabitants",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the author",
@@ -6732,19 +6540,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "the bhotiyas",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "the big ferry-boat",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "the boat",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -6756,27 +6552,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "the british",
-    "type": "GROUP",
-    "circuit": "Political economy",
-    "confidence": 1.0
-  },
-  {
     "entity": "the british east india company",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the british government",
-    "type": "GROUP",
-    "circuit": "Political economy",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the camels",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -6798,24 +6576,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "the chang-pa tribe",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the corn",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "the cossacks",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 0.8
-  },
-  {
     "entity": "the crown",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -6832,12 +6592,6 @@
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
-  },
-  {
-    "entity": "the district of osh",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
   },
   {
     "entity": "the earth",
@@ -6891,7 +6645,7 @@
     "entity": "the government of india at kashgar",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the hill state",
@@ -6900,34 +6654,10 @@
     "confidence": 0.8
   },
   {
-    "entity": "the himalayan hill states' regional council",
-    "type": "GROUP",
-    "circuit": "Political economy",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the horses",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "the horses, cattle, sheep and camels",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "the inchikkeh-daria",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
-  },
-  {
-    "entity": "the kashmir state",
-    "type": "LOCATION",
-    "circuit": "Political economy",
-    "confidence": 0.8
   },
   {
     "entity": "the king",
@@ -6945,7 +6675,7 @@
     "entity": "the lake of choll-koll",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the lakes",
@@ -6957,12 +6687,6 @@
     "entity": "the lama",
     "type": "PERSON",
     "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
-    "entity": "the land revenue",
-    "type": "CONCEPT",
-    "circuit": "Political economy",
     "confidence": 1.0
   },
   {
@@ -7023,7 +6747,7 @@
     "entity": "the nomads",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the others (men)",
@@ -7065,7 +6789,7 @@
     "entity": "the raja",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the rajas and ranas in areas under their direct control",
@@ -7092,12 +6816,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "the river tarim",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "the road in the astyn-tagh",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -7119,7 +6837,7 @@
     "entity": "the route to ladak",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the rulers of these hill states",
@@ -7128,22 +6846,10 @@
     "confidence": 0.8
   },
   {
-    "entity": "the salt from this place",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the sheep",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "the shepherds",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the social history of the western himalayas",
@@ -7170,25 +6876,7 @@
     "confidence": 1.0
   },
   {
-    "entity": "the tibetans",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the town of osh",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "the treaty",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "the ughen-daria",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 1.0
@@ -7218,18 +6906,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "the west himalayas",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the western himalayas",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "the wind",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -7239,13 +6915,7 @@
     "entity": "the yaggyu-rapga valley",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "the yarkand-daria",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "the yarkand-daria below lailik",
@@ -7266,22 +6936,10 @@
     "confidence": 1.0
   },
   {
-    "entity": "thousands and thousands of sheep",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "thousanns of mules",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "through palampur and from leh to kashmir",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "thudam",
@@ -7345,8 +7003,8 @@
   },
   {
     "entity": "tibetan buddhists",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 0.8
   },
   {
@@ -7413,7 +7071,7 @@
     "entity": "tibetan herdspeople",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "tibetan horsemen",
@@ -7443,7 +7101,7 @@
     "entity": "tibetan merchants",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "tibetan mountains",
@@ -7554,18 +7212,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "tibetan wool and woollen cloth",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "tibetan wool in pongdzu",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "tibetan-speaking groups",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -7639,9 +7285,9 @@
   },
   {
     "entity": "tobacco",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 0.8
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "togdasin",
@@ -7719,7 +7365,7 @@
     "entity": "trade deals",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "trade goods",
@@ -7797,7 +7443,7 @@
     "entity": "traders from northern british india",
     "type": "GROUP",
     "circuit": "Political economy",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "traders from northwestern sichuan",
@@ -7836,12 +7482,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "traders of the kamali zone",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "traders of the karnali zone",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -7872,14 +7512,8 @@
     "confidence": 0.8
   },
   {
-    "entity": "trail1",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "traill",
-    "type": "LOCATION",
+    "type": "PERSON",
     "circuit": "Route/place circuits",
     "confidence": 0.8
   },
@@ -7939,7 +7573,7 @@
   },
   {
     "entity": "tsakalho salt taxes",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Salt anchor",
     "confidence": 1.0
   },
@@ -7998,12 +7632,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "tukche",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
     "entity": "tukuche",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -8013,7 +7641,7 @@
     "entity": "tun-huang",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "tura-sallgan-uy",
@@ -8034,21 +7662,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "two horses",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "two sheep",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "ughen-daria",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -8059,12 +7675,6 @@
   },
   {
     "entity": "unrefined sugar",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "unrefined sugar (ghuv)",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -8098,6 +7708,18 @@
     "type": "LOCATION",
     "circuit": "Route/place circuits",
     "confidence": 0.8
+  },
+  {
+    "entity": "various household goods",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
+    "entity": "vegetables",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "village",
@@ -8145,12 +7767,6 @@
     "entity": "village sites or farmlands, local pastures or forests",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 1.0
-  },
-  {
-    "entity": "village-communities",
-    "type": "GROUP",
-    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -8205,7 +7821,7 @@
     "entity": "villages near the road",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "wages",
@@ -8215,7 +7831,7 @@
   },
   {
     "entity": "walnut oil revenue",
-    "type": "COMMODITY",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -8235,6 +7851,12 @@
     "entity": "walongchung",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
+    "confidence": 1.0
+  },
+  {
+    "entity": "warm clothes",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -8409,19 +8031,19 @@
     "entity": "wood",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "wood, milk, vegetables",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "wooden tubes or buckets",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 0.8
+  },
+  {
+    "entity": "wooden wares",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
   },
   {
     "entity": "wool",
@@ -8436,12 +8058,6 @@
     "confidence": 0.8
   },
   {
-    "entity": "wool, blankets, sweaters, mufflers, and other woolen goods",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 1.0
-  },
-  {
     "entity": "woolen blankets",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
@@ -8449,6 +8065,12 @@
   },
   {
     "entity": "woolen goods",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
+    "confidence": 1.0
+  },
+  {
+    "entity": "woollen cloth",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -8478,12 +8100,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "yak, sheep and goats",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
     "entity": "yak-caravan",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
@@ -8491,12 +8107,6 @@
   },
   {
     "entity": "yak-dung",
-    "type": "COMMODITY",
-    "circuit": "Commodity circuits",
-    "confidence": 0.8
-  },
-  {
-    "entity": "yaks and horses",
     "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 1.0
@@ -8526,15 +8136,9 @@
     "confidence": 1.0
   },
   {
-    "entity": "yanghi-ko11",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 0.8
-  },
-  {
     "entity": "yanghi-koll",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -8557,8 +8161,8 @@
   },
   {
     "entity": "yarkand-daria",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {

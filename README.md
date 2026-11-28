@@ -155,9 +155,30 @@ The main visualization is also copied to `pipeline/network_visualization.html`.
 | 5 | `pipeline/extract_relations.py` | Extract relation triples with local Ollama/Llama | `pipeline/results/<book>/weighted_knowledge_graph.csv` |
 | 6 | `pipeline/classify_entities.py` | Infer and review entity types | `pipeline/outputs/cleaned_entities.json`, `pipeline/outputs/entity_type_review.csv` |
 | 7 | `pipeline/rebuild_graph.py` | Aggregate, clean, score, and visualize the graph | `pipeline/outputs/cleaned_aggregated_edges.csv`, HTML graphs |
+| 7a | `pipeline/normalize_entities.py` (called by rebuild) | Apply reviewed aliases and types across all entities and split explicit commodity AND lists, retaining original assertions | exhaustive entity inventory, normalization baseline, audit and review CSVs |
+| 7b | `pipeline/validate_evidence.py`, `pipeline/analyze_normalization.py` | Validate original assertions and compare entity models with evidence acceptance held fixed | `NORMALIZATION_SENSITIVITY.md`, sensitivity and validation-recheck CSVs |
 | 8 | `pipeline/audit_salt_recall.py` | Audit salt-related sentence coverage | `pipeline/outputs/salt_recall_audit.csv`, `pipeline/outputs/salt_recall_summary.csv` |
 
 `pipeline/pipeline.py` can resume a partly completed source if `.pipeline_state.json` and the expected output files exist in that source's result directory.
+
+Aggregate graph, validation, sensitivity, network and salt analyses are always refreshed after extraction, including resumed runs. `make graph` also refreshes these outputs. To regenerate the abstract figures afterward:
+
+```bash
+MPLCONFIGDIR=/tmp/research-matplotlib python3 figures/abstract_panels/build_abstract_figures.py
+MPLCONFIGDIR=/tmp/research-matplotlib python3 figures/abstract_panels/build_extended_commodity_removal.py
+```
+
+Reviewed normalization decisions live in `pipeline/entity_normalization_rules.csv`; the shared implementation is `pipeline/normalize_entities.py`. Clear equivalents such as `camel` / `camels` / `the camels` share a node. Grain, grains, food grain, food grains, foodgrain and foodgrains all resolve to `grain`; named cereal subtypes stay distinct. Commodity counts and age modifiers stay in the original mention, rather than making nodes such as `two sheep` or `a young yak`. Reviewed place/person/group aliases and Unicode typography also normalize, and reviewed canonical types distinguish commodities from sites, activities and actors.
+
+`entity_inventory.csv` accounts for every pre-stage and emitted node, with its type, decision, canonical label, candidate aliases, books, raw mentions and retrieved source context. `ENTITY_NORMALIZATION_AUDIT.md` summarizes coverage. `node_inventory_before_full_audit.csv` preserves the 1,429-node graph inspected when the missing grain aliases were reported. `entity_normalization_review.csv` covers unresolved labels across **all five types**, including similar-but-distinct names, generic referents and legacy rules that may have conflated people, places or activities. Fuzzy matches only propose candidates; they never merge nodes. Labels without a candidate are marked `no_alias_candidate`, not historically verified.
+
+Explicit AND lists such as `sheep and goats` and `barley, wooden wares and other basic necessities` split into their named constituents. Each constituent inherits the original relation and assertion weight; these weights are not trade volumes. Unknown and OR phrases stay unchanged for review. Applied decisions, source contexts and original mentions appear in `entity_normalization_audit.csv`. A matching phrase is not proof that the extracted relation is historically correct.
+
+`normalization_reference_entity_types.csv` preserves the original input types and appends newly encountered source labels before pruning. Rebuilds use it before normalization so renamed output IDs cannot erase their old input type and alter pruning on the next run. Canonical type corrections apply after baseline pruning, alongside alias normalization.
+
+Tibetan and Indian salt remain distinct because the source explicitly contrasts their markets and prices. Salt mines/lakes and salt institutions also remain distinct from the commodity. `analyze_normalization.py` compares the previous cleaner, alias consolidation, list splitting, and an alternative pooled-salt model. All scenarios retain the same relation rules and original evidence acceptance. `OriginalEdges` retains pre-normalization assertions in the normalized graph CSV; raw per-book extraction files are unchanged. `ValidationWeights` keeps unsupported contributions out of validated weighted analysis after merges.
+
+`normalization_reference_validation.csv` archives the pre-change evidence categories. An unchanged assertion retains its reference category only when its endpoints, relation, weight, books and evidence match exactly; changed/new assertions use current corpus validation. This deliberately isolates normalization effects from validation drift. `normalization_validation_recheck.csv` separately reports current-corpus classifications, and `NORMALIZATION_SENSITIVITY.md` lists unavailable sources. To adopt a fully revalidated evidence baseline, review those differences and replace the reference deliberately; do not interpret the controlled sensitivity comparison as a fresh historical validation of every edge.
 
 ## Common Commands
 

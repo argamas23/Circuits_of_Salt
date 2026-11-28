@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import random
 import statistics
 from collections import Counter
@@ -9,6 +10,8 @@ from pathlib import Path
 
 import networkx as nx
 from networkx.algorithms.community import louvain_communities, modularity
+
+from normalize_entities import normalize_rows
 
 
 OUTPUT_DIR = Path(__file__).resolve().parent / "outputs"
@@ -52,7 +55,8 @@ def graph_from(
         if not keep_concepts and "CONCEPT" in {row.get("SourceType"), row.get("TargetType")}:
             continue
         source, target = row["Source"], row["Target"]
-        weight = float(row.get("Weight") or 1)
+        weight = (sum(value for category, value in json.loads(row["ValidationWeights"]).items() if category in categories)
+                  if row.get("ValidationWeights") else float(row.get("Weight") or 1))
         graph.add_node(source, type=row.get("SourceType", ""))
         graph.add_node(target, type=row.get("TargetType", ""))
         if graph.has_edge(source, target):
@@ -244,6 +248,9 @@ def salt_community_rows(name: str, graph: nx.Graph, seeds: int) -> tuple[list[di
 
 
 def source_drop_rows(rows: list[dict[str, str]], categories: set[str], limit: int) -> list[dict[str, object]]:
+    rows = [part for row in rows for part in (
+        normalize_rows(json.loads(row["OriginalEdges"])) if row.get("OriginalEdges") else [row]
+    )]
     books = Counter(book.strip() for row in rows if row.get("ValidationCategory") in categories for book in row.get("Books", "").split("|") if book.strip())
     output = []
     for book, edge_count in books.most_common(limit):
@@ -530,6 +537,14 @@ def self_check() -> None:
     ]
     graph = graph_from(rows, {"Validated"})
     assert salt_centrality_rows("test", graph)[0]["degree"] == 2
+    mixed = [{**rows[0], "Weight": "11", "ValidationWeights": '{"Validated": 1, "Missing": 10}'}]
+    assert graph_from(mixed, {"Validated"})["salt"]["leh"]["weight"] == 1
+    merged_sources = [{**rows[0], "Target": "camels", "Books": "A|B", "OriginalEdges": json.dumps([
+        {**rows[0], "Target": "camel", "Books": "A"},
+        {**rows[0], "Target": "the camels", "Books": "B"},
+    ])}]
+    dropped = source_drop_rows(merged_sources, {"Validated"}, 2)
+    assert all(row["salt_degree"] == 1 for row in dropped)
     samples, summary = salt_brokerage_paths("test", graph, 10)
     assert samples and summary
     assert fieldnames([]) == []

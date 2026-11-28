@@ -214,23 +214,13 @@ def main():
     )
 
     # 8. Rebuild HTML Visualization from all pipeline/results graph CSVs
-    run_step(
-        "step_8_rebuild_graph",
-        "Step 8: Rebuilding HTML Visualization (rebuild_graph.py)",
-        ["python3", os.path.join(pipeline_dir, "rebuild_graph.py")],
-        state_path,
-        state,
-    )
+    # Aggregate outputs depend on every book and current rules, so never resume-skip them.
+    for script in ("rebuild_graph.py", "validate_evidence.py", "analyze_normalization.py",
+                   "analyze_network.py", "analyze_salt.py"):
+        run_command([sys.executable, os.path.join(pipeline_dir, script)])
 
     # 9. Salt recall audit for the current visualization.
-    run_step(
-        "step_9_salt_recall_audit",
-        "Step 9: Auditing Salt Recall (audit_salt_recall.py)",
-        ["python3", os.path.join(pipeline_dir, "audit_salt_recall.py")],
-        state_path,
-        state,
-        [os.path.join(pipeline_dir, "outputs", "salt_recall_audit.csv")],
-    )
+    run_command([sys.executable, os.path.join(pipeline_dir, "audit_salt_recall.py")])
 
     print(f"\nPipeline completed successfully! Results are in: {results_dir}")
 

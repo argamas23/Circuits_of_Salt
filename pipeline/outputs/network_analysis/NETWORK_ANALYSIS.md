@@ -1,32 +1,32 @@
 # Network Analysis
 
-This file contains general graph metrics only. Salt-specific analysis is generated separately by `Mine/salt_analysis.py`.
+This file contains general graph metrics only. Salt-specific analysis is generated separately by `pipeline/analyze_salt.py`.
 
 ## Graph Views
 | view | nodes | edges | components | largest_component_nodes | density | average_degree | node_types |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| validated | 1171 | 1184 | 141 | 836 | 0.0017283788419569803 | 2.022203245089667 | CONCEPT:487<br>LOCATION:258<br>GROUP:239<br>COMMODITY:146<br>PERSON:41 |
-| validated_probable | 1322 | 1319 | 163 | 928 | 0.0015105688282269082 | 1.9954614220877458 | CONCEPT:523<br>LOCATION:300<br>GROUP:283<br>COMMODITY:171<br>PERSON:45 |
-| validated_no_concept | 541 | 500 | 105 | 279 | 0.0034230163620182106 | 1.8484288354898337 | LOCATION:200<br>GROUP:194<br>COMMODITY:113<br>PERSON:34 |
-| validated_probable_no_concept | 633 | 577 | 123 | 318 | 0.0028845961565380847 | 1.8230647709320695 | LOCATION:236<br>GROUP:229<br>COMMODITY:131<br>PERSON:37 |
-| validated_trade_only | 805 | 799 | 108 | 543 | 0.002469021352863014 | 1.9850931677018633 | CONCEPT:349<br>GROUP:162<br>LOCATION:159<br>COMMODITY:122<br>PERSON:13 |
-| validated_probable_trade_only | 909 | 884 | 131 | 589 | 0.002142064426706988 | 1.944994499449945 | CONCEPT:368<br>LOCATION:191<br>GROUP:190<br>COMMODITY:145<br>PERSON:15 |
+| validated | 1119 | 1208 | 115 | 852 | 0.0019311901598827218 | 2.1590705987488827 | CONCEPT:471<br>LOCATION:260<br>GROUP:227<br>COMMODITY:120<br>PERSON:41 |
+| validated_probable | 1258 | 1345 | 131 | 951 | 0.0017011255253568886 | 2.138314785373609 | CONCEPT:505<br>LOCATION:302<br>GROUP:268<br>COMMODITY:138<br>PERSON:45 |
+| validated_no_concept | 532 | 545 | 82 | 319 | 0.003858516347365589 | 2.0488721804511276 | LOCATION:208<br>GROUP:189<br>COMMODITY:100<br>PERSON:35 |
+| validated_probable_no_concept | 617 | 628 | 92 | 389 | 0.0033046370161443094 | 2.0356564019448946 | LOCATION:243<br>GROUP:223<br>COMMODITY:113<br>PERSON:38 |
+| validated_trade_only | 773 | 822 | 90 | 555 | 0.002754894797873838 | 2.1267787839586028 | CONCEPT:330<br>LOCATION:164<br>GROUP:156<br>COMMODITY:109<br>PERSON:14 |
+| validated_probable_trade_only | 870 | 910 | 107 | 613 | 0.0024073118791582346 | 2.0919540229885056 | CONCEPT:348<br>LOCATION:196<br>GROUP:183<br>COMMODITY:126<br>PERSON:17 |
 
 ## Louvain Community Stability
 | view | metric | median | min | max |
 | --- | --- | --- | --- | --- |
-| validated | modularity | 0.7986386651498458 | 0.7954569661731629 | 0.7998002235848947 |
-| validated | communities | 22.0 | 20.0 | 25.0 |
-| validated_probable | modularity | 0.809716554657694 | 0.8074463594846693 | 0.8118838387906013 |
-| validated_probable | communities | 24.0 | 21.0 | 27.0 |
-| validated_no_concept | modularity | 0.7120316620774334 | 0.7061050123146446 | 0.7166106029453433 |
-| validated_no_concept | communities | 14.0 | 12.0 | 15.0 |
-| validated_probable_no_concept | modularity | 0.7291404065217009 | 0.7247712069602331 | 0.7325803633720078 |
-| validated_probable_no_concept | communities | 15.0 | 13.0 | 16.0 |
-| validated_trade_only | modularity | 0.7857485428739572 | 0.7773722933477981 | 0.7911833141004564 |
-| validated_trade_only | communities | 17.0 | 16.0 | 19.0 |
-| validated_probable_trade_only | modularity | 0.7961222491844726 | 0.7902369206849703 | 0.7997744131472454 |
-| validated_probable_trade_only | communities | 18.5 | 17.0 | 20.0 |
+| validated | modularity | 0.7757330781660792 | 0.7692233424877712 | 0.7777093735659546 |
+| validated | communities | 22.0 | 20.0 | 24.0 |
+| validated_probable | modularity | 0.7855158426180496 | 0.782394049747404 | 0.7874334695939297 |
+| validated_probable | communities | 24.0 | 22.0 | 27.0 |
+| validated_no_concept | modularity | 0.6960342869952097 | 0.6861078217816957 | 0.6984830100044345 |
+| validated_no_concept | communities | 15.0 | 13.0 | 15.0 |
+| validated_probable_no_concept | modularity | 0.7255578599225778 | 0.720890662530195 | 0.7268937853840871 |
+| validated_probable_no_concept | communities | 16.0 | 12.0 | 17.0 |
+| validated_trade_only | modularity | 0.7658878555324315 | 0.7601447782980691 | 0.7669492137819401 |
+| validated_trade_only | communities | 16.0 | 16.0 | 18.0 |
+| validated_probable_trade_only | modularity | 0.77230550903295 | 0.7663634754428725 | 0.7765228021283903 |
+| validated_probable_trade_only | communities | 18.0 | 17.0 | 20.0 |
 
 ## Editable Notes
 

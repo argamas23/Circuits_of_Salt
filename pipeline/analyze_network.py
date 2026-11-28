@@ -9,6 +9,8 @@ from pathlib import Path
 import networkx as nx
 from networkx.algorithms.community import louvain_communities, modularity
 
+from analyze_salt import graph_from
+
 
 OUTPUT_DIR = Path(__file__).resolve().parent / "outputs"
 DEFAULT_EDGES = OUTPUT_DIR / "edge_validation.csv"
@@ -27,31 +29,6 @@ def write_csv(path: Path, rows: list[dict[str, object]], fields: list[str]) -> N
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows)
-
-
-def graph_from(
-    rows: list[dict[str, str]],
-    categories: set[str],
-    relations: set[str] | None = None,
-    keep_concepts: bool = True,
-) -> nx.Graph:
-    graph = nx.Graph()
-    for row in rows:
-        if row.get("ValidationCategory") not in categories:
-            continue
-        if relations and row.get("MappedRelation") not in relations:
-            continue
-        if not keep_concepts and "CONCEPT" in {row.get("SourceType"), row.get("TargetType")}:
-            continue
-        source, target = row["Source"], row["Target"]
-        weight = float(row.get("Weight") or 1)
-        graph.add_node(source, type=row.get("SourceType", ""))
-        graph.add_node(target, type=row.get("TargetType", ""))
-        if graph.has_edge(source, target):
-            graph[source][target]["weight"] += weight
-        else:
-            graph.add_edge(source, target, weight=weight)
-    return graph
 
 
 def lcc(graph: nx.Graph) -> nx.Graph:

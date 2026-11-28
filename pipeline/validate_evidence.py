@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import re
 from collections import Counter
 from pathlib import Path
@@ -14,6 +15,12 @@ CORPUS_DIR = BASE_DIR / "corpus"
 OUTPUT_DIR = Path(__file__).resolve().parent / "outputs"
 DEFAULT_EDGES = OUTPUT_DIR / "cleaned_aggregated_edges.csv"
 DEFAULT_OUTPUT = OUTPUT_DIR / "edge_validation.csv"
+CORPUS_ALIASES = {
+    "Becoming_India": "Aniket Alam - Becoming India",
+    "Ladakh": "Janet Rizvi - Ladakh",
+    "Rupshu": "salttrade_rupshutrek_ahmed",
+    "Traders_in_Highland_Nepal": "Himalayan-Traders-Life-In-Highland-Nepal",
+}
 
 STOPWORDS = {
     "a",
@@ -79,11 +86,14 @@ def corpus_windows(text: str) -> list[str]:
 
 def load_corpus(books: set[str]) -> dict[str, dict[str, object]]:
     corpus = {}
-    for path in sorted(CORPUS_DIR / f"{book}.txt" for book in books):
+    for book in sorted(books):
+        path = CORPUS_DIR / f"{book}.txt"
+        if not path.exists():
+            path = CORPUS_DIR / f"{CORPUS_ALIASES.get(book, book)}.txt"
         if not path.exists():
             continue
         raw = path.read_text(encoding="utf-8", errors="ignore")
-        corpus[path.stem] = {"text": norm(raw), "windows": corpus_windows(raw)}
+        corpus[book] = {"text": norm(raw), "windows": corpus_windows(raw), "path": str(path.relative_to(BASE_DIR))}
     return corpus
 
 
@@ -135,6 +145,12 @@ def term_pair_found(row: dict[str, str], corpus: dict[str, dict[str, object]]) -
 
 
 def validation_category(row: dict[str, str], corpus: dict[str, dict[str, object]]) -> str:
+    if row.get("OriginalEdges"):
+        # Validate original assertions so shorter canonical labels cannot upgrade evidence.
+        categories = {validation_category(original, corpus) for original in json.loads(row["OriginalEdges"])}
+        return next((category for category in ("Validated", "Probable") if category in categories), "Missing")
+    if row.get("ReferenceValidationCategory") in {"Validated", "Probable", "Missing"}:
+        return row["ReferenceValidationCategory"]
     if evidence_found(row, corpus) or phrase_pair_found(row, corpus):
         return "Validated"
     if term_pair_found(row, corpus):
@@ -159,6 +175,9 @@ def self_check() -> None:
     alias_text = "The Gumma salt works supplied the district through the old route."
     assert validation_category({"Source": "guma", "Target": "salt", "Evidence": "", "Books": "Book"}, {"Book": {"text": norm(alias_text), "windows": corpus_windows(alias_text)}}) == "Validated"
     assert validation_category({"Source": "tea", "Target": "tax", "Evidence": "", "Books": "Book"}, corpus) == "Missing"
+    assert validation_category({"Source": "salt", "Target": "Rupshu", "OriginalEdges": json.dumps([
+        {"Source": "nonexistent salt phrase", "Target": "nonexistent place", "Books": "Book"}
+    ])}, corpus) == "Missing"
 
 
 def main() -> None:
@@ -178,6 +197,16 @@ def main() -> None:
     corpus = load_corpus(books)
     for row in rows:
         row["ValidationCategory"] = validation_category(row, corpus)
+        weights = Counter()
+        if row.get("OriginalEdges"):
+            originals = json.loads(row["OriginalEdges"])
+            for original in originals:
+                original["ValidationCategory"] = validation_category(original, corpus)
+                weights[original["ValidationCategory"]] += float(original.get("Weight") or 1)
+            row["OriginalEdges"] = json.dumps(originals, ensure_ascii=False)
+        else:
+            weights[row["ValidationCategory"]] = float(row.get("Weight") or 1)
+        row["ValidationWeights"] = json.dumps(weights, sort_keys=True)
     write_csv(args.output, rows)
 
     counts = Counter(row["ValidationCategory"] for row in rows)

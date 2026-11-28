@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-28T18:08:12.452356</dc:date>
+    <dc:date>2026-11-28T20:18:20.708811</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -42,7 +42,7 @@ z
      <g id="line2d_1">
       <path d="M 92.16 316.8 
 L 92.16 95.04 
-" clip-path="url(#pefeca23b47)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pd4b49567d8)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -53,7 +53,7 @@ L 92.16 95.04
      <g id="line2d_3">
       <path d="M 181.894737 316.8 
 L 181.894737 95.04 
-" clip-path="url(#pefeca23b47)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pd4b49567d8)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
@@ -64,7 +64,7 @@ L 181.894737 95.04
      <g id="line2d_5">
       <path d="M 271.629474 316.8 
 L 271.629474 95.04 
-" clip-path="url(#pefeca23b47)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pd4b49567d8)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
@@ -75,7 +75,7 @@ L 271.629474 95.04
      <g id="line2d_7">
       <path d="M 361.364211 316.8 
 L 361.364211 95.04 
-" clip-path="url(#pefeca23b47)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pd4b49567d8)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
@@ -86,7 +86,7 @@ L 361.364211 95.04
      <g id="line2d_9">
       <path d="M 451.098947 316.8 
 L 451.098947 95.04 
-" clip-path="url(#pefeca23b47)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pd4b49567d8)" style="fill: none; stroke: #e7eaed; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
@@ -141,31 +141,31 @@ L 451.098947 105.12
 L 451.098947 125.425036 
 L 92.16 125.425036 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #e5aa20"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #e5aa20"/>
    </g>
    <g id="patch_4">
     <path d="M 92.16 141.378993 
-L 204.328421 141.378993 
-L 204.328421 161.684029 
+L 249.195789 141.378993 
+L 249.195789 161.684029 
 L 92.16 161.684029 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #657f91"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #657f91"/>
    </g>
    <g id="patch_5">
     <path d="M 92.16 177.637986 
-L 181.894737 177.637986 
-L 181.894737 197.943022 
+L 204.328421 177.637986 
+L 204.328421 197.943022 
 L 92.16 197.943022 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #657f91"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #657f91"/>
    </g>
    <g id="patch_6">
     <path d="M 92.16 213.896978 
-L 114.593684 213.896978 
-L 114.593684 234.202014 
+L 159.461053 213.896978 
+L 159.461053 234.202014 
 L 92.16 234.202014 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #657f91"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #657f91"/>
    </g>
    <g id="patch_7">
     <path d="M 92.16 250.155971 
@@ -173,7 +173,7 @@ L 114.593684 250.155971
 L 114.593684 270.461007 
 L 92.16 270.461007 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #657f91"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #657f91"/>
    </g>
    <g id="patch_8">
     <path d="M 92.16 286.414964 
@@ -181,19 +181,19 @@ L 92.16 286.414964
 L 92.16 306.72 
 L 92.16 306.72 
 z
-" clip-path="url(#pefeca23b47)" style="fill: #657f91"/>
+" clip-path="url(#pd4b49567d8)" style="fill: #657f91"/>
    </g>
    <g id="text_13">
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="458.950737" y="118.30783" transform="rotate(-0 458.950737 118.30783)">+16</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="212.180211" y="154.566823" transform="rotate(-0 212.180211 154.566823)">+5</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="257.047579" y="154.566823" transform="rotate(-0 257.047579 154.566823)">+7</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="189.746526" y="190.825816" transform="rotate(-0 189.746526 190.825816)">+4</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="212.180211" y="190.825816" transform="rotate(-0 212.180211 190.825816)">+5</text>
    </g>
    <g id="text_16">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="122.445474" y="227.084809" transform="rotate(-0 122.445474 227.084809)">+1</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="167.312842" y="227.084809" transform="rotate(-0 167.312842 227.084809)">+3</text>
    </g>
    <g id="text_17">
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="122.445474" y="263.343802" transform="rotate(-0 122.445474 263.343802)">+1</text>
@@ -202,18 +202,18 @@ z
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="100.011789" y="299.602795" transform="rotate(-0 100.011789 299.602795)">0</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #586570" x="92.16" y="85.0608" transform="rotate(-0 92.16 85.0608)">Validated graph · baseline: 141 components</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #586570" x="92.16" y="85.0608" transform="rotate(-0 92.16 85.0608)">Validated graph · baseline: 115 components</text>
    </g>
    <g id="text_20">
     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #26343f" x="92.16" y="60.04" transform="rotate(-0 92.16 60.04)">Commodity removal and network fragmentation</text>
    </g>
   </g>
   <g id="text_21">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #586570" x="92.16" y="378.18" transform="rotate(-0 92.16 378.18)">Each commodity is removed independently from the same validated graph.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #586570" x="92.16" y="378.18" transform="rotate(-0 92.16 378.18)">Each node is removed independently; distinct salt varieties remain separate.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pefeca23b47">
+  <clipPath id="pd4b49567d8">
    <rect x="92.16" y="95.04" width="426.24" height="221.76"/>
   </clipPath>
  </defs>
