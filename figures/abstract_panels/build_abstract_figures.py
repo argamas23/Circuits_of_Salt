@@ -192,7 +192,7 @@ def main():
     fig, ax = plt.subplots(figsize=(8, 5.5))
     fig.subplots_adjust(left=.16, right=.9, top=.76, bottom=.2)
     removal_panel(ax, comparisons, baseline, "Commodity removal and network fragmentation")
-    fig.text(.16, .045, "Each node is removed independently; distinct salt varieties remain separate.", fontsize=9, color="#586570")
+    fig.text(.16, .045, "Each node is removed independently; the Tibetan and Indian salt groups remain separate.", fontsize=9, color="#586570")
     save(fig, "commodity_removal")
 
     fig, ax = plt.subplots(figsize=(12, 9))
@@ -230,7 +230,7 @@ def main():
         f"The inset retains all {len(graph):,} nodes and {graph.number_of_edges():,} links, "
         "highlighting salt and its immediate neighbours. Components are laid out separately for display. "
         "The graph uses the existing analysis's undirected aggregation of source-derived relations. "
-        "Salt denotes the generic salt node; distinct salt varieties remain separate. Pooled-salt results are reported in the normalization sensitivity analysis. "
+        "Salt denotes the generic salt node; the Tibetan and Indian salt groups remain separate. Pooled-salt results are reported in the normalization sensitivity analysis. "
         "Links do not necessarily represent physical trade routes, and positions are non-geographical. "
         "Node removal measures structural sensitivity of this reconstructed graph, not observed historical disruption.\n"
     )

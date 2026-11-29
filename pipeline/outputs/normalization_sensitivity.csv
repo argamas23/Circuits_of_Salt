@@ -1,9 +1,9 @@
 view,scenario,nodes,edges,components,largest_component,accepted_assertions
 validated,legacy,1171,1184,141,836,1227
-validated,aliases,1119,1177,123,828,1227
-validated,normalized,1119,1208,115,852,1259
+validated,aliases,1117,1175,123,826,1227
+validated,normalized,1117,1206,115,850,1259
 validated,pooled_salt,1115,1203,115,848,1256
 validated_probable,legacy,1322,1319,163,928,1365
-validated_probable,aliases,1259,1309,139,928,1364
-validated_probable,normalized,1258,1345,131,951,1401
+validated_probable,aliases,1257,1307,139,926,1364
+validated_probable,normalized,1256,1343,131,949,1401
 validated_probable,pooled_salt,1254,1339,131,947,1398

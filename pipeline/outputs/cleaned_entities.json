@@ -2640,12 +2640,6 @@
     "confidence": 0.8
   },
   {
-    "entity": "himalayan salt",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
-    "confidence": 0.8
-  },
-  {
     "entity": "himalayan society",
     "type": "GROUP",
     "circuit": "Social actors",
@@ -5280,12 +5274,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "refined salt",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
-    "confidence": 1.0
-  },
-  {
     "entity": "refinery",
     "type": "LOCATION",
     "circuit": "Route/place circuits",
@@ -5487,12 +5475,6 @@
     "entity": "robbers",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "rock salt",
-    "type": "COMMODITY",
-    "circuit": "Salt anchor",
     "confidence": 1.0
   },
   {
@@ -7563,7 +7545,7 @@
     "entity": "tributary relations",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
-    "confidence": 0.8
+    "confidence": 1.0
   },
   {
     "entity": "tsakalho",

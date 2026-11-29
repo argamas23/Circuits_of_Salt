@@ -77,9 +77,9 @@ def main() -> None:
         "Each view uses the same accepted original assertions. A separate current-corpus recheck is exported in "
         "`normalization_validation_recheck.csv`; differences there are validation drift, not normalization effects.", "",
         "- `legacy`: previous entity labels, before this normalization stage.",
-        "- `aliases`: reviewed lexical and named-entity aliases, typography, commodity count/age modifiers, and canonical type corrections.",
+        "- `aliases`: reviewed lexical and named-entity aliases, typography, commodity count/age modifiers, canonical type corrections, and the user-requested salt groupings.",
         "- `normalized`: aliases plus explicit AND lists of known commodities; the production graph.",
-        "- `pooled_salt`: normalized plus Tibetan, Indian, rock, Himalayan and refined salt pooled into salt; an alternative analytical scale.", "",
+        "- `pooled_salt`: normalized plus the Tibetan and Indian salt groups pooled into generic salt; an alternative analytical scale.", "",
         *table, "",
         "Full results for every commodity and both evidence views are in `normalization_commodity_sensitivity.csv`. "
         "Betweenness is unweighted within each scenario's largest connected component, following the existing salt analysis; "
@@ -89,9 +89,11 @@ def main() -> None:
         "Weights count extracted assertions, not conserved trade volumes; splitting can increase total weight. "
         "Parallel relations aggregate in the undirected analysis. Alias-induced self-loops are omitted. "
         "No new relations between list members or between a commodity and its origin are invented.", "",
-        "The source evidence explicitly contrasts Tibetan and Indian salt prices and competition, so they remain distinct "
-        "in production. Salt lakes/mines, brine, salt institutions, animal breeds, and processed products are not aliases "
-        "of their parent commodity. OR lists and uncertain phrases remain unchanged for review.", "",
+        "At the user's request, Tibetan salt, rock salt and Himalayan salt share the Tibetan salt node; Indian salt and "
+        "refined salt share the Indian salt node. These are analytical groupings, not independently established historical "
+        "equivalences. Original labels remain in provenance. The source contrasts Tibetan and Indian salt markets, and "
+        "these two groups and generic salt remain separate in production. Salt lakes/mines, brine, salt institutions, "
+        "animal breeds and other processed products remain distinct. OR lists and uncertain phrases remain unchanged for review.", "",
         "`entity_normalization_audit.csv` records applied decisions with original mentions, books and evidence. "
         "`entity_inventory.csv` accounts for every baseline and emitted node across all five entity types, including explicit keeps, aliases and review candidates. "
         "`entity_normalization_rules.csv` is the reviewed decision table. `entity_normalization_review.csv` lists unresolved entities across all types; these are not silently merged. "

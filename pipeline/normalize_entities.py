@@ -8,7 +8,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-# Exact lexical equivalents only: provenance, quality, breeds and products stay distinct.
+# Lexical equivalents; additional analytical groupings are explicit in the rule table.
 ALIASES = {
     "camel": "camels", "horse": "horses", "goat": "goats", "mule": "mules",
     "yaks": "yak", "grains": "grain",
@@ -52,7 +52,7 @@ def load_rules(path: Path) -> tuple[dict, dict]:
 DECISIONS, CANONICAL_TYPES = load_rules(RULES_PATH)
 ALIASES.update({alias: row["CanonicalEntities"] for alias, row in DECISIONS.items() if row["Action"] == "merge"})
 
-# Counts identify mentions, not extra commodity classes; breeds and processing states remain explicit.
+# Counts identify mentions rather than extra commodity classes.
 ANIMAL_COUNT = re.compile(r"^(?:(?:\d[\d,]*|one|two|three|four|five|six|seven|eight|nine|ten|hundreds|thousands)(?: and thousands)?(?: of)? )?(?:young )?(camels?|horses?|goats?|mules?|sheep|yaks?|cows|cattle)$")
 LEGACY_WARNINGS = {
     "villagers": "Pre-existing cleaner maps villagers to village (people to place); review the original extraction",
@@ -269,6 +269,8 @@ def normalize_edges(edge_rows: dict, classify, output: Path) -> dict:
               "Counts and young-animal modifiers qualify original mentions rather than creating commodity classes. "
               "Clear spelling, typography, named-place and named-person aliases are consolidated. "
               "Reviewed type corrections distinguish sites and activities from commodities, and people from places.", "",
+              "User-requested salt groups: Tibetan salt includes rock salt and Himalayan salt; Indian salt includes refined salt. "
+              "Generic salt remains separate. These analytical groupings preserve original labels and do not establish historical equivalence.", "",
               "Fuzzy similarity only proposes candidates. It never merges nodes. Generic titles, unqualified governments and unnamed "
               "lakes/rivers need source-specific identity resolution. Material, processing, origin and breed distinctions remain explicit unless a reviewed rule says otherwise. "
               "Legacy cleaning rules that may conflate people, places, activities or commodities are flagged in the inventory; recovering their original relations requires source review.", "",
@@ -296,6 +298,15 @@ def self_check() -> None:
     for value in ("tibetan salt", "indian salt", "salt lakes", "salt mines", "wild camel", "yak butter", "sheep or goats"):
         assert normalize_entity(value) == [value], value
     assert normalize_entity("tibetan salt", "pooled_salt") == ["salt"]
+    for label, target in {"tibetan salt": "tibetan salt", "rock salt": "tibetan salt",
+                          "himalayan salt": "tibetan salt", "indian salt": "indian salt",
+                          "refined salt": "indian salt"}.items():
+        assert normalize_entity(label) == [target], label
+        assert normalize_entity(label, "aliases") == [target], label
+        assert normalize_entity(label, "legacy") == [label], label
+        assert normalize_entity(label, "pooled_salt") == ["salt"], label
+    assert normalize_entity("Rock Salt and Wool") == ["tibetan salt", "wool"]
+    assert normalize_rows([{"Source": "rock salt", "Target": "himalayan salt"}]) == []
     for scenario in SCENARIOS:
         for value in ("the camels", "sheep and goats", "salt from the lake", "tibetan salt"):
             parts = normalize_entity(value, scenario)

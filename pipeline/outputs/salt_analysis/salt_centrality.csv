@@ -1,7 +1,7 @@
 view,commodity,present,degree,strength,betweenness_lcc,pagerank,in_lcc
-validated,salt,True,45,53.0,0.1867938297237308,0.013819695949356468,True
-validated_probable,salt,True,46,54.0,0.1862164386648648,0.012634973423816703,True
-validated_no_concept,salt,True,34,41.0,0.31261130519617997,0.022175284253051045,True
-validated_probable_no_concept,salt,True,35,42.0,0.2978659373787032,0.019701057687727036,True
-validated_trade_only,salt,True,36,42.0,0.30093208590553294,0.015884774824356945,True
-validated_probable_trade_only,salt,True,37,43.0,0.2955578741720494,0.01460275791478685,True
+validated,salt,True,45,53.0,0.1879755694505842,0.013824368580066766,True
+validated_probable,salt,True,46,54.0,0.18718811807156913,0.012639617567229913,True
+validated_no_concept,salt,True,34,41.0,0.31447851937264143,0.02218828220596134,True
+validated_probable_no_concept,salt,True,35,42.0,0.2992843646439087,0.01971161471880975,True
+validated_trade_only,salt,True,36,42.0,0.30341173939582206,0.015896861720374723,True
+validated_probable_trade_only,salt,True,37,43.0,0.29769795681514394,0.014612721333180048,True

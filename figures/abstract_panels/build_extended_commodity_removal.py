@@ -50,7 +50,7 @@ def main():
     ax.text(0, 1.085, f"{len(plotted)} selected nodes; {replacement_degrees} included",
             transform=ax.transAxes, fontsize=10, color="#586570")
     fig.text(.24, .068, "Selection uses degree before removal, not the fragmentation result.", fontsize=9)
-    fig.text(.24, .046, "Independent removal after audited normalization; distinct salt varieties remain separate.",
+    fig.text(.24, .046, "Independent removal after audited normalization; the Tibetan and Indian salt groups remain separate.",
              fontsize=8.5, color="#586570")
     save(fig, "commodity_removal_extended")
     with (OUT / "commodity_removal_all_nodes.csv").open("w", newline="") as handle:
@@ -67,7 +67,7 @@ def main():
         "each node and its incident links. Rows are ordered by component increase, then by degree "
         f"and label. Salt yields a change of {by_node['salt']['increase']:+d} ({baseline} to {by_node['salt']['components']} components). Results for all {len(rows)} "
         "commodity-labelled nodes are provided in commodity_removal_all_nodes.csv. Labels use "
-        "audited alias consolidation and explicit commodity-list splitting. Distinct salt varieties remain separate. "
+        "audited alias consolidation and explicit commodity-list splitting. The Tibetan and Indian salt groups remain separate. "
         "This measures fragmentation of the reconstructed relation graph, not observed "
         "historical disruption or relative trade volume.\n"
     )

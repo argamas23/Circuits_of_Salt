@@ -1,14 +1,14 @@
 removed,degree,baseline_components,components,increase,plotted
 salt,45,115,131,16,True
-grain,24,115,122,7,True
+grain,23,115,122,7,True
 camels,18,115,120,5,True
 yak,16,115,120,5,True
 tea,10,115,120,5,True
-tibetan salt,13,115,119,4,False
+tibetan salt,14,115,119,4,False
 boat,8,115,119,4,True
 barley,6,115,118,3,True
 sheep,18,115,117,2,True
-indian salt,6,115,117,2,False
+indian salt,7,115,117,2,False
 animals,5,115,117,2,True
 wood,3,115,117,2,False
 horses,11,115,116,1,True
@@ -34,7 +34,6 @@ butter,6,115,115,0,True
 cloth,5,115,115,0,True
 ferry-boat,4,115,115,0,True
 blankets,3,115,115,0,True
-rock salt,3,115,115,0,False
 chronometers,2,115,115,0,False
 corn,2,115,115,0,False
 dairy produce,2,115,115,0,False
@@ -44,7 +43,6 @@ goods,2,115,115,0,False
 "grain, salt, and borrr",2,115,115,0,False
 mufflers,2,115,115,0,False
 other woolen goods,2,115,115,0,False
-refined salt,2,115,115,0,False
 soil,2,115,115,0,False
 sweaters,2,115,115,0,False
 unrefined sugar,2,115,115,0,False

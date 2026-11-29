@@ -1,7 +1,7 @@
 view,removed,present,degree,strength,largest_component_nodes,components,global_efficiency_loss
-validated,salt,True,45,53.0,821,131,0.010781055706417783
-validated_probable,salt,True,46,54.0,923,147,0.009314562072518559
-validated_no_concept,salt,True,34,41.0,291,95,0.016412869235374383
-validated_probable_no_concept,salt,True,35,42.0,359,105,0.015365715022294807
-validated_trade_only,salt,True,36,42.0,542,101,0.011115172514397545
-validated_probable_trade_only,salt,True,37,43.0,599,119,0.010129085819357578
+validated,salt,True,45,53.0,819,131,0.010809128801157877
+validated_probable,salt,True,46,54.0,921,147,0.009337191491789118
+validated_no_concept,salt,True,34,41.0,289,95,0.01645625018083395
+validated_probable_no_concept,salt,True,35,42.0,357,105,0.015400979713411561
+validated_trade_only,salt,True,36,42.0,540,101,0.011170927651926121
+validated_probable_trade_only,salt,True,37,43.0,597,119,0.01017425345510746

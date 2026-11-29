@@ -103,9 +103,9 @@ unrefined sugar,unrefined sugar,COMMODITY,keep,Explicit refining state distinct 
 sugar candy,sugar candy,COMMODITY,keep,Manufactured product distinct from sugar as a raw commodity
 tibetan salt,tibetan salt,COMMODITY,keep,The Nepal source explicitly contrasts Tibetan and Indian salt markets and prices
 indian salt,indian salt,COMMODITY,keep,The Nepal source explicitly contrasts Tibetan and Indian salt markets and prices
-rock salt,rock salt,COMMODITY,keep,Explicit salt form retained; pooled-salt sensitivity tests the broader commodity scale
-himalayan salt,himalayan salt,COMMODITY,keep,Origin-qualified salt subtype retained; pooled-salt sensitivity tests aggregation
-refined salt,refined salt,COMMODITY,keep,Explicit refining state retained; pooled-salt sensitivity tests aggregation
+rock salt,tibetan salt,COMMODITY,merge,User-requested analytical grouping with Tibetan and Himalayan salt; original form retained in provenance
+himalayan salt,tibetan salt,COMMODITY,merge,User-requested analytical grouping with Tibetan and rock salt; original origin retained in provenance
+refined salt,indian salt,COMMODITY,merge,User-requested analytical grouping with Indian salt; original processing state retained in provenance
 wild camel,wild camel,COMMODITY,keep,Wild population is distinct from domestic caravan camels
 chang-luk sheep,chang-luk sheep,COMMODITY,keep,Named animal breed is not a spelling alias of all sheep
 pack-horses,pack-horses,COMMODITY,keep,Explicit transport-role subtype retained

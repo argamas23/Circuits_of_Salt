@@ -8,13 +8,13 @@ The current graph should be read as a sparse, extracted relation network, not as
 
 ## What The Validated Graph Shows
 
-The validated graph contains 1119 nodes and 1208 edges, with 115 connected components. Its largest component has 852 nodes.
+The validated graph contains 1117 nodes and 1206 edges, with 115 connected components. Its largest component has 850 nodes.
 
 Interpretation: network claims should focus on brokerage, centrality, and robustness inside the extracted relation structure. Avoid claiming that the whole Himalayan economy is represented as a complete network.
 
 ## Community Structure
 
-Louvain modularity in the validated graph has median 0.7757330781660792.
+Louvain modularity in the validated graph has median 0.7752663660008396.
 
 Interpretation: the graph has stable community structure, so community-level claims are reasonable when tied to extracted evidence.
 
