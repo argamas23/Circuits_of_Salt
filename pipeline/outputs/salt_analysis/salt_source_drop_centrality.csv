@@ -1,0 +1,11 @@
+view,dropped_source,dropped_source_edges,nodes,edges,salt_present,salt_degree,salt_strength,salt_betweenness_lcc,salt_pagerank,salt_in_lcc
+validated_drop_source,Traders_in_Highland_Nepal,352,872,886,True,35,39.0,0.2342345407554845,0.013138921989257386,True
+validated_drop_source,TransHimalayan_Traders_Fisher,194,1053,1107,True,40,44.0,0.18414616145962687,0.012023682255884786,True
+validated_drop_source,CentralAsia_Tibet_Vol1,179,982,1045,True,41,49.0,0.19104302615209587,0.013481020963613581,True
+validated_drop_source,CentralAsia_Tibet_Vol2,172,1015,1065,True,44,52.0,0.31326872791336463,0.014116751023575161,True
+validated_drop_source,British_Garhwal,89,1044,1131,True,44,50.0,0.1842068847260104,0.013122665504779751,True
+validated_drop_source,J&K_Gazatteer_1909,65,1059,1143,True,45,53.0,0.20279872328814066,0.013594100809582439,True
+validated_drop_source,Himalayan_Gazatteer,63,1064,1147,True,45,53.0,0.2008982846729464,0.013508404965683396,True
+validated_drop_source,Becoming_India,59,1038,1147,True,45,53.0,0.1917564421718489,0.01381516864649946,True
+validated_drop_source,Ladakh,57,1072,1151,True,41,48.0,0.18792181912626815,0.012276149764002613,True
+validated_drop_source,Memo_Relations_with_Tibet,43,1096,1168,True,45,53.0,0.1985561954990671,0.0131724889307563,True
