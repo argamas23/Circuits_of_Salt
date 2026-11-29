@@ -1,0 +1,13 @@
+view,metric,median,min,max
+validated,modularity,0.7752663660008396,0.7691142866300645,0.777084745391706
+validated,communities,22.0,21.0,23.0
+validated_probable,modularity,0.7836882796870002,0.7811828325751073,0.7856068682007256
+validated_probable,communities,24.0,24.0,26.0
+validated_no_concept,modularity,0.6949707371509046,0.6873114726936927,0.6981467674419738
+validated_no_concept,communities,14.0,12.0,14.0
+validated_probable_no_concept,modularity,0.7253904421537442,0.7147542887990679,0.7265999501163383
+validated_probable_no_concept,communities,15.0,14.0,16.0
+validated_trade_only,modularity,0.7648987599722511,0.759157489305122,0.7662536853971558
+validated_trade_only,communities,15.0,15.0,17.0
+validated_probable_trade_only,modularity,0.7700289272265416,0.7681812611484048,0.7745143872102928
+validated_probable_trade_only,communities,17.0,16.0,18.0

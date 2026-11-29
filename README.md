@@ -1,38 +1,50 @@
 # Historical NLP Knowledge Graphs for Himalayan Trade Networks
 
-This repository is an active research pipeline for turning historical PDFs into evidence-backed knowledge graphs about Himalayan salt routes, commodity circulation, and frontier governance.
+Project knowledge: [wiki index](wiki/index.md), [documentation health](wiki/documentation-health.md), and [wiki maintenance](wiki/maintenance.md). Agent maintenance instructions are in [AGENTS.md](AGENTS.md).
 
-The core question is whether salt functioned as a structural backbone for multi-commodity trade and political economy in the Western Himalayas. The pipeline extracts text, entities, co-occurrences, relation triples, cleaned graph outputs, validation tables, interactive visualizations, and salt-specific network metrics.
+This repository contains a reproducible research pipeline for converting historical PDFs into evidence-backed knowledge graphs of Himalayan trade networks. It was built for a digital-history project on Himalayan salt routes, commodity circulation, frontier governance, and the political economy of exchange across Ladakh, Tibet, Kashmir, Garhwal, Kumaon, Nepal, and related mountain regions.
 
-## Repository Layout
+The central research question is whether salt functioned as a structural backbone for multi-commodity trade and governance in the Western Himalayas. The pipeline extracts text from historical sources, identifies entities and topics, mines co-occurrences, asks a local LLM to extract relation triples, cleans and normalizes the graph, validates extracted edges against the corpus, and produces network-analysis outputs and browser-based visualizations.
+
+The graph should be read as a computational model of the deposited corpus, not as a complete reconstruction of Himalayan political economy. Each edge is an extracted claim that depends on OCR quality, named-entity recognition, relation extraction, cleaning rules, and later validation.
+
+Branch-specific research material and preserved legacy helpers are cataloged in [wiki/branch-scope.md](wiki/branch-scope.md).
+
+## Repository Contents
 
 ```text
 .
-├── Books/                         # Input PDFs for pipeline runs
-├── corpus/                        # Extracted text files, one per PDF
-├── Mine/
-│   ├── pipeline.py                # Orchestrates one PDF through the main pipeline
-│   ├── script.py                  # PDF text extraction with PyMuPDF
-│   ├── Textrazor.py               # TextRazor entity/topic extraction
-│   ├── Topics.py                  # Deduplicates extracted topics
-│   ├── process2.py                # Topic-anchored entity co-occurrence mining
-│   ├── relation.py                # Ollama/Llama relation extraction
-│   ├── correct_entity_types.py    # Rebuilds entity type review/corrections
-│   ├── rebuild_graph.py           # Rebuilds cleaned graph and HTML visualizations
-│   ├── evidence_validate.py       # Checks extracted edges against corpus text
-│   ├── network_analysis.py        # General graph diagnostics/community analysis
-│   ├── salt_analysis.py           # Salt centrality, robustness, and brokerage metrics
-│   ├── salt_recall_audit.py       # Audits research-circuit sentence coverage
-│   ├── corpus_audit.py            # Corpus statistics and related-work writeup
-│   ├── citation_verify.py         # Finds PDF page candidates for edge evidence
-│   ├── graph_rules.py             # Entity aliases, relation rules, visual styling
-│   ├── Selected_Topics.txt        # Manually curated topic anchors
-│   ├── Results/                   # Per-source extraction outputs
-│   └── outputs/                   # Aggregated graph, validation, and analysis outputs
-├── Bibliography/                  # Bibliographic PDFs and figures
-├── References/                    # Reports and reference material
-├── Domain-Adaptive-NER-main/      # Experimental custom NER work
-└── geoparser-1.3/                 # Older geospatial/geoparser tooling
+├── Makefile                       # Convenience commands for running the pipeline
+├── README.md                      # Project documentation
+├── Books/                         # Input PDFs for new runs; ignored by git
+├── corpus/                        # Extracted plain text from PDFs; ignored by git
+├── bibliography/                  # Bibliographic/source PDFs, if supplied separately
+├── figures/
+│   ├── *.png, *.svg, *.pdf        # Maps, diagrams, and paper/conference figures
+│   ├── maps/                      # Map-building script and geographic assets
+│   └── paper_pngs/                # Final PNG figures and legend-building helper
+└── pipeline/
+    ├── pipeline.py                # Main one-book orchestrator
+    ├── extract_text.py            # PDF text extraction; uses OCR fallback if available
+    ├── extract_entities.py        # TextRazor entity/topic extraction
+    ├── deduplicate_topics.py      # Deduplicates extracted topics
+    ├── extract_cooccurrences.py   # Topic-anchored entity co-occurrence mining
+    ├── extract_relations.py       # Local Ollama/Llama relation extraction
+    ├── classify_entities.py       # Entity type inference and correction table
+    ├── rebuild_graph.py           # Cleaned graph tables and HTML visualizations
+    ├── validate_evidence.py       # Checks extracted edges against corpus text
+    ├── verify_citations.py        # Finds PDF page candidates for edge evidence
+    ├── analyze_network.py         # General graph metrics and communities
+    ├── analyze_salt.py            # Salt-specific centrality and robustness metrics
+    ├── audit_salt_recall.py       # Salt-circuit sentence coverage audit
+    ├── audit_corpus.py            # Corpus statistics and related-work output
+    ├── delete_source.py           # Removes one source and rebuilds graph outputs
+    ├── graph_rules.py             # Entity aliases, allowed relations, colors, rules
+    ├── selected_topics.txt        # Manually curated topic anchors
+    ├── unique_topics.txt          # Deduplicated topic list from TextRazor outputs
+    ├── API_KEYS.example           # Template for local API credentials
+    ├── results/                   # Per-source extraction outputs
+    └── outputs/                   # Aggregated graph, validation, analysis, visualizations
 ```
 
 Main data flow:
@@ -40,64 +52,137 @@ Main data flow:
 ```text
 Books/*.pdf
   -> corpus/*.txt
-  -> Mine/Results/<book>[_timestamp]/
-  -> Mine/outputs/
+  -> pipeline/results/<source>/
+  -> pipeline/outputs/
 ```
 
-## Prerequisites
+In this checkout, `Books/`, `corpus/`, and `bibliography/` may be absent because the source PDFs and extracted text are ignored by git. A Zenodo deposit can include them separately if redistribution rights permit it. The generated graph and analysis outputs live under `pipeline/results/` and `pipeline/outputs/`.
 
-Use Python 3.10+.
+## Requirements
+
+Use Python 3.10 or newer.
+
+Python packages:
 
 ```bash
-pip install pymupdf textrazor ollama spacy networkx pandas numpy tqdm
+pip install pymupdf textrazor ollama spacy networkx pandas numpy tqdm matplotlib pillow
 python3 -m spacy download en_core_web_sm
 ```
 
-Ollama must be installed separately:
+System tools:
+
+- `make`, for the convenience commands in the `Makefile`
+- `ollama`, required for local LLM relation extraction
+- `tesseract`, optional but recommended for scanned PDFs or pages with weak embedded text
+
+Install and prepare Ollama separately:
 
 ```bash
 ollama pull llama3
 ollama serve
 ```
 
-TextRazor requires an API key. Keep credentials out of committed files before publishing or sharing this repository.
+The relation-extraction script currently uses the local Ollama model name `llama3` in `pipeline/extract_relations.py`.
+
+## API Keys
+
+The current pipeline requires a TextRazor API key for `pipeline/extract_entities.py`.
+
+Preferred setup, using an environment variable:
+
+```bash
+export TEXTRAZOR_API_KEY="your_textrazor_key_here"
+```
+
+Alternative setup, using a local key file:
+
+```bash
+cp pipeline/API_KEYS.example pipeline/API_KEYS.txt
+```
+
+Then edit `pipeline/API_KEYS.txt` and keep only the keys you need:
+
+```text
+OpenAI = YOUR_OPENAI_API_KEY
+TextRazor = your_textrazor_key_here
+```
+
+`pipeline/API_KEYS.txt` is ignored by git and should not be uploaded to Zenodo or committed to a public repository.
+
+The current production pipeline does not use the OpenAI API; relation extraction is done locally through Ollama. Keep an OpenAI key only if you add your own OpenAI-based scripts or experiments.
 
 ## Quick Start
 
-Put a PDF in `Books/`, then run:
+Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install pymupdf textrazor ollama spacy networkx pandas numpy tqdm matplotlib pillow
+python3 -m spacy download en_core_web_sm
+```
+
+Start Ollama in another terminal if it is not already running:
+
+```bash
+ollama serve
+```
+
+Place a PDF in `Books/`, then run the full pipeline for that source:
 
 ```bash
 make run BOOK=book.pdf
 ```
 
-Use fewer Ollama workers on a smaller machine:
+Use fewer workers on a smaller machine:
 
 ```bash
 make run BOOK=book.pdf WORKERS=1
 ```
 
-Open the graph:
+Open the generated graph in a browser:
 
 ```bash
-xdg-open Mine/outputs/network_visualization.html
+xdg-open pipeline/outputs/network_visualization.html
 ```
 
-The visualization is also copied to `Mine/network_visualization.html`.
+The main visualization is also copied to `pipeline/network_visualization.html`.
 
 ## Pipeline Stages
 
-| Step | Script | Output |
-| --- | --- | --- |
-| 1 | `Mine/script.py` | `corpus/<book>.txt` |
-| 2 | `Mine/Textrazor.py` | `Mine/Results/<book>/ner_results.txt` |
-| 3 | `Mine/Topics.py` | `Mine/unique_topics.txt` |
-| 4 | `Mine/process2.py` | `Mine/Results/<book>/entity_cooccurrences.txt` |
-| 5 | `Mine/relation.py` | `Mine/Results/<book>/weighted_knowledge_graph.csv` |
-| 6 | `Mine/correct_entity_types.py` | `Mine/outputs/cleaned_entities.json`, `entity_type_review.csv` |
-| 7 | `Mine/rebuild_graph.py` | cleaned edge tables and HTML graphs |
-| 8 | `Mine/salt_recall_audit.py` | `salt_recall_audit.csv`, `salt_recall_summary.csv` |
+| Step | Script | Purpose | Main output |
+| --- | --- | --- | --- |
+| 1 | `pipeline/extract_text.py` | Extract text from a PDF, with optional Tesseract OCR fallback | `corpus/<book>.txt` |
+| 2 | `pipeline/extract_entities.py` | Run TextRazor entity and topic extraction | `pipeline/results/<book>/ner_results.txt` |
+| 3 | `pipeline/deduplicate_topics.py` | Build a deduplicated topic list | `pipeline/unique_topics.txt` |
+| 4 | `pipeline/extract_cooccurrences.py` | Find entity co-occurrences around selected topics | `pipeline/results/<book>/entity_cooccurrences.txt` |
+| 5 | `pipeline/extract_relations.py` | Extract relation triples with local Ollama/Llama | `pipeline/results/<book>/weighted_knowledge_graph.csv` |
+| 6 | `pipeline/classify_entities.py` | Infer and review entity types | `pipeline/outputs/cleaned_entities.json`, `pipeline/outputs/entity_type_review.csv` |
+| 7 | `pipeline/rebuild_graph.py` | Aggregate, clean, score, and visualize the graph | `pipeline/outputs/cleaned_aggregated_edges.csv`, HTML graphs |
+| 7a | `pipeline/normalize_entities.py` (called by rebuild) | Apply reviewed aliases and types across all entities and split explicit commodity AND lists, retaining original assertions | exhaustive entity inventory, normalization baseline, audit and review CSVs |
+| 7b | `pipeline/validate_evidence.py`, `pipeline/analyze_normalization.py` | Validate original assertions and compare entity models with evidence acceptance held fixed | `NORMALIZATION_SENSITIVITY.md`, sensitivity and validation-recheck CSVs |
+| 8 | `pipeline/audit_salt_recall.py` | Audit salt-related sentence coverage | `pipeline/outputs/salt_recall_audit.csv`, `pipeline/outputs/salt_recall_summary.csv` |
 
-`Mine/pipeline.py` resumes completed steps when its `.pipeline_state.json` and expected outputs are present.
+`pipeline/pipeline.py` can resume a partly completed source if `.pipeline_state.json` and the expected output files exist in that source's result directory.
+
+Aggregate graph, validation, sensitivity, network and salt analyses are always refreshed after extraction, including resumed runs. `make graph` also refreshes these outputs. To regenerate the abstract figures afterward:
+
+```bash
+MPLCONFIGDIR=/tmp/research-matplotlib python3 figures/abstract_panels/build_abstract_figures.py
+MPLCONFIGDIR=/tmp/research-matplotlib python3 figures/abstract_panels/build_extended_commodity_removal.py
+```
+
+Reviewed normalization decisions live in `pipeline/entity_normalization_rules.csv`; the shared implementation is `pipeline/normalize_entities.py`. Clear equivalents such as `camel` / `camels` / `the camels` share a node. Grain, grains, food grain, food grains, foodgrain and foodgrains all resolve to `grain`; named cereal subtypes stay distinct. Commodity counts and age modifiers stay in the original mention, rather than making nodes such as `two sheep` or `a young yak`. Reviewed place/person/group aliases and Unicode typography also normalize, and reviewed canonical types distinguish commodities from sites, activities and actors.
+
+`entity_inventory.csv` accounts for every pre-stage and emitted node, with its type, decision, canonical label, candidate aliases, books, raw mentions and retrieved source context. `ENTITY_NORMALIZATION_AUDIT.md` summarizes coverage. `node_inventory_before_full_audit.csv` preserves the 1,429-node graph inspected when the missing grain aliases were reported. `entity_normalization_review.csv` covers unresolved labels across **all five types**, including similar-but-distinct names, generic referents and legacy rules that may have conflated people, places or activities. Fuzzy matches only propose candidates; they never merge nodes. Labels without a candidate are marked `no_alias_candidate`, not historically verified.
+
+Explicit AND lists such as `sheep and goats` and `barley, wooden wares and other basic necessities` split into their named constituents. Each constituent inherits the original relation and assertion weight; these weights are not trade volumes. Unknown and OR phrases stay unchanged for review. Applied decisions, source contexts and original mentions appear in `entity_normalization_audit.csv`. A matching phrase is not proof that the extracted relation is historically correct.
+
+`normalization_reference_entity_types.csv` preserves the original input types and appends newly encountered source labels before pruning. Rebuilds use it before normalization so renamed output IDs cannot erase their old input type and alter pruning on the next run. Canonical type corrections apply after baseline pruning, alongside alias normalization.
+
+The user-requested salt groupings merge Tibetan salt, rock salt and Himalayan salt under `tibetan salt`, and Indian salt plus refined salt under `indian salt`. These are analytical groupings rather than independently established historical equivalences. The two groups remain distinct because the source contrasts their markets and prices; generic `salt` also remains separate. Salt mines/lakes and salt institutions remain distinct from the commodity. `analyze_normalization.py` compares the previous cleaner, alias consolidation (including these salt groupings), list splitting, and an alternative pooled-salt model. All scenarios retain the same relation rules and original evidence acceptance. `OriginalEdges` retains pre-normalization assertions and original labels in the normalized graph CSV; raw per-book extraction files are unchanged. `ValidationWeights` keeps unsupported contributions out of validated weighted analysis after merges.
+
+`normalization_reference_validation.csv` archives the pre-change evidence categories. An unchanged assertion retains its reference category only when its endpoints, relation, weight, books and evidence match exactly; changed/new assertions use current corpus validation. This deliberately isolates normalization effects from validation drift. `normalization_validation_recheck.csv` separately reports current-corpus classifications, and `NORMALIZATION_SENSITIVITY.md` lists unavailable sources. To adopt a fully revalidated evidence baseline, review those differences and replace the reference deliberately; do not interpret the controlled sensitivity comparison as a fresh historical validation of every edge.
 
 ## Common Commands
 
@@ -118,33 +203,70 @@ make delete BOOK=book.pdf
 Manual equivalents:
 
 ```bash
-python3 Mine/pipeline.py --book book.pdf --workers 4
-python3 Mine/rebuild_graph.py
-python3 Mine/evidence_validate.py
-python3 Mine/network_analysis.py
-python3 Mine/salt_analysis.py
-python3 Mine/corpus_audit.py
-python3 Mine/citation_verify.py
+python3 pipeline/pipeline.py --book book.pdf --workers 4
+python3 pipeline/rebuild_graph.py
+python3 pipeline/audit_salt_recall.py
+python3 pipeline/validate_evidence.py
+python3 pipeline/analyze_network.py
+python3 pipeline/analyze_salt.py
+python3 pipeline/audit_corpus.py
+python3 pipeline/verify_citations.py
+```
+
+To preview removal of one source and its generated data:
+
+```bash
+make delete-preview BOOK=book.pdf
+```
+
+To remove it and rebuild graph outputs:
+
+```bash
+make delete BOOK=book.pdf
 ```
 
 ## Important Outputs
 
-- `Mine/outputs/cleaned_aggregated_edges.csv`: cleaned relation table used by later checks
-- `Mine/outputs/cleaned_entities.json`: current entity list and inferred types
-- `Mine/outputs/edge_validation.csv`: edge rows classified as `Validated`, `Probable`, or `Missing`
-- `Mine/outputs/network_visualization.html`: vis-network browser graph
-- `Mine/outputs/network_cytoscape.html`: Cytoscape browser graph
-- `Mine/outputs/network_analysis/NETWORK_ANALYSIS.md`: general network metrics
-- `Mine/outputs/network_analysis/NETWORK_INTERPRETATION.md`: generated interpretation scaffold
-- `Mine/outputs/salt_analysis/SALT_METRICS.md`: salt-specific metric tables
-- `Mine/outputs/salt_analysis/SALT_INTERPRETATION.md`: generated salt interpretation scaffold
-- `Mine/outputs/corpus/CORPUS_STATISTICS.md`: corpus totals and source table
-- `Mine/outputs/citations/CITATION_VERIFICATION.md`: PDF page verification summary
-- `Mine/outputs/research_writeup/DH_RELATED_WORK.md`: digital humanities related-work note
+- `pipeline/outputs/cleaned_aggregated_edges.csv`: cleaned relation table used by validation and analysis.
+- `pipeline/outputs/cleaned_entities.json`: current entity list and inferred entity types.
+- `pipeline/outputs/entity_type_review.csv`: review table for entity classifications.
+- `pipeline/outputs/edge_validation.csv`: edge rows classified as `Validated`, `Probable`, or `Missing`.
+- `pipeline/outputs/network_visualization.html`: vis-network browser graph, also copied to `pipeline/network_visualization.html`.
+- `pipeline/outputs/network_cytoscape.html`: Cytoscape browser graph, also copied to `pipeline/network_cytoscape.html`.
+- `pipeline/outputs/network_visualization.css`: shared visualization stylesheet, also copied to `pipeline/network_visualization.css`.
+- `pipeline/outputs/network_analysis/NETWORK_ANALYSIS.md`: general network metrics.
+- `pipeline/outputs/network_analysis/NETWORK_INTERPRETATION.md`: interpretation scaffold generated from graph metrics.
+- `pipeline/outputs/network_analysis/*.csv`: graph diagnostics and Louvain community tables.
+- `pipeline/outputs/salt_analysis/SALT_METRICS.md`: salt-specific centrality, robustness, community, and path metrics.
+- `pipeline/outputs/salt_analysis/SALT_INTERPRETATION.md`: salt-focused interpretation scaffold.
+- `pipeline/outputs/salt_analysis/*.csv`: salt centrality, removal, null-model, community, source-drop, evidence, and path tables.
+- `pipeline/outputs/corpus/CORPUS_STATISTICS.md`: corpus totals, source table, and related corpus measures.
+- `pipeline/outputs/corpus/corpus_statistics.csv`: machine-readable corpus totals.
+- `pipeline/outputs/corpus/corpus_table.csv`: machine-readable source-level corpus table.
+- `pipeline/outputs/citations/CITATION_VERIFICATION.md`: page-candidate verification summary.
+- `pipeline/outputs/citations/citation_verification.csv`: machine-readable citation verification table.
+- `pipeline/outputs/research_writeup/DH_RELATED_WORK.md`: digital-humanities related-work note.
+- `pipeline/outputs/research_writeup/CONFERENCE_TABLES.md`: tables prepared for conference/paper use.
+- `pipeline/outputs/research_writeup/CONFERENCE_TABLES.tex`: LaTeX version of the conference tables.
+- `pipeline/outputs/research_writeup/CTR_CLAIM_GRAPH_LEDGER.md`: claim-to-graph support ledger.
+- `pipeline/outputs/entity_corrections_log.json`: log of entity-type corrections.
+- `pipeline/outputs/strict_legacy_edge_review.csv`: review table for filtered legacy relation labels.
+- `pipeline/outputs/cleaned_entities.json.*.bak`: timestamped backups from entity-cleaning runs.
+
+Per-source outputs are stored in `pipeline/results/<source>/`:
+
+- `ner_results.txt`
+- `entity_cooccurrences.txt`
+- `weighted_knowledge_graph.csv`
+- `weighted_knowledge_graph.jsonl`, when available
+- `weighted_knowledge_graph.ollama_errors.jsonl`, when Ollama parsing failures are logged
+- `.pipeline_state.json`, when the source was run through the orchestrator
+
+Some older exploratory source folders may contain extra geoparsing outputs such as maps, coordinates, tagged XML, or filtered relation tables. These are retained for comparison but are not required by the current pipeline.
 
 ## Research Model
 
-The current graph code keeps five broad entity types:
+The cleaned graph uses five broad entity types:
 
 - `PERSON`
 - `GROUP`
@@ -152,7 +274,7 @@ The current graph code keeps five broad entity types:
 - `LOCATION`
 - `CONCEPT`
 
-Relations are normalized through `Mine/graph_rules.py`. The active allowed relation set is:
+Relations are normalized through `pipeline/graph_rules.py`. The active allowed relation set is:
 
 - `trades_with`
 - `extracts_from`
@@ -167,46 +289,38 @@ Relations are normalized through `Mine/graph_rules.py`. The active allowed relat
 - `disputes`
 - `negotiates_with`
 
-The current research focus node is `salt`.
+The current research focus node is `salt`. Salt variants and aliases are handled in `pipeline/graph_rules.py`, along with relation mapping, entity aliases, visual colors, and pruning rules.
 
 ## Validation And Analysis
 
-The repository separates graph construction from research claims:
+The repository separates extraction from historical interpretation.
 
-- `evidence_validate.py` checks whether evidence snippets or entity pairs can be found in extracted corpus text.
-- `citation_verify.py` maps evidence snippets back to one-indexed PDF page candidates.
-- `network_analysis.py` writes general graph diagnostics, community summaries, and interpretation scaffolds.
-- `salt_analysis.py` tests salt centrality, removal effect, commodity-label nulls, source-drop robustness, community membership, and shortest paths through salt.
-- `salt_recall_audit.py` scans corpus sentences for research-circuit coverage against final graph evidence.
+`validate_evidence.py` checks whether evidence snippets or entity pairs can be found in the extracted corpus text.
 
-Treat the graph as an extracted, evidence-weighted model of the corpus, not a complete reconstruction of the historical economy.
+`verify_citations.py` maps evidence snippets back to one-indexed PDF page candidates in `Books/`.
 
-## Troubleshooting
+`analyze_network.py` writes general graph diagnostics, Louvain community summaries, and interpretation scaffolds.
 
-If a PDF is not found, confirm the file is inside `Books/` and pass the exact filename:
+`analyze_salt.py` tests salt centrality, salt removal effects, commodity-label nulls, source-drop robustness, community membership, and shortest paths through salt.
 
-```bash
-make run BOOK=book.pdf
+`audit_salt_recall.py` scans corpus sentences for salt-related trade, taxation, transport, licensing, monopoly, and commodity-circuit language, then compares those sentences with final graph evidence.
+
+## Reproducibility Notes
+
+To reproduce the full pipeline, users need the source PDFs or extracted corpus text, the files in `pipeline/results/` and `pipeline/outputs/`, the software requirements listed above, a TextRazor API key, and a local Ollama installation with the `llama3` model.
+
+Private credentials, paid API keys, and non-redistributable PDFs are not included. If source PDFs are absent, users can inspect the generated graph outputs and figures but cannot fully rerun text extraction or citation verification.
+
+For anonymous review, exclude `.git/` history and any local source-PDF folders from the shared archive unless those files have been checked separately for identifying metadata and redistribution rights.
+
+## Citation
+
+If you use this repository or archived dataset, cite the Zenodo record for this release:
+
+```text
+Author(s). Historical NLP Knowledge Graphs for Himalayan Trade Networks. Zenodo. DOI: <add DOI>
 ```
 
-If relation extraction is slow or unstable, lower worker count:
+## License And Rights
 
-```bash
-make run BOOK=book.pdf WORKERS=1
-```
-
-If Ollama fails, check the service and model:
-
-```bash
-ollama list
-ollama pull llama3
-ollama serve
-```
-
-If TextRazor fails, check the API key, internet access, and quota.
-
-If the graph looks noisy, review `Mine/graph_rules.py`, `Mine/Selected_Topics.txt`, `Mine/outputs/entity_type_review.csv`, and `Mine/outputs/edge_validation.csv`.
-
-## Status
-
-This is an active research codebase. The current production path is the `Mine/` pipeline plus the validation and analysis scripts listed above. Older geoparser outputs and domain-adaptive NER experiments are kept for comparison and research history.
+Code, generated outputs, figures, and source PDFs may have different rights status. Check redistribution rights before including PDFs in the archive.

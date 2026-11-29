@@ -1,0 +1,101 @@
+view,source,source_type,target,target_type,path_length,path
+validated,abdall,PERSON,amdowa tribes,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> amdowa tribes
+validated,abdall,PERSON,azem,CONCEPT,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> tso kar -> azem
+validated,abdall,PERSON,tso kar,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> tso kar
+validated,abdall,PERSON,tukuche,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tukuche
+validated,abdall,PERSON,bathang,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang
+validated,abdall,PERSON,tsakalho,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang -> tsakalho
+validated,abdall,PERSON,bhotias of panchsati and barthapale,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> bhotias of panchsati and barthapale
+validated,abdall,PERSON,buddhist devotees,GROUP,8,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang -> tsakalho -> buddhist devotees
+validated,abdall,PERSON,chang-pa,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> chang-pa
+validated,abdall,PERSON,traders from northern british india,GROUP,6,abdall -> hunters -> meat -> dolpo -> salt -> chang-pa -> traders from northern british india
+validated,abdall,PERSON,chief,PERSON,6,abdall -> hunters -> meat -> dolpo -> salt -> nomads -> chief
+validated,abdall,PERSON,nomads,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> nomads
+validated,abdall,PERSON,chinese authorities,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> chinese authorities
+validated,abdall,PERSON,chinese government,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> chinese government
+validated,abdall,PERSON,consumers,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> consumers
+validated,abdall,PERSON,ferry-boat,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> ferry-boat
+validated,abdall,PERSON,debi chand,CONCEPT,7,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> kumaon -> debi chand
+validated,abdall,PERSON,kumaon,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> kumaon
+validated,abdall,PERSON,east turkestan,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> chinese authorities -> east turkestan
+validated,abdall,PERSON,europe,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> manufactured goods -> europe
+validated,abdall,PERSON,manufactured goods,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> manufactured goods
+validated,abdall,PERSON,farmers from lower ladakh (or sham),GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> farmers from lower ladakh (or sham)
+validated,abdall,PERSON,apricots,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> farmers from lower ladakh (or sham) -> apricots
+validated,abdall,PERSON,walnuts,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> farmers from lower ladakh (or sham) -> walnuts
+validated,abdall,PERSON,white radish,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> farmers from lower ladakh (or sham) -> white radish
+validated,abdall,PERSON,goose,COMMODITY,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> ferry-boat -> goose
+validated,abdall,PERSON,garhwal,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> garhwal
+validated,abdall,PERSON,wages,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> wages
+validated,abdall,PERSON,iron,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> iron
+validated,abdall,PERSON,goloks,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> goloks
+validated,abdall,PERSON,kyaring tso and ngoring tso,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> goloks -> kyaring tso and ngoring tso
+validated,abdall,PERSON,tsam tso lake,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> goloks -> tsam tso lake
+validated,abdall,PERSON,traders from northwestern sichuan,GROUP,6,abdall -> hunters -> meat -> dolpo -> salt -> goloks -> traders from northwestern sichuan
+validated,abdall,PERSON,government of nepal,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> government of nepal
+validated,abdall,PERSON,tax collection,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> government of nepal -> tax collection
+validated,abdall,PERSON,woolen blankets,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> government of nepal -> woolen blankets
+validated,abdall,PERSON,highlanders,GROUP,7,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tukuche -> highlanders
+validated,abdall,PERSON,dhaulagiri zone,CONCEPT,8,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tukuche -> highlanders -> dhaulagiri zone
+validated,abdall,PERSON,himalayan farmers,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> himalayan farmers
+validated,abdall,PERSON,labor force,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> himalayan farmers -> labor force
+validated,abdall,PERSON,chinu millet,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> himalayan farmers -> chinu millet
+validated,abdall,PERSON,the south and west,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> himalayan farmers -> the south and west
+validated,abdall,PERSON,humlis,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> humlis
+validated,abdall,PERSON,jang bahadur rana,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> jang bahadur rana
+validated,abdall,PERSON,jumla and botechaur,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> jumla and botechaur
+validated,abdall,PERSON,kali gandaki valley,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tukuche -> kali gandaki valley
+validated,abdall,PERSON,kamba bombo,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> kamba bombo
+validated,abdall,PERSON,men,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> men
+validated,abdall,PERSON,the caravan of mongol pilgrims,CONCEPT,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> kamba bombo -> the caravan of mongol pilgrims
+validated,abdall,PERSON,kashmiri shawl,COMMODITY,8,abdall -> hunters -> meat -> dolpo -> salt -> men -> manufactured goods -> europe -> kashmiri shawl
+validated,abdall,PERSON,kazi amar singh thapa,PERSON,6,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> kazi amar singh thapa
+validated,abdall,PERSON,kharnak,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> kharnak
+validated,abdall,PERSON,rupshu,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> rupshu
+validated,abdall,PERSON,king prithvimalla,PERSON,7,abdall -> hunters -> meat -> dolpo -> salt -> traders -> kamali zone -> king prithvimalla
+validated,abdall,PERSON,kamali zone,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> traders -> kamali zone
+validated,abdall,PERSON,r*lnganga river,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> kumaon -> r*lnganga river
+validated,abdall,PERSON,lhagong monastery,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> lhagong monastery
+validated,abdall,PERSON,local chetris,GROUP,7,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> rice -> local chetris
+validated,abdall,PERSON,rice,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> rice
+validated,abdall,PERSON,long-distance caravans,CONCEPT,8,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang -> tsakalho -> long-distance caravans
+validated,abdall,PERSON,ma bufang,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> ma bufang
+validated,abdall,PERSON,amdo,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> ma bufang -> amdo
+validated,abdall,PERSON,weaving,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> weaving
+validated,abdall,PERSON,baskets to the owner's house,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> baskets to the owner's house
+validated,abdall,PERSON,long dagger,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> long dagger
+validated,abdall,PERSON,nepalese traders,GROUP,6,abdall -> hunters -> meat -> dolpo -> salt -> purangbas -> nepalese traders
+validated,abdall,PERSON,newars,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> newars
+validated,abdall,PERSON,salt pans,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> nomads -> salt pans
+validated,abdall,PERSON,nomads of the lake area,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> nomads of the lake area
+validated,abdall,PERSON,peasant families,CONCEPT,7,abdall -> hunters -> meat -> dolpo -> salt -> traders -> cash crops and pastoral goods -> peasant families
+validated,abdall,PERSON,cash crops and pastoral goods,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> traders -> cash crops and pastoral goods
+validated,abdall,PERSON,people of lower humla,GROUP,6,abdall -> hunters -> meat -> dolpo -> salt -> purangbas -> people of lower humla
+validated,abdall,PERSON,purangbas,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> purangbas
+validated,abdall,PERSON,pradhaman sah,PERSON,6,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> pradhaman sah
+validated,abdall,PERSON,chala people,GROUP,6,abdall -> hunters -> meat -> dolpo -> salt -> purangbas -> chala people
+validated,abdall,PERSON,q e tibetans,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> q e tibetans
+validated,abdall,PERSON,regiment,CONCEPT,8,abdall -> hunters -> meat -> dolpo -> salt -> men -> ferry-boat -> goose -> regiment
+validated,abdall,PERSON,salt lakes,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> salt lakes
+validated,abdall,PERSON,spices,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> spices
+validated,abdall,PERSON,sugar,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> sugar
+validated,abdall,PERSON,grain-salt-rice circuit,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> grain-salt-rice circuit
+validated,abdall,PERSON,semi-luxuries like tea and rice,COMMODITY,5,abdall -> hunters -> meat -> dolpo -> salt -> semi-luxuries like tea and rice
+validated,abdall,PERSON,shepherds,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> shepherds
+validated,abdall,PERSON,tarangpur village,LOCATION,9,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tukuche -> highlanders -> dhaulagiri zone -> tarangpur village
+validated,abdall,PERSON,thakali families,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> thakali families
+validated,abdall,PERSON,thakali traders,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders
+validated,abdall,PERSON,tibetan wool,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> thakali traders -> tibetan wool
+validated,abdall,PERSON,the desert,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> the desert
+validated,abdall,PERSON,mountains of sand,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> the desert -> mountains of sand
+validated,abdall,PERSON,the weather,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> the desert -> the weather
+validated,abdall,PERSON,the lake,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> the lake
+validated,abdall,PERSON,the southern shore,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> the lake -> the southern shore
+validated,abdall,PERSON,salter water,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> the lake -> salter water
+validated,abdall,PERSON,the large dunes,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> the lake -> the large dunes
+validated,abdall,PERSON,the mountain-mass,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> the lake -> the mountain-mass
+validated,abdall,PERSON,the water,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> the water
+validated,abdall,PERSON,tibetan changpas,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> tibetan changpas
+validated,abdall,PERSON,tibetan partners,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> tibetan partners
+validated,abdall,PERSON,tibetan populations,LOCATION,5,abdall -> hunters -> meat -> dolpo -> salt -> tibetan populations
+validated,abdall,PERSON,tichurong people,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> tichurong people

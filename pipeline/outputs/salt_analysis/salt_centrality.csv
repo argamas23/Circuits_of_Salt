@@ -1,0 +1,7 @@
+view,commodity,present,degree,strength,betweenness_lcc,pagerank,in_lcc
+validated,salt,True,45,53.0,0.1879755694505842,0.013824368580066766,True
+validated_probable,salt,True,46,54.0,0.18718811807156913,0.012639617567229913,True
+validated_no_concept,salt,True,34,41.0,0.31447851937264143,0.02218828220596134,True
+validated_probable_no_concept,salt,True,35,42.0,0.2992843646439087,0.01971161471880975,True
+validated_trade_only,salt,True,36,42.0,0.30341173939582206,0.015896861720374723,True
+validated_probable_trade_only,salt,True,37,43.0,0.29769795681514394,0.014612721333180048,True

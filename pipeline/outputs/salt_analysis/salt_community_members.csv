@@ -1,0 +1,391 @@
+view,node,type,degree_in_lcc,salt_neighbor
+validated,salt,COMMODITY,45,False
+validated,rupshu,LOCATION,10,True
+validated,men,GROUP,8,True
+validated,traders,GROUP,8,True
+validated,purangbas,CONCEPT,7,True
+validated,barley,COMMODITY,6,True
+validated,chang-pa,GROUP,5,True
+validated,livestock,COMMODITY,5,False
+validated,the lake,LOCATION,5,True
+validated,chinese authorities,GROUP,4,True
+validated,goloks,GROUP,4,True
+validated,kamba bombo,CONCEPT,4,False
+validated,tso kar,LOCATION,4,False
+validated,zanskaris,GROUP,4,True
+validated,humlis,GROUP,3,True
+validated,rice,COMMODITY,3,False
+validated,rupshu nomads,GROUP,3,False
+validated,the desert,CONCEPT,3,True
+validated,tsakalho,LOCATION,3,False
+validated,zhao erfeng,PERSON,3,True
+validated,bathang,LOCATION,2,False
+validated,cash crops and pastoral goods,COMMODITY,2,False
+validated,europe,LOCATION,2,False
+validated,kamali zone,CONCEPT,2,False
+validated,kharnak,LOCATION,2,False
+validated,manufactured goods,COMMODITY,2,False
+validated,nomads of the lake area,GROUP,2,True
+validated,tibetan populations,LOCATION,2,True
+validated,tichurong people,GROUP,2,True
+validated,amdowa tribes,GROUP,1,True
+validated,availability of a reasonable amount of cash,CONCEPT,1,False
+validated,azem,CONCEPT,1,False
+validated,baskets to the owner's house,CONCEPT,1,False
+validated,bhotias of panchsati and barthapale,GROUP,1,True
+validated,buddhist devotees,GROUP,1,False
+validated,chala people,GROUP,1,False
+validated,chinese government,GROUP,1,True
+validated,east turkestan,CONCEPT,1,False
+validated,gh«sa-settlement,CONCEPT,1,False
+validated,grain-salt-rice circuit,CONCEPT,1,True
+validated,jang bahadur rana,CONCEPT,1,True
+validated,jumla and botechaur,LOCATION,1,True
+validated,kashmiri shawl,COMMODITY,1,False
+validated,khaltse,LOCATION,1,False
+validated,king prithvimalla,PERSON,1,False
+validated,kyaring tso and ngoring tso,CONCEPT,1,False
+validated,lhagong monastery,CONCEPT,1,True
+validated,local chetris,GROUP,1,False
+validated,long dagger,COMMODITY,1,False
+validated,long-distance caravans,CONCEPT,1,False
+validated,mountains of sand,CONCEPT,1,False
+validated,other basic necessities,COMMODITY,1,False
+validated,peasant families,CONCEPT,1,False
+validated,people of lower humla,GROUP,1,False
+validated,salter water,COMMODITY,1,False
+validated,semi-luxuries like tea and rice,COMMODITY,1,True
+validated,spices,COMMODITY,1,False
+validated,sugar,COMMODITY,1,False
+validated,thakali families,CONCEPT,1,True
+validated,the caravan of mongol pilgrims,CONCEPT,1,False
+validated,the large dunes,CONCEPT,1,False
+validated,the mountain-mass,LOCATION,1,False
+validated,the southern shore,CONCEPT,1,False
+validated,the water,CONCEPT,1,True
+validated,the weather,CONCEPT,1,False
+validated,tibetan changpas,GROUP,1,True
+validated,tibetan partners,GROUP,1,True
+validated,traders from northern british india,GROUP,1,False
+validated,traders from northwestern sichuan,GROUP,1,False
+validated,tsakalho salt taxes,CONCEPT,1,False
+validated,tsam tso lake,LOCATION,1,False
+validated,weaving,CONCEPT,1,False
+validated,wooden wares,COMMODITY,1,False
+validated,woolen goods,COMMODITY,1,False
+validated_probable,salt,COMMODITY,46,False
+validated_probable,thakalis,CONCEPT,17,True
+validated_probable,rupshu,LOCATION,11,True
+validated_probable,traders,GROUP,8,True
+validated_probable,purangbas,CONCEPT,7,True
+validated_probable,livestock,COMMODITY,6,False
+validated_probable,chang-pa,GROUP,5,True
+validated_probable,chinese authorities,GROUP,5,True
+validated_probable,goloks,GROUP,5,True
+validated_probable,nomads,GROUP,5,True
+validated_probable,pokhara,CONCEPT,5,False
+validated_probable,tso kar,LOCATION,5,False
+validated_probable,zanskaris,GROUP,4,True
+validated_probable,humlis,GROUP,3,True
+validated_probable,kharnak,LOCATION,3,False
+validated_probable,newars,CONCEPT,3,True
+validated_probable,rice,COMMODITY,3,False
+validated_probable,the desert,CONCEPT,3,True
+validated_probable,tsakalho,LOCATION,3,False
+validated_probable,zhao erfeng,PERSON,3,True
+validated_probable,baragaonlis,GROUP,2,False
+validated_probable,bathang,LOCATION,2,False
+validated_probable,cash crops and pastoral goods,COMMODITY,2,False
+validated_probable,kamali zone,CONCEPT,2,False
+validated_probable,nepalese traders,GROUP,2,False
+validated_probable,nomads of the lake area,GROUP,2,True
+validated_probable,tibetan populations,LOCATION,2,True
+validated_probable,tichurong people,GROUP,2,True
+validated_probable,amdowa tribes,GROUP,1,True
+validated_probable,availability of a reasonable amount of cash,CONCEPT,1,False
+validated_probable,azem,CONCEPT,1,False
+validated_probable,bhotias of panchsati and barthapale,GROUP,1,True
+validated_probable,buddhist devotees,GROUP,1,False
+validated_probable,chala people,GROUP,1,False
+validated_probable,champas,GROUP,1,True
+validated_probable,chief,PERSON,1,False
+validated_probable,chinese government,GROUP,1,True
+validated_probable,customs contractor,CONCEPT,1,False
+validated_probable,dana customs house,CONCEPT,1,False
+validated_probable,dhigur system,CONCEPT,1,False
+validated_probable,dolpo villages,LOCATION,1,False
+validated_probable,dozum fair,LOCATION,1,False
+validated_probable,east turkestan,CONCEPT,1,False
+validated_probable,gh«sa-settlement,CONCEPT,1,False
+validated_probable,grain-salt-rice circuit,CONCEPT,1,True
+validated_probable,great trading families,CONCEPT,1,False
+validated_probable,jang bahadur rana,CONCEPT,1,True
+validated_probable,jumla and botechaur,LOCATION,1,True
+validated_probable,king prithvimalla,PERSON,1,False
+validated_probable,kyaring tso and ngoring tso,CONCEPT,1,False
+validated_probable,lhagong monastery,CONCEPT,1,True
+validated_probable,local chetris,GROUP,1,False
+validated_probable,long-distance caravans,CONCEPT,1,False
+validated_probable,merchants of kan-su and se-chuan,GROUP,1,False
+validated_probable,mountains of sand,CONCEPT,1,False
+validated_probable,pattern of trade,CONCEPT,1,False
+validated_probable,peasant families,CONCEPT,1,False
+validated_probable,people of dolpo,GROUP,1,False
+validated_probable,people of lower humla,GROUP,1,False
+validated_probable,royal nepal airlines corporation dc-3,LOCATION,1,False
+validated_probable,rupshu's land from the west,LOCATION,1,False
+validated_probable,salt pans,LOCATION,1,False
+validated_probable,semi-luxuries like tea and rice,COMMODITY,1,True
+validated_probable,spices,COMMODITY,1,False
+validated_probable,thakali families,CONCEPT,1,True
+validated_probable,the route along the kali gandaki river,LOCATION,1,False
+validated_probable,the water,CONCEPT,1,True
+validated_probable,the weather,CONCEPT,1,False
+validated_probable,tibetan changpas,GROUP,1,True
+validated_probable,tibetan partners,GROUP,1,True
+validated_probable,traders from northern british india,GROUP,1,False
+validated_probable,traders from northwestern sichuan,GROUP,1,False
+validated_probable,tsakalho salt taxes,CONCEPT,1,False
+validated_probable,tsam tso lake,LOCATION,1,False
+validated_probable,woolen goods,COMMODITY,1,False
+validated_no_concept,salt,COMMODITY,34,False
+validated_no_concept,rupshu,LOCATION,10,True
+validated_no_concept,traders,GROUP,6,True
+validated_no_concept,barley,COMMODITY,5,True
+validated_no_concept,chang-pa,GROUP,5,True
+validated_no_concept,livestock,COMMODITY,4,False
+validated_no_concept,zanskaris,GROUP,4,True
+validated_no_concept,goloks,GROUP,3,True
+validated_no_concept,rice,COMMODITY,3,False
+validated_no_concept,rupshu nomads,GROUP,3,False
+validated_no_concept,the lake,LOCATION,3,True
+validated_no_concept,tso kar,LOCATION,3,False
+validated_no_concept,bathang,LOCATION,2,False
+validated_no_concept,himalayan farmers,GROUP,2,True
+validated_no_concept,kharnak,LOCATION,2,False
+validated_no_concept,nomads of the lake area,GROUP,2,True
+validated_no_concept,tibetan populations,LOCATION,2,True
+validated_no_concept,tichurong people,GROUP,2,True
+validated_no_concept,tsakalho,LOCATION,2,False
+validated_no_concept,zhao erfeng,PERSON,2,True
+validated_no_concept,amdowa tribes,GROUP,1,True
+validated_no_concept,bhotias of panchsati and barthapale,GROUP,1,True
+validated_no_concept,buddhist devotees,GROUP,1,False
+validated_no_concept,cash crops and pastoral goods,COMMODITY,1,False
+validated_no_concept,chinese authorities,GROUP,1,True
+validated_no_concept,chinese government,GROUP,1,True
+validated_no_concept,chinu millet,COMMODITY,1,False
+validated_no_concept,jumla and botechaur,LOCATION,1,True
+validated_no_concept,khaltse,LOCATION,1,False
+validated_no_concept,local chetris,GROUP,1,False
+validated_no_concept,other basic necessities,COMMODITY,1,False
+validated_no_concept,salter water,COMMODITY,1,False
+validated_no_concept,semi-luxuries like tea and rice,COMMODITY,1,True
+validated_no_concept,spices,COMMODITY,1,False
+validated_no_concept,sugar,COMMODITY,1,False
+validated_no_concept,the mountain-mass,LOCATION,1,False
+validated_no_concept,tibetan changpas,GROUP,1,True
+validated_no_concept,tibetan partners,GROUP,1,True
+validated_no_concept,traders from northern british india,GROUP,1,False
+validated_no_concept,traders from northwestern sichuan,GROUP,1,False
+validated_no_concept,tsam tso lake,LOCATION,1,False
+validated_no_concept,wooden wares,COMMODITY,1,False
+validated_no_concept,woolen goods,COMMODITY,1,False
+validated_probable_no_concept,salt,COMMODITY,35,False
+validated_probable_no_concept,rupshu,LOCATION,11,True
+validated_probable_no_concept,traders,GROUP,6,True
+validated_probable_no_concept,chang-pa,GROUP,5,True
+validated_probable_no_concept,livestock,COMMODITY,5,False
+validated_probable_no_concept,nomads,GROUP,5,True
+validated_probable_no_concept,goloks,GROUP,4,True
+validated_probable_no_concept,lake,LOCATION,4,False
+validated_probable_no_concept,tso kar,LOCATION,4,False
+validated_probable_no_concept,zanskaris,GROUP,4,True
+validated_probable_no_concept,himalayan farmers,GROUP,3,True
+validated_probable_no_concept,kharnak,LOCATION,3,False
+validated_probable_no_concept,rice,COMMODITY,3,False
+validated_probable_no_concept,bathang,LOCATION,2,False
+validated_probable_no_concept,nomads of the lake area,GROUP,2,True
+validated_probable_no_concept,tibetan populations,LOCATION,2,True
+validated_probable_no_concept,tichurong people,GROUP,2,True
+validated_probable_no_concept,tsakalho,LOCATION,2,False
+validated_probable_no_concept,zhao erfeng,PERSON,2,True
+validated_probable_no_concept,amdowa tribes,GROUP,1,True
+validated_probable_no_concept,animals,COMMODITY,1,False
+validated_probable_no_concept,bhotias of panchsati and barthapale,GROUP,1,True
+validated_probable_no_concept,big salt lake of ayag-kum-kiill,LOCATION,1,False
+validated_probable_no_concept,buddhist devotees,GROUP,1,False
+validated_probable_no_concept,cash crops and pastoral goods,COMMODITY,1,False
+validated_probable_no_concept,champas,GROUP,1,True
+validated_probable_no_concept,chief,PERSON,1,False
+validated_probable_no_concept,chinese authorities,GROUP,1,True
+validated_probable_no_concept,chinese government,GROUP,1,True
+validated_probable_no_concept,chinu millet,COMMODITY,1,False
+validated_probable_no_concept,dozum fair,LOCATION,1,False
+validated_probable_no_concept,jumla and botechaur,LOCATION,1,True
+validated_probable_no_concept,local chetris,GROUP,1,False
+validated_probable_no_concept,merchants of kan-su and se-chuan,GROUP,1,False
+validated_probable_no_concept,river-mouth,LOCATION,1,False
+validated_probable_no_concept,rupshu's land from the west,LOCATION,1,False
+validated_probable_no_concept,salt pans,LOCATION,1,False
+validated_probable_no_concept,semi-luxuries like tea and rice,COMMODITY,1,True
+validated_probable_no_concept,spices,COMMODITY,1,False
+validated_probable_no_concept,tibetan changpas,GROUP,1,True
+validated_probable_no_concept,tibetan partners,GROUP,1,True
+validated_probable_no_concept,traders from northern british india,GROUP,1,False
+validated_probable_no_concept,traders from northwestern sichuan,GROUP,1,False
+validated_probable_no_concept,tsam tso lake,LOCATION,1,False
+validated_probable_no_concept,villagers in khasan and bhot,GROUP,1,False
+validated_probable_no_concept,woolen goods,COMMODITY,1,False
+validated_trade_only,salt,COMMODITY,36,False
+validated_trade_only,bhotias,GROUP,26,True
+validated_trade_only,sheep,COMMODITY,16,False
+validated_trade_only,tarangpurians,CONCEPT,15,True
+validated_trade_only,dolpo,LOCATION,12,True
+validated_trade_only,goats,COMMODITY,12,False
+validated_trade_only,wool,COMMODITY,10,False
+validated_trade_only,thakali traders,GROUP,8,True
+validated_trade_only,traders,GROUP,8,True
+validated_trade_only,chang-pa,GROUP,5,True
+validated_trade_only,himalayan farmers,GROUP,4,True
+validated_trade_only,livestock,COMMODITY,4,False
+validated_trade_only,tarakot,LOCATION,4,False
+validated_trade_only,zanskaris,GROUP,4,True
+validated_trade_only,blankets,COMMODITY,3,False
+validated_trade_only,solu,CONCEPT,3,False
+validated_trade_only,cash crops and pastoral goods,COMMODITY,2,False
+validated_trade_only,"grain, salt, and borrr",COMMODITY,2,False
+validated_trade_only,lo,CONCEPT,2,False
+validated_trade_only,mufflers,COMMODITY,2,False
+validated_trade_only,nomads of the lake area,GROUP,2,True
+validated_trade_only,other woolen goods,COMMODITY,2,False
+validated_trade_only,q e tibetans,GROUP,2,True
+validated_trade_only,saddle-bags,CONCEPT,2,False
+validated_trade_only,shepherds,GROUP,2,True
+validated_trade_only,sweaters,COMMODITY,2,False
+validated_trade_only,the desert,CONCEPT,2,True
+validated_trade_only,traders from baragaon,GROUP,2,False
+validated_trade_only,villages,LOCATION,2,False
+validated_trade_only,amdowa tribes,GROUP,1,True
+validated_trade_only,availability of a reasonable amount of cash,CONCEPT,1,False
+validated_trade_only,bhot to the terai,CONCEPT,1,False
+validated_trade_only,bhotias of panchsati and barthapale,GROUP,1,True
+validated_trade_only,bundes,CONCEPT,1,False
+validated_trade_only,buniya traders,GROUP,1,False
+validated_trade_only,butwal,LOCATION,1,False
+validated_trade_only,caravans,CONCEPT,1,False
+validated_trade_only,chinese government,GROUP,1,True
+validated_trade_only,chinu millet,COMMODITY,1,False
+validated_trade_only,commodities circuit,CONCEPT,1,False
+validated_trade_only,drokpas,GROUP,1,False
+validated_trade_only,goods,COMMODITY,1,False
+validated_trade_only,grain-salt-rice circuit,CONCEPT,1,True
+validated_trade_only,grazing grounds high above the villages,LOCATION,1,False
+validated_trade_only,huniya,CONCEPT,1,False
+validated_trade_only,india and england,LOCATION,1,False
+validated_trade_only,jan,CONCEPT,1,False
+validated_trade_only,jumla and botechaur,LOCATION,1,True
+validated_trade_only,kamali zone,CONCEPT,1,False
+validated_trade_only,lo (mustangbhot),CONCEPT,1,False
+validated_trade_only,middle hills,CONCEPT,1,False
+validated_trade_only,mountains of sand,CONCEPT,1,False
+validated_trade_only,operators of the trade,CONCEPT,1,False
+validated_trade_only,other villages of tichurong,LOCATION,1,False
+validated_trade_only,peasant families,CONCEPT,1,False
+validated_trade_only,semi-luxuries like tea and rice,COMMODITY,1,True
+validated_trade_only,sheep and goats or horses,COMMODITY,1,False
+validated_trade_only,sub-montane markets,LOCATION,1,False
+validated_trade_only,tarakot's trade passing through tibrikot,CONCEPT,1,False
+validated_trade_only,thakali families,CONCEPT,1,True
+validated_trade_only,the south and west,CONCEPT,1,False
+validated_trade_only,the water,CONCEPT,1,True
+validated_trade_only,tibetan changpas,GROUP,1,True
+validated_trade_only,tibetan partners,GROUP,1,True
+validated_trade_only,tibetan trade-centre of taklakot,LOCATION,1,False
+validated_trade_only,tibetan wool,COMMODITY,1,False
+validated_trade_only,trade with the bhotias,GROUP,1,False
+validated_trade_only,traders from northern british india,GROUP,1,False
+validated_trade_only,wealth,CONCEPT,1,False
+validated_trade_only,weir,CONCEPT,1,False
+validated_trade_only,woolen goods,COMMODITY,1,False
+validated_probable_trade_only,salt,COMMODITY,37,False
+validated_probable_trade_only,tibetans,GROUP,31,True
+validated_probable_trade_only,rupshu,LOCATION,11,True
+validated_probable_trade_only,tarali traders,GROUP,9,False
+validated_probable_trade_only,traders,GROUP,8,True
+validated_probable_trade_only,chang-pa,GROUP,5,True
+validated_probable_trade_only,cloth,COMMODITY,5,False
+validated_probable_trade_only,livestock,COMMODITY,5,False
+validated_probable_trade_only,men,GROUP,5,True
+validated_probable_trade_only,lhomis,CONCEPT,4,False
+validated_probable_trade_only,nomads,GROUP,4,True
+validated_probable_trade_only,tso kar,LOCATION,4,False
+validated_probable_trade_only,zanskaris,GROUP,4,True
+validated_probable_trade_only,garhwal,LOCATION,3,True
+validated_probable_trade_only,rice,COMMODITY,3,False
+validated_probable_trade_only,sherpa traders,GROUP,3,False
+validated_probable_trade_only,cash crops and pastoral goods,COMMODITY,2,False
+validated_probable_trade_only,europe,LOCATION,2,False
+validated_probable_trade_only,manufactured goods,COMMODITY,2,False
+validated_probable_trade_only,nomads of the lake area,GROUP,2,True
+validated_probable_trade_only,pack-horses,COMMODITY,2,False
+validated_probable_trade_only,people of lo,GROUP,2,False
+validated_probable_trade_only,sugar,COMMODITY,2,False
+validated_probable_trade_only,the desert,CONCEPT,2,True
+validated_probable_trade_only,tichurong people,GROUP,2,True
+validated_probable_trade_only,a few other commodities,COMMODITY,1,False
+validated_probable_trade_only,amdowa tribes,GROUP,1,True
+validated_probable_trade_only,availability of a reasonable amount of cash,CONCEPT,1,False
+validated_probable_trade_only,azem,CONCEPT,1,False
+validated_probable_trade_only,baggage animals,COMMODITY,1,False
+validated_probable_trade_only,baragaon,LOCATION,1,False
+validated_probable_trade_only,baskets to the owner's house,CONCEPT,1,False
+validated_probable_trade_only,bhotias of panchsati and barthapale,GROUP,1,True
+validated_probable_trade_only,british traders,GROUP,1,False
+validated_probable_trade_only,champas,GROUP,1,True
+validated_probable_trade_only,chinese and mongols,GROUP,1,False
+validated_probable_trade_only,chinese government,GROUP,1,True
+validated_probable_trade_only,chinese officials,GROUP,1,False
+validated_probable_trade_only,chinese porcelain cups,COMMODITY,1,False
+validated_probable_trade_only,daily wages,CONCEPT,1,False
+validated_probable_trade_only,dozum fair,LOCATION,1,False
+validated_probable_trade_only,fresh supplies of food,CONCEPT,1,False
+validated_probable_trade_only,grain-salt-rice circuit,CONCEPT,1,True
+validated_probable_trade_only,imports from tibet,CONCEPT,1,False
+validated_probable_trade_only,iron,COMMODITY,1,False
+validated_probable_trade_only,jansung district,LOCATION,1,False
+validated_probable_trade_only,jumla and botechaur,LOCATION,1,True
+validated_probable_trade_only,kamali zone,CONCEPT,1,False
+validated_probable_trade_only,karakoram,LOCATION,1,False
+validated_probable_trade_only,kashmiri shawl,COMMODITY,1,False
+validated_probable_trade_only,kharnak,LOCATION,1,False
+validated_probable_trade_only,knives,COMMODITY,1,False
+validated_probable_trade_only,kudo,CONCEPT,1,False
+validated_probable_trade_only,local chetris,GROUP,1,False
+validated_probable_trade_only,long dagger,COMMODITY,1,False
+validated_probable_trade_only,machine-made blankets imported from india,LOCATION,1,False
+validated_probable_trade_only,mass (with powdered cheese),CONCEPT,1,False
+validated_probable_trade_only,mountains of sand,CONCEPT,1,False
+validated_probable_trade_only,pass in the east,LOCATION,1,False
+validated_probable_trade_only,peasant families,CONCEPT,1,False
+validated_probable_trade_only,rosaries,CONCEPT,1,False
+validated_probable_trade_only,russians,GROUP,1,False
+validated_probable_trade_only,salt pans,LOCATION,1,False
+validated_probable_trade_only,semi-luxuries like tea and rice,COMMODITY,1,True
+validated_probable_trade_only,spices,COMMODITY,1,False
+validated_probable_trade_only,spiritual concerns,CONCEPT,1,False
+validated_probable_trade_only,"takayama, ryuzo",CONCEPT,1,False
+validated_probable_trade_only,"tea, tibetan boots and coats, leather belts with pockets and similar goods",COMMODITY,1,False
+validated_probable_trade_only,tea-caravan,COMMODITY,1,False
+validated_probable_trade_only,textiles,CONCEPT,1,False
+validated_probable_trade_only,thakali families,CONCEPT,1,True
+validated_probable_trade_only,the nomads,GROUP,1,False
+validated_probable_trade_only,the water,CONCEPT,1,True
+validated_probable_trade_only,"tibetan boots, coats (bakhu)",LOCATION,1,False
+validated_probable_trade_only,tibetan changpas,GROUP,1,True
+validated_probable_trade_only,tibetan fountainhead of teaching,CONCEPT,1,False
+validated_probable_trade_only,tibetan luxury goods,COMMODITY,1,False
+validated_probable_trade_only,tibetan partners,GROUP,1,True
+validated_probable_trade_only,traders from northern british india,GROUP,1,False
+validated_probable_trade_only,woolen goods,COMMODITY,1,False
+validated_probable_trade_only,yak-caravan,COMMODITY,1,False
