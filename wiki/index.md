@@ -1,6 +1,6 @@
 # Project knowledge index
 
-Last verified: 2026-11-29. Status: source-inspected working-tree snapshot; runtime
+Last verified: 2026-12-01 (conference diagram comparison; other pages retain their dates). Status: source-inspected working-tree snapshot; runtime
 and historical claims are not independently verified.
 
 This persistent wiki compiles project knowledge from existing files using the
@@ -13,7 +13,7 @@ includes pre-existing uncommitted work; it is not a description of a clean relea
 
 | Page | Contents |
 | --- | --- |
-| [Architecture](architecture.md) | Repository boundaries, data flow, orchestration and browser outputs. |
+| [Architecture](architecture.md) | Repository boundaries, data flow, orchestration, browser outputs and conference diagram alignment. |
 | [Modules](modules.md) | Every first-party Python module, its responsibilities and consumers. |
 | [Data models](data-models.md) | File schemas, identity, provenance, evidence categories and graph projections. |
 | [Dependencies and integrations](dependencies.md) | Imported packages, system tools, SDK boundaries and API endpoint inventory. |

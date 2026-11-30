@@ -47,8 +47,8 @@
   <rect class="blue" x="885" y="150" width="430" height="145" rx="12" fill="#ffffff" stroke-width="4"/>
   <text class="node-title" x="1100" y="208" text-anchor="middle">Corpus TXT</text>
   <text class="node-note" x="1100" y="253" text-anchor="middle">
-    <tspan x="1100" dy="0">Normalized and</tspan>
-    <tspan x="1100" dy="26">OCR-repaired text</tspan>
+    <tspan x="1100" dy="0">Extracted text with</tspan>
+    <tspan x="1100" dy="26">OCR fallback</tspan>
   </text>
 
   <rect class="blue" x="1610" y="150" width="430" height="145" rx="12" fill="#ffffff" stroke-width="4"/>
@@ -59,17 +59,17 @@
   </text>
 
   <rect class="amber" x="760" y="495" width="430" height="145" rx="12" fill="#ffffff" stroke-width="4"/>
-  <text class="node-title" x="975" y="553" text-anchor="middle">Selected Topics</text>
+  <text class="node-title" x="975" y="553" text-anchor="middle">Selected Categories</text>
   <text class="node-note" x="975" y="598" text-anchor="middle">
-    <tspan x="975" dy="0">Manual refinement</tspan>
-    <tspan x="975" dy="26">of modelled themes</tspan>
+    <tspan x="975" dy="0">Manual selection</tspan>
+    <tspan x="975" dy="26">of entity categories</tspan>
   </text>
 
   <rect class="amber" x="1610" y="495" width="430" height="145" rx="12" fill="#ffffff" stroke-width="4"/>
-  <text class="node-title" x="1825" y="553" text-anchor="middle">Topic Modeling</text>
+  <text class="node-title" x="1825" y="553" text-anchor="middle">Topic Modelling</text>
   <text class="node-note" x="1825" y="598" text-anchor="middle">
-    <tspan x="1825" dy="0">Unique historical</tspan>
-    <tspan x="1825" dy="26">themes</tspan>
+    <tspan x="1825" dy="0">Unique NER entity</tspan>
+    <tspan x="1825" dy="26">categories</tspan>
   </text>
 
   <rect class="green" x="160" y="850" width="430" height="145" rx="12" fill="#ffffff" stroke-width="4"/>
@@ -122,23 +122,23 @@
 
   <path class="edge" d="M 590 223 L 885 223"/>
   <rect class="label-bg" x="648" y="174" width="180" height="34" rx="8"/>
-  <text class="edge-label" x="738" y="198" text-anchor="middle">Corpus cleanup</text>
+  <text class="edge-label" x="738" y="198" text-anchor="middle">Text extraction</text>
 
   <path class="edge" d="M 1315 223 L 1610 223"/>
   <rect class="label-bg" x="1372" y="174" width="180" height="34" rx="8"/>
   <text class="edge-label" x="1462" y="198" text-anchor="middle">Entity tagging</text>
 
-  <path class="support-edge" d="M 1100 295 L 1100 365 L 1825 365 L 1825 495"/>
-  <rect class="label-bg" x="1370" y="348" width="180" height="34" rx="8"/>
-  <text class="edge-label" x="1460" y="373" text-anchor="middle">Topic input</text>
+  <path class="support-edge" d="M 1825 295 L 1825 495"/>
+  <rect class="label-bg" x="1725" y="348" width="200" height="34" rx="8"/>
+  <text class="edge-label" x="1825" y="373" text-anchor="middle">NER categories</text>
 
   <path class="edge" d="M 1610 568 L 1190 568"/>
   <rect class="label-bg" x="1310" y="518" width="180" height="34" rx="8"/>
   <text class="edge-label" x="1400" y="542" text-anchor="middle">Manual filtering</text>
 
   <path class="support-edge" d="M 975 640 L 975 720 L 375 720 L 375 850"/>
-  <rect class="label-bg" x="573" y="683" width="184" height="34" rx="8"/>
-  <text class="data-label" x="665" y="707" text-anchor="middle">Refined themes</text>
+  <rect class="label-bg" x="555" y="683" width="220" height="34" rx="8"/>
+  <text class="data-label" x="665" y="707" text-anchor="middle">Refined Themes</text>
 
   <path class="support-edge" d="M 2040 223 L 2100 223 L 2100 815 L 100 815 L 100 923 L 160 923"/>
   <rect class="label-bg" x="1960" y="681" width="130" height="34" rx="8"/>
@@ -149,10 +149,12 @@
   <text class="edge-label" x="738" y="897" text-anchor="middle">Triple building</text>
 
   <path class="edge" d="M 1315 923 L 1610 923"/>
+  <rect class="label-bg" x="1330" y="865" width="265" height="40" rx="8"/>
+  <text class="edge-label" x="1462" y="889" text-anchor="middle">Cleaning &amp; normalization</text>
 
   <path class="support-edge" d="M 1825 995 L 1825 1065 L 375 1065 L 375 1225"/>
   <rect class="label-bg" x="1000" y="1051" width="200" height="34" rx="8"/>
-  <text class="edge-label" x="1100" y="1076" text-anchor="middle">Feedback update</text>
+  <text class="edge-label" x="1100" y="1076" text-anchor="middle">Manual feedback</text>
 
   <path class="edge" d="M 590 1298 L 850 1298"/>
   <rect class="label-bg" x="642" y="1248" width="156" height="34" rx="8"/>

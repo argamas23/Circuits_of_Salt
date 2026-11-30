@@ -3,6 +3,9 @@
 Last verified: 2026-11-29. Status: specific discrepancies verified statically;
 runtime, publication and historical conclusions remain unverified.
 
+Diagram-specific reconciliation: 2026-12-01, source-inspected; prior entries
+retain their original verification scope.
+
 This register flags existing issues without modifying their source documents or
 application behavior. Append resolutions with evidence when future authorized
 work addresses them; retain uncertainty until checked. Dates/counts below are
@@ -19,6 +22,7 @@ inspection snapshots, not permanent project metrics. See [maintenance](maintenan
 | H05 — legacy legend helper root | [add_figure_legends.py](../figures/paper_pngs/add_figure_legends.py) sets `BASE` to `figures/paper_pngs`, then `REPO_ROOT = BASE.parents[2]`, which resolves above this repository, and constructs a legacy `Mine/outputs/paper_pngs` path. It falls back to local PNGs and overwrites them. Comment references missing `Mine/graph_rules.py`. | Inspect computed paths and preserve source images before any authorized use. Do not import as a harmless check: its file loop executes at import. |
 | H06 — map source does not reproduce no-title filenames | [map builder](../figures/maps/build_himalayan_salt_trade_map.py) emits titled `himalayan_salt_trade_geography_conference.*`; stored map assets have `_no_title` filenames. Map places/routes are declared in code rather than extracted from graph. | Verify provenance of no-title versions before claiming exact figure reproducibility. Coordinate/route accuracy was not reviewed. |
 | H07 — normalization scope needs stage qualification | README/report prose says OR phrases remain unchanged, but earlier [ENTITY_EXPANSIONS](../pipeline/graph_rules.py) explicitly expands `grain or dried apricots`. New [normalize_entity](../pipeline/normalize_entities.py) is more conservative. | Attribute the OR limitation to the new normalization stage, not the entire cleaning pipeline. Compare raw vs pre-stage assertions for publication examples. |
+| H08 — partially resolved; conference architecture remains a conceptual overview (2026-12-01) | [Conference PDF](../figures/Pipeline_Architecture_conference.pdf) and matching SVG/PNG now correct the NER input, OCR wording, cleaning/normalization and manual feedback; the user retains “Topic Modelling” and “Refined Themes” as conceptual labels. The original comparison and subsequent correction are recorded in [architecture](architecture.md#conference-architecture-diagram-alignment). | The user's requested scope preserves the four-stage overview; salt sentence selection, detailed config dependencies and validation/analysis remain omitted. Do not present it as an exhaustive execution diagram or proof of edge validation. |
 
 ## Unverified assumptions and implementation limits
 

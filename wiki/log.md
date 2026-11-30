@@ -52,3 +52,45 @@ count of 23 was a counting error, not a missing module.
 - Runtime, browser, paid/external services, figure generation and historical
   source verification remain unchecked. See the unresolved health register;
   maintenance depends on future agents following the project instructions.
+
+## [2026-12-01] query | Conference pipeline architecture comparison
+
+- Compared the rendered [conference architecture PDF](../figures/Pipeline_Architecture_conference.pdf)
+  with current extraction, category selection, co-occurrence, relation extraction,
+  classification, rebuild/normalization and orchestration sources. Saved the
+  source-inspected comparison in [architecture](architecture.md#conference-architecture-diagram-alignment),
+  added H08 to [documentation health](documentation-health.md) and updated the
+  [index](index.md) catalog/date scope.
+- Confirmed broad workflow alignment; recorded topic/category semantics, text
+  extraction limits, manual selection/review, the salt sentence path, aggregate
+  cleaning and omitted evidence/analysis stages. No PDF, application, configuration,
+  data or generated research outputs changed.
+- Checks passed: local links across all 10 wiki pages, page metadata, index
+  coverage, original log preserved before append, scoped sensitive-value check
+  and whitespace check. Source claims were traced to named functions; PDF labels
+  and arrows were inspected visually. No pipeline, browser, external extraction
+  service or historical accuracy test was run.
+
+## [2026-12-01] update | Minimal architecture figure correction
+
+- At the user's request, corrected only major misleading labels/arrows in the
+  [architecture SVG](../figures/Pipeline_Architecture_conference.svg): NER category
+  deduplication/selection, NER input arrow, text extraction/OCR fallback, graph
+  cleaning/normalization and manual feedback. Preserved the four-stage layout.
+- Exported matching PDF and PNG with installed Inkscape. Visually reviewed PNG
+  text/arrow layout and checked extracted PDF labels. Updated
+  [architecture](architecture.md#conference-architecture-diagram-alignment) and
+  H08 in [documentation health](documentation-health.md); the index already
+  catalogs this comparison. Earlier log entries remain unchanged.
+- Application code, runtime configuration and research data unchanged. This is a
+  conceptual overview; detailed extraction/validation/analysis branches remain
+  outside the requested figure scope. No pipeline/services were run.
+
+## [2026-12-01] update | Requested architecture terminology
+
+- Restored “Topic Modelling” and changed only the blue connector label to
+  “Refined Themes” in the [SVG](../figures/Pipeline_Architecture_conference.svg),
+  per the user's wording preference. Re-exported matching PDF and PNG; retained
+  other figure corrections and left pipeline code unchanged.
+- Reconciled [architecture](architecture.md) and [documentation health](documentation-health.md).
+  Checked SVG labels/XML and exported PDF labels. No pipeline execution needed.

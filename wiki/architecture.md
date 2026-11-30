@@ -2,6 +2,9 @@
 
 Last verified: 2026-11-29. Status: verified by source inspection; no pipeline or browser run.
 
+Conference diagram comparison verified: 2026-12-01 by source inspection and PDF
+rendering; no pipeline execution. Other sections retain their verification date.
+
 ## Purpose and boundaries
 
 The project builds a source-derived Himalayan trade relation graph to investigate
@@ -55,6 +58,59 @@ separate workflows:
 Source: [pipeline.py](../pipeline/pipeline.py), especially `run_step` and `main`;
 [Makefile](../Makefile); [rebuild_graph.py](../pipeline/rebuild_graph.py) `main`;
 [normalize_entities.py](../pipeline/normalize_entities.py) `normalize_edges`.
+
+## Conference architecture diagram alignment
+
+[Pipeline_Architecture_conference.pdf](../figures/Pipeline_Architecture_conference.pdf)
+matches the broad extraction, selection, relation and viewer workflow, but is not
+an exact execution diagram. The original version reviewed on 2026-12-01 had the
+following differences from source:
+
+- `extract_text.pdf_to_text` extracts embedded text with conditional Tesseract OCR;
+  it does not implement general corpus normalization or OCR error repair.
+- The diagram's corpus-to-topic-modeling arrow should originate at NER output.
+  `deduplicate_topics.extract_topics_from_ner_file` collects slash-prefixed entity
+  categories, not the separate scored topic labels emitted by
+  `extract_entities.process_chunk`. This is category deduplication, not a separate
+  historical theme model. Selection is an existing `selected_topics.txt` input;
+  `pipeline.main` does not pause for manual filtering.
+- The co-occurrence window is correctly shown as ±50 words. Relation extraction
+  also reads corpus sentences directly: `extract_relations.build_relevant_chunks`
+  selects anchor-pair matches OR salt-term matches, then Ollama extracts triples.
+- Between per-source triples and the browser graph, `rebuild_graph.main`
+  aggregates all result CSVs, maps relations, filters noise, prunes and calls
+  `normalize_entities.normalize_edges`. Aliases/type decisions are applied here
+  as well as separate NER-based correction; config does not feed only the latter.
+- `classify_entities.main` corrects an existing `cleaned_entities.json` before
+  rebuilding. The diagram's review loop is a human workflow: review CSV edits
+  are not automatically imported. A clean first run needs an existing entity
+  JSON for this stage; it does not classify directly from new triples alone.
+- `pipeline.main` refreshes HTML during rebuild, then runs evidence validation,
+  normalization sensitivity, network/salt analysis and salt recall auditing.
+  These branches are omitted from the diagram; the browser is not filtered to
+  validated edges. See [data models](data-models.md) and
+  [documentation health](documentation-health.md) H08.
+
+Sources: [text extraction](../pipeline/extract_text.py),
+[NER](../pipeline/extract_entities.py),
+[category deduplication](../pipeline/deduplicate_topics.py),
+[co-occurrence](../pipeline/extract_cooccurrences.py),
+[relation extraction](../pipeline/extract_relations.py),
+[classification](../pipeline/classify_entities.py),
+[rebuild](../pipeline/rebuild_graph.py),
+[normalization](../pipeline/normalize_entities.py),
+[orchestrator](../pipeline/pipeline.py).
+
+The figure was subsequently corrected on 2026-12-01 in its
+[SVG source](../figures/Pipeline_Architecture_conference.svg), with matching
+[PNG](../figures/Pipeline_Architecture_conference.png) and PDF exports. It now shows
+the user-requested heading “Topic Modelling” for NER category deduplication,
+with the blue connector labelled “Refined Themes”, selected entity categories, text extraction with
+OCR fallback, cleaning/normalization and manual feedback. The four-stage layout
+is preserved as a conceptual overview. Detailed salt sentence selection,
+configuration dependencies and validation/analysis branches remain outside its
+scope; the figure does not establish that browser edges are validated. Exports
+were checked visually and PDF labels inspected; application code was unchanged.
 
 ## Execution and persistence
 
