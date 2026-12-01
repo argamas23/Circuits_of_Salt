@@ -6,6 +6,9 @@ runtime, publication and historical conclusions remain unverified.
 Diagram-specific reconciliation: 2026-12-01, source-inspected; prior entries
 retain their original verification scope.
 
+Browser presentation sizing checked: 2026-12-01 with Node regression checks and
+Chrome zoom/PNG rendering. This does not verify historical content.
+
 This register flags existing issues without modifying their source documents or
 application behavior. Append resolutions with evidence when future authorized
 work addresses them; retain uncertainty until checked. Dates/counts below are
@@ -28,7 +31,7 @@ inspection snapshots, not permanent project metrics. See [maintenance](maintenan
 
 | ID / status | Evidence / uncertainty | Next useful check |
 | --- | --- | --- |
-| U01 — environment/reproducibility unverified | No manifest/lockfile/CI or dedicated test suite found. README lists packages not directly imported by current first-party source. Classification needs an existing entity JSON and rebuild needs existing viewer scaffolds. | Test a clean isolated checkout/environment separately; capture real supported versions only after it succeeds. |
+| U01 — environment/reproducibility unverified | Initial inspection found no manifest/lockfile/CI or dedicated test suite. The isolated [presentation check](../pipeline/tests/cytoscape_presentation.cjs) added 2026-12-01 tests viewer styling only. README lists packages not directly imported by current first-party source. Classification needs an existing entity JSON and rebuild needs existing viewer scaffolds. | Test a clean isolated checkout/environment separately; capture real supported versions only after it succeeds. |
 | U02 — resume invalidation absent | [step_done](../pipeline/pipeline.py) checks completion/output readiness, not changed source, code or settings. Classification declares no checked outputs. | Review state/provenance after any changed input; design invalidation only in separately authorized application work. |
 | U03 — service completion is not evidence completeness | [extract_entities.process_chunk](../pipeline/extract_entities.py) catches service errors and returns; [extract_triples_ollama](../pipeline/extract_relations.py) catches failures and returns no triples. Nonempty CSV/header can still satisfy orchestration readiness. | Review source-specific chunk/error coverage when extraction is actually run. No live service request was made here. |
 | U04 — existing TLS override | [extract_entities.py](../pipeline/extract_entities.py) assigns the unverified default HTTPS context. Actual SDK transport behavior was not tested. | Review transport/certificate behavior in a separate security change; wiki integration leaves source untouched. |
@@ -37,6 +40,7 @@ inspection snapshots, not permanent project metrics. See [maintenance](maintenan
 | U07 — bibliography, rights and publication status unverified | [README citation](../README.md#citation) retains a DOI placeholder and notes differing rights. Existing related-work bibliography and manuscript PDF were not independently verified. | Confirm bibliographic records, release DOI, permissions and publication claims when doing release work. Never ingest restricted text into wiki. |
 | U08 — provenance resolution has limits | `OriginalEdges` starts after legacy cleaning; `Books`/`Evidence` aggregate strings do not retain exact per-source weight allocation. Multiple result directories can contribute duplicate runs. | Return to per-source extraction and original documents for source-drop or edge-level historical claims. |
 | U09 — generated report prose is not a checked conclusion | [analyze_salt.write_interpretation](../pipeline/analyze_salt.py) emits fixed superlative/robustness claims; [analyze_network.write_interpretation](../pipeline/analyze_network.py) asserts stable community structure in template text. | Check actual metrics and robustness outputs for the specific dataset before using generated interpretation. |
+| U10 — highlighted labels can overlap at small zoom | `updatePresentationScale` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) maintains minimum screen sizes without moving nodes. Browser preview on 2026-12-01 showed improved readability but remaining overlap in the dense salt centre. | Check the chosen screenshot/export at its final display size. Increase zoom or manually spread crowded nodes; automatic label collision avoidance is not implemented. |
 
 ## Scope of this inspection
 

@@ -3,6 +3,9 @@
 Last verified: 2026-11-29. Status: observed implementation and explicit existing
 documentation; motivations beyond those sources are not established.
 
+Browser readability update verified: 2026-12-01 by automated sizing checks and
+Chrome zoom/export execution; other decisions retain their existing status.
+
 This records the current design, not new architecture proposals or reconstructed
 author intent. See [architecture](architecture.md) and [data models](data-models.md).
 
@@ -22,6 +25,7 @@ author intent. See [architecture](architecture.md) and [data models](data-models
 | Analyze an undirected projection | [analyze_salt.graph_from/node_metrics](../pipeline/analyze_salt.py): relation direction and multiplicity collapse into simple links; accepted weights sum. Degree counts neighbors; betweenness uses unweighted LCC paths, not measured route lengths. |
 | Compare multiple acceptance/type/relation views | [analyze_network.main](../pipeline/analyze_network.py), [analyze_salt.main](../pipeline/analyze_salt.py): six graph views, Louvain seeds and null/source-drop checks expose some construction sensitivity. They do not measure omitted historical relationships or eliminate source bias. |
 | Visual support uses a heuristic score | [rebuild_graph.edge_score/support](../pipeline/rebuild_graph.py): confidence, log weight, book count, endpoint degree and salt-focus bonus; strong/weak thresholds depend on group mean ±0.6 standard deviations. It is not a probability or validation status. |
+| Keep presentation highlights readable as zoom changes | `showPresentation` and `updatePresentationScale` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) compensate for zoom: labels at least 13 screen pixels, neighbouring nodes at least 14, salt at least 22. White label backgrounds and bold text distinguish the focus. Positions and graph data stay unchanged; `clearHighlight` restores base sizing and presentation PNG export retains current styling. Sizes are visual emphasis, not centrality encodings. Dense labels can overlap; see [health](documentation-health.md). |
 | Preserve only marked interpretation notes | `preserve_editable_notes` in [network](../pipeline/analyze_network.py) and [salt](../pipeline/analyze_salt.py) modules: text between editable markers survives regenerated interpretation reports; other hand-edited report text can be overwritten. |
 | Keep a Markdown-only project wiki | [llm-wiki.md](../llm-wiki.md), [AGENTS.md](../AGENTS.md): compile cross-linked knowledge in place, update index/log with changes. No raw-source copy, vector index, dependency, hook or runtime integration was needed. |
 

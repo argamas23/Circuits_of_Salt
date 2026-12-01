@@ -1,6 +1,6 @@
 # Project knowledge index
 
-Last verified: 2026-12-01 (conference diagram comparison; other pages retain their dates). Status: source-inspected working-tree snapshot; runtime
+Last verified: 2026-12-01 (conference diagram comparison and browser presentation sizing; other pages retain their dates). Status: source-inspected working-tree snapshot; selected browser checks are recorded in the log; general runtime
 and historical claims are not independently verified.
 
 This persistent wiki compiles project knowledge from existing files using the

@@ -3,6 +3,9 @@
 Last verified: 2026-11-29. Status: commands traced through source; no data-changing
 commands, service requests or figure generation executed for wiki integration.
 
+Browser presentation workflow checked: 2026-12-01 with Node assertions and
+headless Chrome, including actual PNG rendering. Other commands were not rerun.
+
 Setup remains in [README Quick Start](../README.md#quick-start). Commands below
 describe their actual scope; read [health](documentation-health.md) before using
 legacy or destructive paths. Wiki-only maintenance uses [maintenance](maintenance.md).
@@ -82,6 +85,19 @@ Open [vis viewer](../pipeline/outputs/network_visualization.html) or
 intact. Search/filter/highlight operations are browser state, not changes to graph
 data. Cytoscape paper views are ranked selections, not the strict validated
 analysis graph; exported PNGs need provenance and selection caveats.
+
+In Filters, **Salt + neighbours** and **Degree 30+ + neighbours** fade the rest
+of the currently visible graph. Highlighted nodes/names grow to minimum screen
+sizes as you zoom out; node positions remain unchanged. Click the active button
+again or Reset view to restore normal styling. **Export PNG** retains an active
+presentation view and its sizing. At very small zoom, labels can still overlap;
+slightly increase zoom or manually spread crowded nodes before capture.
+Sources: `showPresentation`, `updatePresentationScale`, `clearHighlight`,
+`exportPng` in the [viewer](../pipeline/network_cytoscape.html).
+
+Run the isolated presentation regression check with
+`node pipeline/tests/cytoscape_presentation.cjs`; it uses the bundled library and
+checks both HTML copies without invoking extraction or rebuilding graph data.
 
 After authorized graph regeneration, existing README commands build abstract panels:
 

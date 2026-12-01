@@ -2,6 +2,9 @@
 
 Last verified: 2026-11-29. Status: source-inspected; module execution not tested.
 
+Browser presentation sizing verified: 2026-12-01, automated Node checks and
+headless Chrome zoom/export checks; other modules retain their earlier scope.
+
 This is the first-party Python inventory. Paths link to implementations; symbol
 names locate the relevant behavior without brittle line numbers. Data contracts
 are in [data models](data-models.md), invocation sequences in [workflows](workflows.md).
@@ -42,7 +45,8 @@ are in [data models](data-models.md), invocation sequences in [workflows](workfl
 | [build_extended_commodity_removal.py](../figures/abstract_panels/build_extended_commodity_removal.py) | Reuses abstract figure helpers; independent removal for all commodity nodes. Plots degree ≥4 plus rice/blankets, excludes Tibetan/Indian salt groups from display only. Assertions assume certain nodes exist. |
 | [build_himalayan_salt_trade_map.py](../figures/maps/build_himalayan_salt_trade_map.py) | `xy`, `clipped`, `draw_geojson`, `main`; manually declared places/routes/zones, optional local GeoJSON background, PNG/PDF/SVG. Not generated from graph coordinates. |
 | [add_figure_legends.py](../figures/paper_pngs/add_figure_legends.py) | `font`, `add_legend`; Pillow legend overlay, copies legacy source PNGs if found, otherwise rewrites PNGs in place. Executes its file loop at import. Legacy root calculation needs review before use. |
-| [vis viewer](../pipeline/network_visualization.html), [Cytoscape viewer](../pipeline/network_cytoscape.html), [CSS](../pipeline/network_visualization.css) | Embedded graph data, event handlers and styling. Cytoscape `buildPaperView`, `runLayout`, `exportPng`, `stepComponentDrag`; see [architecture](architecture.md). |
+| [vis viewer](../pipeline/network_visualization.html), [Cytoscape viewer](../pipeline/network_cytoscape.html), [CSS](../pipeline/network_visualization.css) | Embedded graph data, event handlers and styling. Cytoscape `buildPaperView`, `runLayout`, `exportPng`, `stepComponentDrag`; `showPresentation`/`updatePresentationScale` keep highlighted nodes and labels readable on zoom; `clearHighlight` removes size overrides. The [output copy](../pipeline/outputs/network_cytoscape.html) carries the same behavior. See [architecture](architecture.md). |
+| [cytoscape_presentation.cjs](../pipeline/tests/cytoscape_presentation.cjs) | Node assert checks against both viewer files using bundled Cytoscape: presentation membership, minimum screen sizes, reset and unchanged data. No external dependencies or research pipeline execution. |
 
 Bundled third-party JS under [pipeline/lib/](../pipeline/lib/) is a runtime asset,
 not project-authored logic. Legacy Ladakh HTML/JS/XML under

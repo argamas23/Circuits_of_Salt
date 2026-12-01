@@ -94,3 +94,24 @@ count of 23 was a counting error, not a missing module.
   other figure corrections and left pipeline code unchanged.
 - Reconciled [architecture](architecture.md) and [documentation health](documentation-health.md).
   Checked SVG labels/XML and exported PDF labels. No pipeline execution needed.
+
+## [2026-12-01] update | Readable Cytoscape presentation highlights
+
+- Updated `showPresentation`, `updatePresentationScale` and `clearHighlight` in
+  the [viewer](../pipeline/network_cytoscape.html) and its
+  [output copy](../pipeline/outputs/network_cytoscape.html). Highlighted labels
+  keep at least 13 screen pixels, neighbour nodes 14, salt 22, with white label
+  backgrounds. Zoom updates sizing; clearing restores it. Data and positions
+  are unchanged; existing presentation PNG export retains these styles.
+- Added the isolated [Node regression check](../pipeline/tests/cytoscape_presentation.cjs).
+  Both HTML copies passed sizing across four zoom levels, reset and unchanged
+  synthetic-data assertions. Headless Chrome passed three zoom levels and
+  actual PNG rendering with the active presentation styles; preview inspected.
+- Reconciled [modules](modules.md), [decisions](decisions.md),
+  [workflows](workflows.md), [health](documentation-health.md) and the
+  [index](index.md). U10 records remaining label overlap at small zoom.
+- No extraction, corpus analysis or historical verification was run. No dataset,
+  static research figure, configuration or dependency was changed.
+- Final checks passed: wiki local links, metadata and index coverage; log prefix
+  preserved; embedded JSON unchanged in both viewers; diff reviewed for scope,
+  sensitive material and whitespace. No sensitive values were added.

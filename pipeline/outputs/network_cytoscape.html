@@ -287,7 +287,7 @@
         { selector: '.highlight', style: { 'border-width': 3, 'z-index': 20 } },
         { selector: 'edge.highlight', style: { 'width': 5, 'opacity': 1, 'z-index': 20 } },
         { selector: '.neighbor', style: { 'border-width': 3, 'z-index': 15 } },
-        { selector: 'node.presentation-focus', style: { 'font-weight': 'bold', 'border-width': 3, 'opacity': 1, 'text-opacity': 1, 'z-index': 20 } },
+        { selector: 'node.presentation-focus', style: { 'font-weight': 'bold', 'border-width': 3, 'opacity': 1, 'text-opacity': 1, 'text-valign': 'bottom', 'text-background-color': '#ffffff', 'text-background-opacity': 0.92, 'z-index': 20 } },
         { selector: 'edge.presentation-focus', style: { 'width': 5, 'opacity': 1, 'text-opacity': 1, 'z-index': 20 } },
         {
           selector: 'node.paper-export',
@@ -551,7 +551,26 @@
       presentationMode = null;
       document.getElementById('salt-neighbours-button').setAttribute('aria-pressed', 'false');
       document.getElementById('degree-neighbours-button').setAttribute('aria-pressed', 'false');
+      cy.nodes('.presentation-focus').removeStyle('width height font-size text-max-width text-margin-y text-background-padding');
       cy.elements().removeClass('faded highlight neighbor presentation-focus');
+    }
+
+    function updatePresentationScale() {
+      const zoom = cy.zoom();
+      cy.batch(function() {
+        cy.nodes('.presentation-focus').forEach(function(node) {
+          // Keep the highlighted names readable in a zoomed-out screenshot.
+          const size = Math.max(node.data('size') * 1.4, (node.id() === 'salt' ? 22 : 14) / zoom);
+          node.style({
+            'width': size,
+            'height': size,
+            'font-size': Math.ceil(Math.max(18, 13 / zoom)),
+            'text-max-width': 150 / zoom,
+            'text-margin-y': 5 / zoom,
+            'text-background-padding': 2 / zoom
+          });
+        });
+      });
     }
 
     function showPresentation(mode) {
@@ -572,6 +591,7 @@
         seeds.addClass('highlight');
       });
       presentationMode = mode;
+      updatePresentationScale();
       document.getElementById(mode === 'salt' ? 'salt-neighbours-button' : 'degree-neighbours-button')
         .setAttribute('aria-pressed', 'true');
     }
@@ -913,6 +933,7 @@
     cy.on('mouseover', 'node, edge', showTooltip);
     cy.on('mouseout', 'node, edge', hideTooltip);
     cy.on('pan zoom drag', hideTooltip);
+    cy.on('zoom', updatePresentationScale);
     document.getElementById('reset-button').addEventListener('click', resetView);
     document.getElementById('layout-button').addEventListener('click', runLayout);
     document.getElementById('focus-button').addEventListener('click', showResearchFocus);
