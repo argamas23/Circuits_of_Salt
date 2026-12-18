@@ -115,3 +115,102 @@ count of 23 was a counting error, not a missing module.
 - Final checks passed: wiki local links, metadata and index coverage; log prefix
   preserved; embedded JSON unchanged in both viewers; diff reviewed for scope,
   sensitive material and whitespace. No sensitive values were added.
+
+## [2026-12-01] update | Separate crowded presentation labels
+
+- Updated the [viewer](../pipeline/network_cytoscape.html) and its
+  [output copy](../pipeline/outputs/network_cytoscape.html):
+  `placePresentationLabels` measures rendered names;
+  `findPresentationLabelOffset` chooses nearby free positions avoiding other
+  highlighted labels and nodes. Recalculate on zoom and after dragging. Clear
+  removes text offsets; existing sizes, fading, graph positions and data remain.
+- Extended [regression checks](../pipeline/tests/cytoscape_presentation.cjs) with
+  collision geometry, unchanged positions and restored label offsets. Both HTML
+  copies passed. Chrome checked actual salt label boxes at zoom 0.12/0.25/0.5
+  and the larger degree-30+ view at 0.12 with no label-to-label overlaps. Actual
+  presentation PNG rendering passed and the screenshot was visually inspected.
+- Updated [modules](modules.md), [decisions](decisions.md),
+  [workflows](workflows.md), [index](index.md) and U10 in
+  [health](documentation-health.md). Very low zoom can displace labels beyond
+  the viewport or farther from their nodes; no leader lines or graph relayout
+  were added. No extraction, analysis or historical verification was run.
+- Final checks: local wiki links, metadata, index coverage, append-only log,
+  embedded JSON preservation, source/test diff and whitespace. No sensitive
+  values, research data or static figures were added or changed.
+
+## [2026-12-01] update | Move highlighted nodes with their labels
+
+- Replaced label-only spacing in the [viewer](../pipeline/network_cytoscape.html)
+  and [output copy](../pipeline/outputs/network_cytoscape.html) at the user's
+  request. `spreadPresentationNodes`/`findPresentationOffset` pack each rendered
+  highlighted node and attached name as one block, avoiding node/node,
+  node/label and label/label overlaps among highlighted blocks. Background
+  fading and minimum readable sizes are retained.
+- `presentationPositions` snapshots highlighted node positions. Zoom recomputes
+  from the snapshot; clearing restores it. Run layout clears presentation first.
+  During presentation, dragging updates only the dragged node's saved position
+  before repacking; ordinary component dragging is unchanged outside this mode.
+- Extended [regression checks](../pipeline/tests/cytoscape_presentation.cjs):
+  both viewer copies pass block separation, zoom sizing, no cumulative drift,
+  reset/restoration and unchanged data. Chrome tested complete rendered blocks
+  in salt mode at 0.12/0.25/0.5 and degree mode at 0.12, with no pairwise block
+  overlap. Original positions restored on toggle-off; actual PNG rendering
+  passed. Screenshot inspected for visible points beside their attached names.
+- Reconciled [modules](modules.md), [decisions](decisions.md),
+  [workflows](workflows.md), U10 in [health](documentation-health.md) and
+  [index](index.md). This supersedes the earlier label-only, fixed-node behavior;
+  earlier log entries remain as dated evidence. Whole blocks can still extend
+  outside the viewport at extreme zoom; faded background nodes/edge crossings
+  are outside foreground collision packing.
+- No graph assertions, embedded data, static research figures, dependencies or
+  extraction/analysis outputs were changed. No historical verification or paid
+  service calls were performed. Wiki links/metadata/catalog, append-only log,
+  JSON preservation and diff whitespace/sensitive-material checks passed.
+
+## [2026-12-02] query | Salt viewer degree versus neighbours
+
+- Inspected [graph_stats](../pipeline/rebuild_graph.py) and counted embedded
+  Salt edges in both Cytoscape copies and the primary vis viewer: 52 incident
+  relation rows, 47 distinct neighbours.
+- Updated [data models](data-models.md#viewer-degree); reviewed index coverage
+  and existing architecture cross-reference. Added source links resolve.
+- Read-only data checks; no browser execution, regeneration or historical
+  evidence verification. No application or data files changed.
+
+## [2026-12-02] query | Correct numbers for conference abstract
+
+- Read current [validation records](../pipeline/outputs/edge_validation.csv),
+  [graph diagnostics](../pipeline/outputs/network_analysis/graph_diagnostics.csv),
+  [salt centrality](../pipeline/outputs/salt_analysis/salt_centrality.csv) and
+  [removal](../pipeline/outputs/salt_analysis/salt_removal.csv), checking
+  `graph_from`, `lcc` and evidence-classification semantics in current code.
+- Read-only in-memory recomputation confirmed 19 represented source IDs,
+  1,511 records / 1,256 Validated, validated components 115 -> 131 after salt
+  removal, and first commodity betweenness rank in all six views. Salt is fourth
+  overall in the main validated view. Reports' corresponding metrics match;
+  the stored corpus report retains older relation counts.
+- Saved the dated synthesis in [decisions](decisions.md), reconciled H04 in
+  [health](documentation-health.md), and updated [index](index.md) verification
+  scope. Draft corrected in chat; no abstract file or research output written.
+- No extraction, report regeneration or independent historical/source-text
+  validation. Wiki link/metadata/catalog, append-only log and scoped diff checks
+  passed; no sensitive source material was added.
+
+## [2026-12-02] query | Explain increased relations after normalization
+
+- Traced `normalize_entity`, `normalize_rows` and `normalize_edges` in
+  [normalization source](../pipeline/normalize_entities.py). Recomputed baseline,
+  alias-only and normalized assertion counts without writing research outputs.
+  Normalized directed keys exactly match current production records.
+- Confirmed 1,475 baseline records; aliases yield 1,469 unique keys, and explicit
+  list splitting yields 1,511. Twenty baseline records expand (+43 assertion
+  rows), one self-loop is omitted, and six duplicate keys aggregate. Stored
+  validated graph links are 1,184 -> 1,175 -> 1,206 across these scenarios.
+- Saved this dated explanation in [data models](data-models.md) and reconciled
+  the [index](index.md) verification scope. Counts measure representations;
+  splitting reuses original evidence and can imply a cross-product when both
+  endpoints are lists. No additional source evidence is established by it.
+- Local wiki paths, metadata/catalog and append-only log checked; scoped diff
+  whitespace and sensitive-material review passed. No code, configuration,
+  research data or generated research output changed; no source-text entailment
+  review, extraction or report regeneration was performed.

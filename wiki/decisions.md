@@ -3,6 +3,9 @@
 Last verified: 2026-11-29. Status: observed implementation and explicit existing
 documentation; motivations beyond those sources are not established.
 
+Abstract metrics verified: 2026-12-02 by CSV inspection and read-only graph
+recomputation; see the dated section below.
+
 Browser readability update verified: 2026-12-01 by automated sizing checks and
 Chrome zoom/export execution; other decisions retain their existing status.
 
@@ -25,9 +28,37 @@ author intent. See [architecture](architecture.md) and [data models](data-models
 | Analyze an undirected projection | [analyze_salt.graph_from/node_metrics](../pipeline/analyze_salt.py): relation direction and multiplicity collapse into simple links; accepted weights sum. Degree counts neighbors; betweenness uses unweighted LCC paths, not measured route lengths. |
 | Compare multiple acceptance/type/relation views | [analyze_network.main](../pipeline/analyze_network.py), [analyze_salt.main](../pipeline/analyze_salt.py): six graph views, Louvain seeds and null/source-drop checks expose some construction sensitivity. They do not measure omitted historical relationships or eliminate source bias. |
 | Visual support uses a heuristic score | [rebuild_graph.edge_score/support](../pipeline/rebuild_graph.py): confidence, log weight, book count, endpoint degree and salt-focus bonus; strong/weak thresholds depend on group mean ±0.6 standard deviations. It is not a probability or validation status. |
-| Keep presentation highlights readable as zoom changes | `showPresentation` and `updatePresentationScale` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) compensate for zoom: labels at least 13 screen pixels, neighbouring nodes at least 14, salt at least 22. White label backgrounds and bold text distinguish the focus. Positions and graph data stay unchanged; `clearHighlight` restores base sizing and presentation PNG export retains current styling. Sizes are visual emphasis, not centrality encodings. Dense labels can overlap; see [health](documentation-health.md). |
+| Keep presentation highlights readable as zoom changes | `showPresentation` and `updatePresentationScale` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) compensate for zoom: labels at least 13 screen pixels, neighbouring nodes at least 14, salt at least 22. White label backgrounds and bold text distinguish the focus. Graph data stay unchanged; presentation PNG export retains current positions and styling. Sizes are visual emphasis, not centrality encodings. `spreadPresentationNodes` measures each node and its attached label as one block, and `findPresentationOffset` moves overlapping blocks into free space. Salt and high-degree nodes receive placement priority. Original highlighted positions are saved before presentation and restored on clear; zoom recalculation starts from that snapshot to prevent drift. Dragging during presentation moves only the dragged node, updates its saved position, then repacks; normal component dragging remains available outside presentation. Blocks may extend beyond the viewport at extreme zoom. See [health](documentation-health.md). |
 | Preserve only marked interpretation notes | `preserve_editable_notes` in [network](../pipeline/analyze_network.py) and [salt](../pipeline/analyze_salt.py) modules: text between editable markers survives regenerated interpretation reports; other hand-edited report text can be overwritten. |
 | Keep a Markdown-only project wiki | [llm-wiki.md](../llm-wiki.md), [AGENTS.md](../AGENTS.md): compile cross-linked knowledge in place, update index/log with changes. No raw-source copy, vector index, dependency, hook or runtime integration was needed. |
+
+## Abstract number check, 2026-12-02
+
+Status: read-only CSV inspection and in-memory graph recomputation; historical
+source support was not independently revalidated. This is a dated snapshot.
+
+- [edge_validation.csv](../pipeline/outputs/edge_validation.csv) contains 1,511
+  cleaned relation records: 1,256 Validated, 140 Probable and 115 Missing, with
+  19 distinct nonempty `Books` identifiers. This verifies sources represented
+  in the graph, not a separate claim that every work consulted entered it.
+- `graph_from`/`lcc` in [analyze_salt.py](../pipeline/analyze_salt.py), using the
+  existing category/relation/type filters, reproduce the stored
+  [graph diagnostics](../pipeline/outputs/network_analysis/graph_diagnostics.csv):
+  the validated projection has 1,117 nodes, 1,206 simple undirected links and
+  115 components. Removing salt gives 131 components, an increase of 16.
+- Exact unweighted LCC betweenness recomputation places salt first among
+  commodities in all six analysis views. In the main validated view its value
+  is 0.1879755694505842 and it ranks fourth among all nodes, not first overall.
+  These values match [salt centrality](../pipeline/outputs/salt_analysis/salt_centrality.csv)
+  and [removal](../pipeline/outputs/salt_analysis/salt_removal.csv).
+- Abstracts should describe cleaned relation records separately from projected
+  graph links. `Validated` is the pipeline category: `validation_category` in
+  [validate_evidence.py](../pipeline/validate_evidence.py) accepts text/phrase
+  matching or retained reference decisions, not independent predicate review.
+  [deduplicate_topics.extract_topics_from_ner_file](../pipeline/deduplicate_topics.py)
+  deduplicates NER categories; describing that stage as entity-category selection
+  avoids implying a separate topic model. See H04/U05 in
+  [documentation health](documentation-health.md).
 
 Generated interpretation sentences such as salt's superlative centrality claim
 are template text in code, not assertions that automatically prove themselves on

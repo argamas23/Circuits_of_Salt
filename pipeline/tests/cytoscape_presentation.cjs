@@ -25,12 +25,22 @@ for (const file of ['network_cytoscape.html', 'outputs/network_cytoscape.html'])
   const start = html.indexOf('    let presentationMode = null;');
   const end = html.indexOf('    function applyFilters(', start);
   assert(start >= 0 && end > start);
-  const api = new Function('cy', 'document', html.slice(start, end) + '\nreturn { showPresentation, updatePresentationScale, clearHighlight };')(cy, document);
+  const api = new Function('cy', 'document', html.slice(start, end) + '\nreturn { showPresentation, updatePresentationScale, clearHighlight, findPresentationOffset };')(cy, document);
+  const occupied = [{ x1: -12, x2: 12, y1: -12, y2: 12 }];
+  for (let i = 0; i < 48; i++) {
+    const placed = api.findPresentationOffset({ x1: -45, x2: 45, y1: 0, y2: 22 }, occupied);
+    assert(occupied.every(box => placed.box.x2 <= box.x1 - 4 || placed.box.x1 >= box.x2 + 4
+      || placed.box.y2 <= box.y1 - 4 || placed.box.y1 >= box.y2 + 4));
+    occupied.push(placed.box);
+  }
   const original = JSON.stringify(cy.nodes().map(n => n.data()));
+  const positions = JSON.stringify(cy.nodes().map(n => n.position()));
   for (const mode of ['salt', 'degree']) {
     api.showPresentation(mode);
     assert.equal(cy.nodes('.presentation-focus').length, 2);
     assert(cy.getElementById('other').hasClass('faded'));
+    assert.notEqual(JSON.stringify(cy.nodes().map(n => n.position())), positions);
+    assert.equal(parseFloat(cy.getElementById('neighbour').style('text-margin-x')), 0);
     for (const zoom of [0.12, 0.25, 0.5, 1]) {
       cy.zoom(zoom);
       api.updatePresentationScale();
@@ -39,13 +49,21 @@ for (const file of ['network_cytoscape.html', 'outputs/network_cytoscape.html'])
         assert(parseFloat(node.style('width')) * zoom >= 14 - 1e-6);
       }
       assert(parseFloat(cy.getElementById('salt').style('width')) * zoom >= 22 - 1e-6);
+      const a = cy.getElementById('salt').renderedBoundingBox();
+      const b = cy.getElementById('neighbour').renderedBoundingBox();
+      assert(a.x2 <= b.x1 - 4 || a.x1 >= b.x2 + 4 || a.y2 <= b.y1 - 4 || a.y1 >= b.y2 + 4);
+      const placed = JSON.stringify(cy.nodes().map(n => n.position()));
+      api.updatePresentationScale();
+      assert.equal(JSON.stringify(cy.nodes().map(n => n.position())), placed, 'repeated sizing must not drift');
     }
     api.clearHighlight();
     assert.equal(cy.nodes('.presentation-focus, .faded').length, 0);
     assert.equal(parseFloat(cy.getElementById('salt').style('width')), 20);
     assert.equal(parseFloat(cy.getElementById('salt').style('font-size')), 13);
     assert.equal(JSON.stringify(cy.nodes().map(n => n.data())), original);
+    assert.equal(JSON.stringify(cy.nodes().map(n => n.position())), positions);
+    assert.equal(parseFloat(cy.getElementById('salt').style('text-margin-x')), 0);
   }
   cy.destroy();
-  console.log(`${file}: presentation sizing, zoom, reset and data checks passed`);
+  console.log(`${file}: node/label block collision, sizing, zoom, restoration and data checks passed`);
 }

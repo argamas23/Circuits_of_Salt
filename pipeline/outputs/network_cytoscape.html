@@ -476,6 +476,7 @@
     }
 
     function runLayout() {
+      clearHighlight();
       graphStatus.hidden = false;
       graphStatus.classList.remove('error');
       graphStatus.textContent = 'Arranging the knowledge graph...';
@@ -546,19 +547,60 @@
     }
 
     let presentationMode = null;
+    const presentationPositions = new Map();
 
     function clearHighlight() {
       presentationMode = null;
+      cy.batch(function() {
+        presentationPositions.forEach(function(position, id) {
+          cy.getElementById(id).position(position);
+        });
+      });
+      presentationPositions.clear();
       document.getElementById('salt-neighbours-button').setAttribute('aria-pressed', 'false');
       document.getElementById('degree-neighbours-button').setAttribute('aria-pressed', 'false');
-      cy.nodes('.presentation-focus').removeStyle('width height font-size text-max-width text-margin-y text-background-padding');
+      cy.nodes('.presentation-focus').removeStyle('width height font-size text-max-width text-margin-x text-margin-y text-background-padding');
       cy.elements().removeClass('faded highlight neighbor presentation-focus');
+    }
+
+    function findPresentationOffset(box, occupied) {
+      for (let radius = 0; ; radius += 12) {
+        const offsets = [[0, radius], [radius, 0], [-radius, 0], [0, -radius],
+          [radius, radius], [-radius, radius], [radius, -radius], [-radius, -radius]];
+        for (const [x, y] of offsets) {
+          const candidate = { x1: box.x1 + x, x2: box.x2 + x,
+            y1: box.y1 + y, y2: box.y2 + y };
+          const overlaps = occupied.some(function(other) {
+            return candidate.x1 < other.x2 + 4 && candidate.x2 > other.x1 - 4
+              && candidate.y1 < other.y2 + 4 && candidate.y2 > other.y1 - 4;
+          });
+          if (!overlaps) return { x: x, y: y, box: candidate };
+        }
+      }
+    }
+
+    function spreadPresentationNodes() {
+      const nodes = cy.nodes('.presentation-focus').toArray().sort(function(a, b) {
+        return (b.id() === 'salt') - (a.id() === 'salt')
+          || b.data('degree') - a.data('degree') || a.id().localeCompare(b.id());
+      });
+      const occupied = [];
+      nodes.forEach(function(node) {
+        const box = node.renderedBoundingBox({ includeLabels: true,
+          includeOverlays: false, includeUnderlays: false });
+        const offset = findPresentationOffset(box, occupied);
+        node.position({ x: node.position('x') + offset.x / cy.zoom(),
+          y: node.position('y') + offset.y / cy.zoom() });
+        occupied.push(offset.box);
+      });
     }
 
     function updatePresentationScale() {
       const zoom = cy.zoom();
       cy.batch(function() {
         cy.nodes('.presentation-focus').forEach(function(node) {
+          const original = presentationPositions.get(node.id());
+          if (original) node.position(original);
           // Keep the highlighted names readable in a zoomed-out screenshot.
           const size = Math.max(node.data('size') * 1.4, (node.id() === 'salt' ? 22 : 14) / zoom);
           node.style({
@@ -566,11 +608,13 @@
             'height': size,
             'font-size': Math.ceil(Math.max(18, 13 / zoom)),
             'text-max-width': 150 / zoom,
+            'text-margin-x': 0,
             'text-margin-y': 5 / zoom,
             'text-background-padding': 2 / zoom
           });
         });
       });
+      spreadPresentationNodes();
     }
 
     function showPresentation(mode) {
@@ -585,6 +629,9 @@
         return nodes.contains(edge.source()) && nodes.contains(edge.target());
       });
       const focus = nodes.union(edges);
+      nodes.forEach(function(node) {
+        presentationPositions.set(node.id(), { x: node.position('x'), y: node.position('y') });
+      });
       cy.batch(function() {
         visible.not(focus).addClass('faded');
         focus.addClass('presentation-focus');
@@ -927,9 +974,19 @@
         fitVisible();
       }
     });
-    cy.on('grab', 'node', function(evt) { startComponentDrag(evt.target); });
-    cy.on('drag', 'node', function(evt) { dragComponent(evt.target); });
-    cy.on('free', 'node', function(evt) { releaseComponentDrag(evt.target); });
+    cy.on('grab', 'node', function(evt) { if (!presentationMode) startComponentDrag(evt.target); });
+    cy.on('drag', 'node', function(evt) { if (!presentationMode) dragComponent(evt.target); });
+    cy.on('free', 'node', function(evt) {
+      if (!presentationMode) {
+        releaseComponentDrag(evt.target);
+        return;
+      }
+      const node = evt.target;
+      if (presentationPositions.has(node.id())) {
+        presentationPositions.set(node.id(), { x: node.position('x'), y: node.position('y') });
+      }
+      updatePresentationScale();
+    });
     cy.on('mouseover', 'node, edge', showTooltip);
     cy.on('mouseout', 'node, edge', hideTooltip);
     cy.on('pan zoom drag', hideTooltip);

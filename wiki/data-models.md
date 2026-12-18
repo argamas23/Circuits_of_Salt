@@ -91,6 +91,52 @@ selects `review` rows. [Applied audit](../pipeline/outputs/entity_normalization_
 records changed labels and omitted self-loops. These are generated review aids;
 decisions belong in the rule table rather than edits to generated CSVs.
 
+## Why normalization can increase relation counts
+
+Last verified: 2026-12-02. Status: current normalization functions executed in
+memory on the saved baseline; resulting assertion keys match production exactly.
+No artifacts were regenerated.
+
+`normalize_entity`/`normalize_rows` in
+[normalize_entities.py](../pipeline/normalize_entities.py) perform both alias
+consolidation and explicit known-commodity AND-list decomposition. In the current
+[baseline](../pipeline/outputs/normalization_baseline_edges.csv), read-only
+recomputation gives:
+
+| Stage | Expanded assertion rows | Unique directed relation keys |
+| --- | ---: | ---: |
+| Before this normalization stage | 1,475 | 1,475 |
+| Aliases only | 1,474 | 1,469 |
+| Aliases plus list decomposition | 1,517 | 1,511 |
+
+Twenty baseline records expand to multiple assertions, adding 43 rows; one
+self-loop is omitted, then six duplicate normalized keys aggregate. Thus
+1,475 - 1 + 43 - 6 = 1,511. An endpoint such as `tea and tobacco` becomes two
+commodity endpoints with the same original relation/evidence; when both endpoints
+split, the implementation emits their cross-product. This increases represented
+relations without providing additional independent source evidence.
+
+The stored [sensitivity table](../pipeline/outputs/normalization_sensitivity.csv)
+reports validated simple-graph links changing from 1,184 (legacy) to 1,175
+(aliases) to 1,206 (aliases plus splitting), while validated nodes change from
+1,171 to 1,117 to 1,117. Merging alone reduces links; list decomposition more
+than offsets that reduction. These graph links differ from CSV relation records.
+See [decisions](decisions.md#abstract-number-check-2026-12-02) and
+[health](documentation-health.md) for snapshot/evidence limitations.
+
+## Viewer degree
+
+Last verified: 2026-12-02. Status: source-inspected and embedded viewer data
+counted; no browser execution or regeneration.
+
+Viewer `degree` counts incident directed relation rows, not distinct neighbours:
+[rebuild_graph.graph_stats](../pipeline/rebuild_graph.py) increments each endpoint
+once per `(source, relation, target)` key. In the inspected
+[Cytoscape viewer](../pipeline/network_cytoscape.html), Salt has 52 incident edges
+and 47 distinct neighbours; five neighbours each have two relation rows. This
+differs from the simple-graph degree used by analysis below. See also
+[architecture](architecture.md#static-viewers).
+
 ## Evidence view and analysis projection
 
 [validate_evidence.validation_category](../pipeline/validate_evidence.py) checks

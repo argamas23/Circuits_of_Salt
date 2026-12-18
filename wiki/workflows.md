@@ -88,11 +88,16 @@ analysis graph; exported PNGs need provenance and selection caveats.
 
 In Filters, **Salt + neighbours** and **Degree 30+ + neighbours** fade the rest
 of the currently visible graph. Highlighted nodes/names grow to minimum screen
-sizes as you zoom out; node positions remain unchanged. Click the active button
-again or Reset view to restore normal styling. **Export PNG** retains an active
-presentation view and its sizing. At very small zoom, labels can still overlap;
-slightly increase zoom or manually spread crowded nodes before capture.
-Sources: `showPresentation`, `updatePresentationScale`, `clearHighlight`,
+sizes as you zoom out. Each highlighted node and its name are spaced together
+as one block, keeping the name directly below its visible point. This avoids
+node/node, node/label and label/label overlaps among highlighted blocks. Zoom
+recalculates from saved positions rather than accumulating movement. Click the
+active button again or Reset view to restore the pre-presentation layout and
+normal styling. **Export PNG** retains the current presentation layout. Dragging
+in presentation moves only that node and updates its saved position before
+repacking; outside presentation the existing component drag behavior remains.
+At extreme zoom, blocks may extend beyond the viewport; inspect screenshot framing.
+Sources: `showPresentation`, `updatePresentationScale`, `spreadPresentationNodes`, `clearHighlight`,
 `exportPng` in the [viewer](../pipeline/network_cytoscape.html).
 
 Run the isolated presentation regression check with
