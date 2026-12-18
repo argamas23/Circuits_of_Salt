@@ -6923,7 +6923,7 @@ CentralAsia_Tibet_Vol2,227,Commodity circuits,no,yes,camels -[depends_on/Commodi
 Sacks, Turdu Bai standing in Front of the Dromedary
 Sirkin and Chernoff with the two Baby Camels
 ."
-CentralAsia_Tibet_Vol2,234,Commodity circuits|Social actors,no,yes,cossacks -[trades_with/Commodity circuits]-> the shepherds | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"2 1 1
+CentralAsia_Tibet_Vol2,234,Commodity circuits|Social actors,no,yes,cossacks -[trades_with/Commodity circuits]-> the shepherds | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"2 1 1
 Our Camp at Unkurluk, Looking up the Side-Glen
 215
 Buying Sheep from the Shepherds of Unkurluk
@@ -7012,7 +7012,7 @@ CentralAsia_Tibet_Vol2,597,Commodity circuits,no,no,,"My worthy boatman
 received my proposal, to convert the two halves of the boat into
 a tent, with a look of polite scepticism ; but he very soon realised
 the ingenuity of the idea."
-CentralAsia_Tibet_Vol2,604,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"By this we were half-frozen, and I had lost all feeling
+CentralAsia_Tibet_Vol2,604,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"By this we were half-frozen, and I had lost all feeling
 in my feet, although they were protected by four pairs of
 woollen stockings and a pair of huge boots, lined with sheepskin with the wool still on, which Ali Ahun had made for me."
 CentralAsia_Tibet_Vol2,608,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"2 Fahr., but the weather was magnificent as we started
@@ -7306,13 +7306,13 @@ CentralAsia_Tibet_Vol2,1053,Commodity circuits,no,yes,kara-koshun -[connects_to/
 just above it a heavy stone, fixed in such a way that, when the
 fox crept into the tunnel, the stone would crash down upon
 him and kill him."
-CentralAsia_Tibet_Vol2,1078,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Just as we were pulling up, a flock of
+CentralAsia_Tibet_Vol2,1078,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Just as we were pulling up, a flock of
 arkharis, or wild sheep, scrambled with the agility and sureness
 of monkeys up the crags beside the path."
 CentralAsia_Tibet_Vol2,1079,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"But, when they
 stopped to regard the caravan, Shagdur crept in underneath
 them."
-CentralAsia_Tibet_Vol2,1081,Commodity circuits,no,yes,lama -[negotiates_with/Political economy]-> shagdur | q e tibetans -[trades_with/Commodity circuits]-> sheep | shagdur -[connects_to/Route/place circuits]-> mongol encampments | shagdur -[depends_on/Commodity circuits]-> doctor shawe | shagdur -[extracts_from/Commodity circuits]-> river tsangar-shar,"If these wild
+CentralAsia_Tibet_Vol2,1081,Commodity circuits,no,yes,lama -[negotiates_with/Political economy]-> shagdur | shagdur -[connects_to/Route/place circuits]-> mongol encampments | shagdur -[depends_on/Commodity circuits]-> doctor shawe | shagdur -[extracts_from/Commodity circuits]-> river tsangar-shar | shagdur -[governs/Political economy]-> party,"If these wild
 sheep chance to slip or slide along their craggy pathways, they
 are said always to fall on their horns ; and certainly Shagdur's
 victim proved the truth of the observation, for he came down
@@ -7334,7 +7334,7 @@ CentralAsia_Tibet_Vol2,1106,Commodity circuits|Route/place circuits,no,yes,carav
 it took us a good two hours to get up to them ; but, once there,
 the animals were turned loose to graze all night : there was no
 fear of them running away from a spot like that."
-CentralAsia_Tibet_Vol2,1108,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"Accordingly, making for them, we came first upon three yurts,
+CentralAsia_Tibet_Vol2,1108,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> cattle,"Accordingly, making for them, we came first upon three yurts,
 with large numbers of cattle, horses, and sheep grazing in the
 vicinity."
 CentralAsia_Tibet_Vol2,1113,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals,"They readily sold us what provisions
@@ -7500,7 +7500,7 @@ CentralAsia_Tibet_Vol2,1375,Commodity circuits,no,yes,camels -[depends_on/Commod
 wild camels' tracks were now all directed towards the north-east,
 evidently making for the mysterious spring which we no doubt
 left behind us a few days ago."
-CentralAsia_Tibet_Vol2,1382,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The unfortunate
+CentralAsia_Tibet_Vol2,1382,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The unfortunate
 men had to content themselves with bread and a few fragments
 of ice for their supper, and then made haste to creep in underneath their sheep-skins."
 CentralAsia_Tibet_Vol2,1383,Commodity circuits,no,no,,"I managed to get a cup of tea, although
@@ -7671,7 +7671,7 @@ CentralAsia_Tibet_Vol2,1601,Commodity circuits,no,yes,lamas -[controls/Political
 cloth, precisely like that which the lamas wear a t the present
 
 A Copper Lamp from Mu-Ian."
-CentralAsia_Tibet_Vol2,1602,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> cattle | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"day, felt rags, tufts of brown human hair, bones of sheep and
+CentralAsia_Tibet_Vol2,1602,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> cattle | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"day, felt rags, tufts of brown human hair, bones of sheep and
 cattle, soles of Chinese shoes, a leaden utensil, remarkably wellpreserved pieces of rope, shards of clay pottery with simple
 ornamentation, an earring, Chinese coins, and so forth, and so
 forth."
@@ -7686,7 +7686,7 @@ delicious, for we had had nothing to drink all day."
 CentralAsia_Tibet_Vol2,1757,Commodity circuits,no,no,,"I t would certainly be no exaggeration to say that every
 grain of sand inside those walls was riddled, as it were, through
 a sieve."
-CentralAsia_Tibet_Vol2,1758,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Two feet under the surface, buried under the accumulated sand, we came across what may best be described as a dustheap or "" kitchen-midden,"" containing a number of precious
+CentralAsia_Tibet_Vol2,1758,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Two feet under the surface, buried under the accumulated sand, we came across what may best be described as a dustheap or "" kitchen-midden,"" containing a number of precious
 rarities, such as rags of carpet, pieces of shoe-leather, sheep bones,
 grain and stalks of wheat and rice, vertebrae of fish, and underneath all this rubbish--over 200 strips of paper, containing
 writing, and 42 tablets of wood, resembling small flat rulers in
@@ -7843,7 +7843,7 @@ had given my letters to Islam to forward ; then, after being supplied
 with provisions and fresh horses, had travelled in company with
 Chernoff v i A Abdall to Kum-chappgan, and so on north-east along
 the northern shore of the Kara-koshun."
-CentralAsia_Tibet_Vol2,2349,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> flour | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"There they built a hut, snared
+CentralAsia_Tibet_Vol2,2349,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> flour | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"There they built a hut, snared
 wild-duck and caught fish ; thus we were plentifully supplied
 with sheep, poultry, eggs, flour, bread, and maize."
 CentralAsia_Tibet_Vol2,2365,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | cossacks -[licenses/Political economy]-> horses,"'In several places he had come across the trail of Faisullah's
@@ -7925,14 +7925,14 @@ caravan soon began to cost a good deal of money."
 CentralAsia_Tibet_Vol2,2539,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"I had to
 feed all the men whose names were enrolled on my caravan,
 and make them advances of wages."
-CentralAsia_Tibet_Vol2,2540,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Every day we killed a t
+CentralAsia_Tibet_Vol2,2540,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Every day we killed a t
 least one sheep, and rice, bread, and eggs disappeared wholesale."
 CentralAsia_Tibet_Vol2,2542,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"men and animals alike, should be well set up for the hard days
 before us."
 CentralAsia_Tibet_Vol2,2544,Commodity circuits|Route/place circuits,no,yes,camels -[depends_on/Commodity circuits]-> flour | caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan,"Even before our return t o Charkhlik, Islam Bai
 had laid in stores sufficient t o equip the caravan for a ten months'
 journey, consisting of rice, flour, and talkan."
-CentralAsia_Tibet_Vol2,2546,Commodity circuits,no,yes,hunters -[supplies/Commodity circuits]-> meat | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"For flesh
+CentralAsia_Tibet_Vol2,2546,Commodity circuits,no,yes,hunters -[supplies/Commodity circuits]-> meat | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"For flesh
 meat we intended to rely upon the weapons of our hunters,
 but all the same I resolved, when we started, t o buy a flock of
 sheep and drive them on with us."
@@ -8041,7 +8041,7 @@ feared this would be a fatal march for most of them !"
 CentralAsia_Tibet_Vol2,2647,Route/place circuits,yes,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[depends_on/Commodity circuits]-> the ravine | chernoff -[extracts_from/Commodity circuits]-> river tsangar-shar,Chernoff was in supreme command of the caravan.
 CentralAsia_Tibet_Vol2,2648,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"Turdu
 Bai was head of the camel caravan."
-CentralAsia_Tibet_Vol2,2650,Commodity circuits,no,yes,cherdon -[supplies/Commodity circuits]-> food | cherdon -[trades_with/Commodity circuits]-> tibetans | mongol pilgrims -[trades_with/Commodity circuits]-> abdall | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"At Abdall they were to buy fifty sheep,
+CentralAsia_Tibet_Vol2,2650,Commodity circuits,no,yes,cherdon -[supplies/Commodity circuits]-> food | cherdon -[trades_with/Commodity circuits]-> tibetans | mongol pilgrims -[trades_with/Commodity circuits]-> abdall | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"At Abdall they were to buy fifty sheep,
 and wait for Cherdon, who was on Pis way back from KaraVOL."
 CentralAsia_Tibet_Vol2,2654,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"The stag went with them, following the camels like a
 dog."
@@ -8179,7 +8179,7 @@ though the Cossacks scoured the neighbourhood, they failed to
 CENTRAL ASIA AND TIBET."
 CentralAsia_Tibet_Vol2,2957,Commodity circuits,no,yes,cossacks -[governs/Political economy]-> military salute | cossacks -[governs/Political economy]-> routes | cossacks -[licenses/Political economy]-> horses | cossacks -[supplies/Commodity circuits]-> tea | cossacks -[supplies/Commodity circuits]-> tobacco,"The Cossacks rode to the mountaineers to buy from them fuel and milk, and a dozen or so of
 sheep."
-CentralAsia_Tibet_Vol2,2958,Commodity circuits|Social actors,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"They learned that there were eighteen shepherds settled
+CentralAsia_Tibet_Vol2,2958,Commodity circuits|Social actors,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> horses,"They learned that there were eighteen shepherds settled
 there, in charge of sheep and horses from Cherchen, spending
 the winter in wretched earthen caves, partly covered with felt
 mats."
@@ -8187,10 +8187,10 @@ CentralAsia_Tibet_Vol2,2959,Commodity circuits,no,yes,tibetans -[governs/Politic
 CentralAsia_Tibet_Vol2,2960,Commodity circuits|Social actors,no,yes,cossacks -[trades_with/Commodity circuits]-> the shepherds | dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals | shepherds -[supplies/Commodity circuits]-> sheep,"But since the
 autumn before the shepherds had seen no yaks : those animals
 frequent higher altitudes in the summer."
-CentralAsia_Tibet_Vol2,2964,Commodity circuits|Social actors,no,yes,cossacks -[trades_with/Commodity circuits]-> the shepherds | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Here we dropped the guides from
+CentralAsia_Tibet_Vol2,2964,Commodity circuits|Social actors,no,yes,cossacks -[trades_with/Commodity circuits]-> the shepherds | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Here we dropped the guides from
 Charkhlik and five of the asses, whose loads of maize were consumed, and took in their stead three of the shepherds, and a
 dozen rather poor sheep, without fat tails."
-CentralAsia_Tibet_Vol2,2980,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | sirkin -[controls/Political economy]-> chronometers | sirkin -[governs/Political economy]-> meteorological observatory | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"Sirkin went out with his
+CentralAsia_Tibet_Vol2,2980,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | sirkin -[controls/Political economy]-> chronometers | sirkin -[governs/Political economy]-> meteorological observatory | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Sirkin went out with his
 gun and brought back two orongo antelopes, so that we were able
 to give our sheep a few days' longer reprieve."
 CentralAsia_Tibet_Vol2,2992,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"Spirits are
@@ -8199,7 +8199,7 @@ and undermine the men's strength."
 CentralAsia_Tibet_Vol2,3002,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"Here, according to agreement, we were to wait for the caravan."
 CentralAsia_Tibet_Vol2,3004,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"We waited the 2nd of June, we waited the 3rd of June ;
 but no caravan turned up."
-CentralAsia_Tibet_Vol2,3010,Commodity circuits|Social actors,no,yes,chargut-tso -[connects_to/Route/place circuits]-> mountains | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I cannot imagine anything more tedious than month out, month
+CentralAsia_Tibet_Vol2,3010,Commodity circuits|Social actors,no,yes,chargut-tso -[connects_to/Route/place circuits]-> mountains | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"I cannot imagine anything more tedious than month out, month
 in, to wander amongst those mountains, watching other people's
 sheep."
 CentralAsia_Tibet_Vol2,3012,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"For
@@ -8237,7 +8237,7 @@ CentralAsia_Tibet_Vol2,3049,Commodity circuits,no,yes,camels -[depends_on/Commod
 had put on flesh."
 CentralAsia_Tibet_Vol2,3051,Commodity circuits,no,yes,boggtsang-sangpo -[connects_to/Route/place circuits]-> river | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | ordek -[connects_to/Route/place circuits]-> river,"Last in the procession came the horses, with their loads and
 drivers."
-CentralAsia_Tibet_Vol2,3054,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Then they pitched their tents and
+CentralAsia_Tibet_Vol2,3054,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Then they pitched their tents and
 stacked their baggage immediately south of our camp, arranging
 the loads so as to make an enclosure or fold for the sheep."
 CentralAsia_Tibet_Vol2,3056,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"This animal had been with
@@ -8289,7 +8289,7 @@ old riding-camel was one of the nine which survived to Ladak."
 CentralAsia_Tibet_Vol2,3097,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"The horses and mules, to the number of 45, were also led or
 driven in separate groups, each accompanied by men on foot,
 to see that the loads rode level, and did not fall off."
-CentralAsia_Tibet_Vol2,3098,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The sheep
+CentralAsia_Tibet_Vol2,3098,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The sheep
 followed Vanka, and scarcely required looking after."
 CentralAsia_Tibet_Vol2,3099,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"We had
 eight dogs, which ran and frisked about the animals, as if the
@@ -8368,7 +8368,7 @@ CentralAsia_Tibet_Vol2,3168,Commodity circuits|Political economy,no,yes,chernoff
 irksome duty they of course took turns, while Chernoff saw that
 nobody shirked his turn, sometimes even riding out in the
 middle of the night to where the animals were grazing, to convince himself that the guards were not asleep."
-CentralAsia_Tibet_Vol2,3169,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"As for the sheep,
+CentralAsia_Tibet_Vol2,3169,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"As for the sheep,
 they were always folded at night, because of the wolves."
 CentralAsia_Tibet_Vol2,3172,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"Then Turdu Bai led off the camels, and Hamra
 Kul the horses, to pasture, and issued their orders to their subordinates."
@@ -8501,7 +8501,7 @@ CentralAsia_Tibet_Vol2,3395,Commodity circuits,no,no,,"I thought to myself when 
 camel go past."
 CentralAsia_Tibet_Vol2,3399,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"The horses stood the
 strain capitally, and the mules were very little the worse."
-CentralAsia_Tibet_Vol2,3400,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The
+CentralAsia_Tibet_Vol2,3400,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The
 sheep, too, came through the ordeal splendidly."
 CentralAsia_Tibet_Vol2,3405,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"We should have lost all our camels and
 packages in the mire."
@@ -8636,11 +8636,11 @@ animals."
 CentralAsia_Tibet_Vol2,3625,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"Turdu Bai considered it absolutely essential that we
 should hurry on in search of grass, and then allow the camels
 at least a month to recover."
-CentralAsia_Tibet_Vol2,3626,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Another item of news they brought me was less satisfactory,
+CentralAsia_Tibet_Vol2,3626,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Another item of news they brought me was less satisfactory,
 namely, that during the day nearly all the sheep had run away."
-CentralAsia_Tibet_Vol2,3632,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"At ten
+CentralAsia_Tibet_Vol2,3632,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"At ten
 o'clock the searchers came back tired, but without the sheep."
-CentralAsia_Tibet_Vol2,3634,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I t was midnight when they
+CentralAsia_Tibet_Vol2,3634,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"I t was midnight when they
 finally returned ; but luckily they brought all the sheep with
 them."
 CentralAsia_Tibet_Vol2,3636,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"As the animals' strength declined, so did our marches grow
@@ -8728,7 +8728,7 @@ a t full gallop."
 CentralAsia_Tibet_Vol2,3753,Commodity circuits,no,no,,"Having nothing but the two copper vessels
 to defend himself with, he had flung them at the beast, 'and
 then taken to his saddle."
-CentralAsia_Tibet_Vol2,3756,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"That night we penned up the sheep more carefully than usual,
+CentralAsia_Tibet_Vol2,3756,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> horses,"That night we penned up the sheep more carefully than usual,
 and appointed men to watch the horses and mules."
 CentralAsia_Tibet_Vol2,3757,Salt anchor|Commodity circuits,no,no,,"Continuing in the same direction the following day, we
 traversed a region of rounded hills and ridges, with numerous
@@ -9187,7 +9187,7 @@ CENTRAL ASIA AND TIBET."
 CentralAsia_Tibet_Vol2,4453,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | the lama -[trades_with/Commodity circuits]-> river,"There we distinctlv heard the tramp of horses ;
 the Lama even declared he heard the barking of a dog in another
 direction."
-CentralAsia_Tibet_Vol2,4461,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I heard him splashing through
+CentralAsia_Tibet_Vol2,4461,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"I heard him splashing through
 the slush as I crept into my damp sheep-skin."
 CentralAsia_Tibet_Vol2,4477,Political economy,no,no,,"I was fascinated by the idea of getting myself involved in difficulties which it would tax all the powers of manhood in me to
 get out of again with a whole skin ; in fact, I wanted to have a
@@ -9195,7 +9195,7 @@ good tough tussle with fate."
 CentralAsia_Tibet_Vol2,4484,Commodity circuits,no,no,,"As you might expect, none of us had a very good appetite
 that morning, especially as it consisted of nothing better than
 bread and tea."
-CentralAsia_Tibet_Vol2,4498,Salt anchor|Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"A little way down, in an expansion of the
+CentralAsia_Tibet_Vol2,4498,Salt anchor|Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"A little way down, in an expansion of the
 glen, we came across the dead body of a sheep, with its load on
 its back, consisting of salt packed in a two-ended sack."
 CentralAsia_Tibet_Vol2,4499,Salt anchor|Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"I t had
@@ -9203,7 +9203,7 @@ evidently been left behind by a Tibetan sheep-caravan, which had
 been up to the small lakes where our robber friends had paid
 their respects to us, to fetch salt, which, as I have already said,
 lay thickly around some of them."
-CentralAsia_Tibet_Vol2,4500,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"We had, indeed, observed
+CentralAsia_Tibet_Vol2,4500,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"We had, indeed, observed
 traces of sheep in the locality."
 CentralAsia_Tibet_Vol2,4501,Commodity circuits,no,yes,cherdon -[trades_with/Commodity circuits]-> tibetans | dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | high official -[governs/Political economy]-> tibet | islam bai -[supplies/Commodity circuits]-> animals | islam bai -[trades_with/Commodity circuits]-> tibetans,"As we advanced the deserted
 camp-fires became more and more frequent, as well as the bones
@@ -9230,17 +9230,17 @@ CentralAsia_Tibet_Vol2,4552,Route/place circuits,no,yes,caravan -[supplies/Commo
 possibly overtake the caravan."
 CentralAsia_Tibet_Vol2,4555,Commodity circuits,no,no,,"BEFOREwe got very much further, we saw, away in the far
 distance, a number of black dots : they were yaks."
-CentralAsia_Tibet_Vol2,4556,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"A little
+CentralAsia_Tibet_Vol2,4556,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"A little
 while after that a flock of sheep loomed up out of the semidarkness ; then a tent, which had hitherto been masked, came
 into view on the edge of a brook."
 CentralAsia_Tibet_Vol2,4563,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"They had 50 yaks
 with them, two horses, and three dogs ; but these last quickljrepented their desire for a nearer acquaintance with Yollbars
 and Malenki."
-CentralAsia_Tibet_Vol2,4564,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The flock of sheep consisted of no less than 700, and were
+CentralAsia_Tibet_Vol2,4564,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The flock of sheep consisted of no less than 700, and were
 only guarded by an old woman, who, however, was apparently
 quite accustomed to pilgrims, for she exhibited not the least fear
 of us."
-CentralAsia_Tibet_Vol2,4573,Commodity circuits|Social actors,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The tent, which he found guarded by dogs, was
+CentralAsia_Tibet_Vol2,4573,Commodity circuits|Social actors,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The tent, which he found guarded by dogs, was
 inhabited by a young man and two women, who, however,
 refused to sell us either sheep, or milk, or fat, or tsamba, on
 the ground that it was a sacred day."
@@ -9279,7 +9279,7 @@ CentralAsia_Tibet_Vol2,4616,Commodity circuits|Social actors,no,yes,chief -[lice
 not come across any of the natives, although we felt that they
 
 FIRST MEETING WITH THE NOMADS."
-CentralAsia_Tibet_Vol2,4623,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The
+CentralAsia_Tibet_Vol2,4623,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The
 approaching visitors were two men and a woman, and their
 errand, it was evident even at a distance, could only be a peaceful one, for they were leading a sheep behind them, and carried
 several things in their hands."
@@ -9300,7 +9300,7 @@ CentralAsia_Tibet_Vol2,4643,Commodity circuits,no,yes,kara-koshun -[connects_to/
 assured us he would be satisfied with one of' these."
 CentralAsia_Tibet_Vol2,4645,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"But no matter how we tempted him, he
 would not part with any horses."
-CentralAsia_Tibet_Vol2,4647,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | sampo singhi -[supplies/Commodity circuits]-> yak-dung | sampo singhi -[trades_with/Commodity circuits]-> blue chinese cloth | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"At my suggestion our Lama then asked Sampo Singhi to kill
+CentralAsia_Tibet_Vol2,4647,Commodity circuits,no,yes,sampo singhi -[supplies/Commodity circuits]-> yak-dung | sampo singhi -[trades_with/Commodity circuits]-> blue chinese cloth | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"At my suggestion our Lama then asked Sampo Singhi to kill
 the sheep, and cut it up ; he might then, as a reward for the
 hospitality and friendliness he had shown us, keep the skin
 for himself."
@@ -9310,14 +9310,14 @@ soft leather strap several times round its nose, pulling it tight;
 next, placing the animal's head in such a position that its two
 horizontal cork-screw-like horns touched the ground, he put
 his feet on them."
-CentralAsia_Tibet_Vol2,4651,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,The sheep lay motionless as if in a vice.
-CentralAsia_Tibet_Vol2,4654,Commodity circuits,no,yes,islam bai -[controls/Political economy]-> the mussulmans | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The whole time the old man kept repeating a t a desperate rate :
+CentralAsia_Tibet_Vol2,4651,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,The sheep lay motionless as if in a vice.
+CentralAsia_Tibet_Vol2,4654,Commodity circuits,no,yes,islam bai -[controls/Political economy]-> the mussulmans | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The whole time the old man kept repeating a t a desperate rate :
 "" On maneh padmeh hum.""
 I t put me in mind of the Mussulmans' method of killing sheep, for they also, whilst reddening
 the knife-blade with innocent blood, as if a t one and the same
 time to quiet their own consciences and flatter their Creator,
 generally gabble a string of prayers in praise of the Almighty !"
-CentralAsia_Tibet_Vol2,4655,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | sampo singhi -[supplies/Commodity circuits]-> yak-dung | sampo singhi -[trades_with/Commodity circuits]-> blue chinese cloth | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"At last, however, the sheep ceased to struggle ; its legs
+CentralAsia_Tibet_Vol2,4655,Commodity circuits,no,yes,sampo singhi -[supplies/Commodity circuits]-> yak-dung | sampo singhi -[trades_with/Commodity circuits]-> blue chinese cloth | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"At last, however, the sheep ceased to struggle ; its legs
 relaxed, and Sampo Singhi got up."
 CentralAsia_Tibet_Vol2,4659,Commodity circuits,no,no,,"335
 fasted together on the milk foods which we had bought, and I
@@ -9387,7 +9387,7 @@ CentralAsia_Tibet_Vol2,4844,Commodity circuits|Route/place circuits,no,no,,"My h
 pace with the mules, so that after going about a mile further,
 we judged it prudent to stop and pitch the tent beside a spring
 in the open, about a stone's throw south of the road."
-CentralAsia_Tibet_Vol2,4846,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> cloth,"I t was a splendid afternoon ; the sun warm-nay, quite
+CentralAsia_Tibet_Vol2,4846,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> cloth | tibetans -[trades_with/Commodity circuits]-> sheep,"I t was a splendid afternoon ; the sun warm-nay, quite
 hot-and we spread out everything we possessed to dry--clothes,
 sheep-skins, wraps, rugs, etc.-and a gentle south-west breeze
 helped the sun."
@@ -9483,7 +9483,7 @@ CentralAsia_Tibet_Vol2,4933,Commodity circuits,no,no,,"We caught her,
 CentralAsia_Tibet_Vol2,4941,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"The ground was, however, riddled all over with
 the runs and holes of a species of small rat, causing the horses
 to stumble, and making riding difficult."
-CentralAsia_Tibet_Vol2,4944,Commodity circuits|Route/place circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The
+CentralAsia_Tibet_Vol2,4944,Commodity circuits|Route/place circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The
 slopes on both sides of the pass were dotted with flocks of sheep
 and herds of yaks, with several black tents amongst them;
 but we saw none of the occupants."
@@ -9491,7 +9491,7 @@ CentralAsia_Tibet_Vol2,4949,Commodity circuits,no,yes,cossacks -[licenses/Politi
 sell or let on hire his horses."
 CentralAsia_Tibet_Vol2,4950,Commodity circuits,no,no,,"Curmudgeon that he was, he even
 refused to let us buy milk."
-CentralAsia_Tibet_Vol2,4954,Commodity circuits|Social actors,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"There was an
+CentralAsia_Tibet_Vol2,4954,Commodity circuits|Social actors,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> horses,"There was an
 abundance of grass, and in every direction large herds of yaks,
 horses and sheep, with shepherds and herdsinen in charge of
 them."
@@ -9621,7 +9621,7 @@ day to return."
 CentralAsia_Tibet_Vol2,5177,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> pasture | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses,"After
 that all four turned round, and drove our mules and horses
 away to another pasture-ground."
-CentralAsia_Tibet_Vol2,5213,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The first to amve were
+CentralAsia_Tibet_Vol2,5213,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The first to amve were
 five men with a sheep."
 CentralAsia_Tibet_Vol2,5214,Commodity circuits,no,no,,"They asked us if we required anything
 further, and we ordered fat, butter, fresh and sour milk-all of
@@ -9651,7 +9651,7 @@ wanted anything, we need only mention it and we should have
 it."
 CentralAsia_Tibet_Vol2,5297,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"As for our horses and mules, we no longer
 troubled ourselves about them."
-CentralAsia_Tibet_Vol2,5301,Commodity circuits,no,yes,chargut-tso -[connects_to/Route/place circuits]-> mountains | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep,"A number of mounted men and patrols
+CentralAsia_Tibet_Vol2,5301,Commodity circuits,no,yes,chargut-tso -[connects_to/Route/place circuits]-> mountains | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep,"A number of mounted men and patrols
 were engaged in driving the flocks and herds up into the mountains on the south-west, until the whole neighbourhood rang again
 with the shouts of the men and the hoof-beats of the horses,
 the bleating of the sheep, and the angry grunting of the yaks."
@@ -9715,10 +9715,10 @@ was ent~rtained with tea, tsamba, and tobacco."
 CentralAsia_Tibet_Vol2,5518,Commodity circuits,no,yes,caravan -[trades_with/Commodity circuits]-> provisions | dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"He assured me that as long as this
 escort was with us we need not trouble ourselves about anything ; his men would look after our animals and provide us
 gratuitously with all the provisions we needed."
-CentralAsia_Tibet_Vol2,5519,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"And he wound
+CentralAsia_Tibet_Vol2,5519,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"And he wound
 up by making me a present of six sheep, a stock of milk-foods,
 VOL."
-CentralAsia_Tibet_Vol2,5528,Commodity circuits|Political economy,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep,"Besides these there were also six
+CentralAsia_Tibet_Vol2,5528,Commodity circuits|Political economy,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> horses,"Besides these there were also six
 other men, who were not soldiers, and whose duty it was to lead
 the pack-horses which carried the commissariat, and drive before
 them a flock of half a score sheep."
@@ -9732,9 +9732,9 @@ CentralAsia_Tibet_Vol2,5538,Commodity circuits,no,yes,dovlet caravan-bashi -[tra
 CentralAsia_Tibet_Vol2,5542,Commodity circuits,no,yes,cherdon -[trades_with/Commodity circuits]-> tibetans | high official -[governs/Political economy]-> tibet | islam bai -[trades_with/Commodity circuits]-> tibetans | lama -[disputes/Political economy]-> tibetans | lama -[governs/Political economy]-> tibetans,"Both were, like nearly
 all the Tibetans, beardless ; and Anna Tsering, with his long,
 black, dishevelled hair, looked very like a girl."
-CentralAsia_Tibet_Vol2,5551,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Most of our escort wore nothing more than
+CentralAsia_Tibet_Vol2,5551,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Most of our escort wore nothing more than
 a coarse shirt, a sheep-skin, and big boots."
-CentralAsia_Tibet_Vol2,5553,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"When it was warm, they slipped out their right arm
+CentralAsia_Tibet_Vol2,5553,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"When it was warm, they slipped out their right arm
 and pushed down the sheep-skin, so as to leave the arm and
 upper part of the body exposed ; but when it turned cold they
 pulled it up over their shoulder again."
@@ -9843,7 +9843,7 @@ CentralAsia_Tibet_Vol2,5695,Commodity circuits,no,yes,dovlet caravan-bashi -[tra
 our animals were in bad condition as well as exhausted,
 we, nevertheless, rode on a t a steady pace, feeling somewhat
 lonely, and each wrapped in his own thoughts."
-CentralAsia_Tibet_Vol2,5696,Commodity circuits,no,yes,lau-lan -[connects_to/Route/place circuits]-> country | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The country
+CentralAsia_Tibet_Vol2,5696,Commodity circuits,no,yes,lau-lan -[connects_to/Route/place circuits]-> country | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The country
 was uninhabited except for two or three flocks of sheep and herds
 of yaks grazing on the adjacent hills."
 CentralAsia_Tibet_Vol2,5697,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> water | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kalpet -[depends_on/Commodity circuits]-> water | kamba bombo -[controls/Political economy]-> horses,"We stopped about an
@@ -9858,7 +9858,7 @@ that the noise completely drowned the stamping of the horses
 and the drowsy footsteps of our sentinel."
 CentralAsia_Tibet_Vol2,5709,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"And it was intensely dark-impossible to see our hand before our face ; where
 our animals stood picketed, less than three paces from the tentdoor, it was simply one indistinguishable wall of blank darkness."
-CentralAsia_Tibet_Vol2,5713,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"We sat crouched together in our sheep-skins, rocking
+CentralAsia_Tibet_Vol2,5713,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"We sat crouched together in our sheep-skins, rocking
 backwards and forwards, and longing in vain for daylight."
 CentralAsia_Tibet_Vol2,5714,Commodity circuits,yes,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"All
 our firearms were loaded and ready for use, and our dogs tied up
@@ -9898,7 +9898,7 @@ necessary to stop a t the first grass we came to."
 CentralAsia_Tibet_Vol2,5807,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | high official -[governs/Political economy]-> tibet | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | russian men -[trades_with/Commodity circuits]-> tibet,"The message of the night is
 always sublime, except when you have to guard horses in Tibet."
 CentralAsia_Tibet_Vol2,5809,Commodity circuits|Political economy,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,animals on night duty.
-CentralAsia_Tibet_Vol2,5812,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | lama -[negotiates_with/Political economy]-> shagdur | q e tibetans -[trades_with/Commodity circuits]-> sheep,"Shagdur used t o wrap himself in his sheep-skin,
+CentralAsia_Tibet_Vol2,5812,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | lama -[negotiates_with/Political economy]-> shagdur | shagdur -[connects_to/Route/place circuits]-> mongol encampments,"Shagdur used t o wrap himself in his sheep-skin,
 and go and sit amongst the horses and smoke."
 CentralAsia_Tibet_Vol2,5816,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"Next morning, after turning the animals adrift for a good
 browse, we went back and finished our sleep."
@@ -9980,8 +9980,8 @@ very common, being indicated partly by the usual three stones
 for supporting the cooking-pot, partly by the bones of wild yaks
 
 Sirkin's E k k m e k Goat."
-CentralAsia_Tibet_Vol2,5978,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,and arkharis (wild sheep).
-CentralAsia_Tibet_Vol2,5980,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Hares were plentiful, as were also yaks and wild sheep."
+CentralAsia_Tibet_Vol2,5978,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,and arkharis (wild sheep).
+CentralAsia_Tibet_Vol2,5980,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Hares were plentiful, as were also yaks and wild sheep."
 CentralAsia_Tibet_Vol2,5983,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> pasture | dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | horses -[depends_on/Commodity circuits]-> pasture | islam bai -[supplies/Commodity circuits]-> animals,"Finding good pasture near one of these old encampments, we
 granted our tired animals an extra day's rest."
 CentralAsia_Tibet_Vol2,5984,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals,"The weather was
@@ -10019,7 +10019,7 @@ CentralAsia_Tibet_Vol2,6023,Commodity circuits,no,no,,"They had so recently arri
 had time to prepare sour milk, and the fresh, untrodden appearance of the g a s s around their tent corroborated their statement."
 CentralAsia_Tibet_Vol2,6033,Commodity circuits,no,no,,"the yurt, and served them with tea and bread,
 which, after some hesitation, they accepted."
-CentralAsia_Tibet_Vol2,6034,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"For the sheep,
+CentralAsia_Tibet_Vol2,6034,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"For the sheep,
 which was a t once slaughtered with the usual Mussulman ceremonies, we paid them in Lassa money, and gave them a porcelain cup for the milk."
 CentralAsia_Tibet_Vol2,6035,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"They could not sell us any horses, they
 said, because the horses were not theirs."
@@ -10029,7 +10029,7 @@ the horses by the bridle, and by that means I managed to snap
 the three half-wild riders."
 CentralAsia_Tibet_Vol2,6046,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"We now kept
 all together, the sick camels not being allowed to lag behind."
-CentralAsia_Tibet_Vol2,6047,Commodity circuits|Social actors,yes,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"At intervals there were big flocks of sheep with their shepherds,
+CentralAsia_Tibet_Vol2,6047,Commodity circuits|Social actors,yes,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"At intervals there were big flocks of sheep with their shepherds,
 but no dogs ; these were all kept beside the tents."
 CentralAsia_Tibet_Vol2,6048,Commodity circuits,no,yes,lama -[negotiates_with/Political economy]-> shagdur | shagdur -[connects_to/Route/place circuits]-> mongol encampments | shagdur -[depends_on/Commodity circuits]-> doctor shawe | shagdur -[extracts_from/Commodity circuits]-> river tsangar-shar | shagdur -[governs/Political economy]-> party,"The Lama
 and Shagdur visited one of the tents, and brought back a domba
@@ -10042,7 +10042,7 @@ kinds of ornaments."
 CentralAsia_Tibet_Vol2,6054,Commodity circuits,no,yes,tibetans -[trades_with/Commodity circuits]-> cloth,"From the middle of the strip of cloth
 another broad, embroidered, multi-coloured strip hung straight
 down the back."
-CentralAsia_Tibet_Vol2,6055,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"They were bare-headed like the men, and, like
+CentralAsia_Tibet_Vol2,6055,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"They were bare-headed like the men, and, like
 them, wore sheep-skin and boots."
 CentralAsia_Tibet_Vol2,6057,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> water | kalpet -[depends_on/Commodity circuits]-> water | kara-koshun -[governs/Political economy]-> water | khodai vardi -[supplies/Commodity circuits]-> water | lake -[supplies/Commodity circuits]-> water,"Two or three of their tame
 yaks, upon being attacked by our dogs, sought refuge in the
@@ -10081,7 +10081,7 @@ our lives ; but as long as we retain them, we shall do our best
 to hinder you from going further south.""
 The camels were driven in, and the caravan started, having
 orders to keep as near as possible to the right bank of the river."
-CentralAsia_Tibet_Vol2,6106,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"After a while, however, the muddy
+CentralAsia_Tibet_Vol2,6106,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"After a while, however, the muddy
 stream turned towards the south-west, and we had on our right
 a low range-oflhills, the hollows and declivities of which were
 dotted over with tents, and flocks of sheep, and herds of yaks."
@@ -10117,7 +10117,7 @@ the Tibetan captain rode up and in a tone of authority absolutely
 forbad his countrymen to sell them anything."
 CentralAsia_Tibet_Vol2,6150,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"Thus the caravan was able without further hindrance to approach
 three tents and encamp beside them."
-CentralAsia_Tibet_Vol2,6151,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The occupants, twelve in
+CentralAsia_Tibet_Vol2,6151,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The occupants, twelve in
 number, were very open-hearted, and readily sold us a sheep,
 some milk, butter and fat."
 CentralAsia_Tibet_Vol2,6154,Commodity circuits|Social actors,no,yes,cossacks -[supplies/Commodity circuits]-> tobacco | tibetans -[trades_with/Commodity circuits]-> cloth | tibetans -[trades_with/Commodity circuits]-> knives,"Later on these people paid a *it to our
@@ -10125,7 +10125,7 @@ encampment, and were regaled with tea and bread and tobacco,
 and we also gave them a number of small presents, includmg a
 couple of knives, a compass, and two pieces of cloth, with which
 they were perfectly enraptured."
-CentralAsia_Tibet_Vol2,6157,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I thought it wise to take advantage
+CentralAsia_Tibet_Vol2,6157,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"I thought it wise to take advantage
 of the opportunity, and early in the morning bought several
 sheep ; but I was only just in time, for at nine o'clock there
 arrived a troop of something like 50 horsemen, who proceeded
@@ -10287,7 +10287,7 @@ was now, at any rate, safe from interference, for the Tibetans
 possessed nothing in the shape of a boat by which to reach it ;
 but the droppings of yaks and sheep showed that it was sometimes visited in the winter, when the lake froze, and so became
 connected with the shores."
-CentralAsia_Tibet_Vol2,6578,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> pasture | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | q e tibetans -[trades_with/Commodity circuits]-> sheep,"We perceived that it was covered
+CentralAsia_Tibet_Vol2,6578,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> pasture | cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | shepherds -[supplies/Commodity circuits]-> sheep,"We perceived that it was covered
 with green pasture, and was sprinkled over with black dotsyaks, horses, and sheep ; and besides eight black tents, there
 were also two stone buildings, probably local temples."
 CentralAsia_Tibet_Vol2,6608,Commodity circuits,no,yes,chargut-tso -[connects_to/Route/place circuits]-> mountains,"As soon as we had drawn our boat safe
@@ -10486,7 +10486,7 @@ CentralAsia_Tibet_Vol2,7093,Commodity circuits,yes,yes,camels -[depends_on/Commo
 original 39 camels we had only 22 left, and all of these were
 suffering from fatigue ; while everyone of the horses that survived
 was in a pretty bad way."
-CentralAsia_Tibet_Vol2,7094,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"During the day's march of 17%
+CentralAsia_Tibet_Vol2,7094,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"During the day's march of 17%
 miles we observed a very large number of flocks of sheep, but only
 16 tents."
 CentralAsia_Tibet_Vol2,7095,Commodity circuits,no,yes,hunters -[supplies/Commodity circuits]-> meat | lau-lan -[connects_to/Route/place circuits]-> country | tibetans -[negotiates_with/Political economy]-> kulans,"The country also abounded in game-e.g., kulans,
@@ -10506,7 +10506,7 @@ horses were able to climb, got off and walked."
 CentralAsia_Tibet_Vol2,7164,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | chernoff -[governs/Political economy]-> the caravan,"I t was so pleasant and peaceful up there amongst the winds and the skies, quite away
 from the caravan and its petty intrigues, that I just longed to
 remain two or three days."
-CentralAsia_Tibet_Vol2,7167,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The thick canopy of soot which adhered to the roof
+CentralAsia_Tibet_Vol2,7167,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The thick canopy of soot which adhered to the roof
 seemed to indicate that the cave had been inhabited for a vast
 period of time, and the floor also was covered with sheep-dung."
 CentralAsia_Tibet_Vol2,7176,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"However, I knew exactly where the shoe pinched ;
@@ -10545,7 +10545,7 @@ CentralAsia_Tibet_Vol2,7206,Commodity circuits,no,yes,kamba bombo -[negotiates_w
 time was come for him to provide us with the yaks which the
 Dalai Lama had promised ; and he at once undertook to supply
 them without loss of time."
-CentralAsia_Tibet_Vol2,7207,Commodity circuits,no,yes,boggtsang-sangpo -[connects_to/Route/place circuits]-> river | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The native sheep-folds, of which we saw several during that
+CentralAsia_Tibet_Vol2,7207,Commodity circuits,no,yes,boggtsang-sangpo -[connects_to/Route/place circuits]-> river | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"The native sheep-folds, of which we saw several during that
 day's march up a tributary of the Boggtsang-sangpo, consisted
 of a semicircular wall of stones, with their higher parts
 facing the prevailing westerly winds."
@@ -10634,7 +10634,7 @@ being paid in Lassa tsos, for they did not, they said, understand
 anything about Chinese silver."
 CentralAsia_Tibet_Vol2,7329,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"Four men were, in fact, riding mules ;
 the mules were standing the journey far better than the horses."
-CentralAsia_Tibet_Vol2,7332,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Nevertheless we were kept
+CentralAsia_Tibet_Vol2,7332,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Nevertheless we were kept
 supplied with sheep, as many as we wanted."
 CentralAsia_Tibet_Vol2,7335,Commodity circuits|Route/place circuits,no,yes,cherdon -[trades_with/Commodity circuits]-> tibetans | high official -[governs/Political economy]-> tibet | indus river -[connects_to/Route/place circuits]-> valley | islam bai -[trades_with/Commodity circuits]-> tibetans | lama -[disputes/Political economy]-> tibetans,"The Tibetans, with all the yaks
 and our baggage, struck into a ravine which pierced the range
@@ -10685,7 +10685,7 @@ had, and he drank a large bowlful."
 CentralAsia_Tibet_Vol2,7390,Commodity circuits,no,no,,"Death visited the old camel-
 
 VIA DOLOROSA."
-CentralAsia_Tibet_Vol2,7405,Commodity circuits,no,yes,high official -[governs/Political economy]-> tibet | lau-lan -[connects_to/Route/place circuits]-> country | q e tibetans -[trades_with/Commodity circuits]-> sheep | russian men -[trades_with/Commodity circuits]-> tibet | shepherds -[supplies/Commodity circuits]-> sheep,"So long as we were in Tibet we never suffered for lack of
+CentralAsia_Tibet_Vol2,7405,Commodity circuits,no,yes,high official -[governs/Political economy]-> tibet | lau-lan -[connects_to/Route/place circuits]-> country | russian men -[trades_with/Commodity circuits]-> tibet | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"So long as we were in Tibet we never suffered for lack of
 fresh meat, especially after we entered inhabited regions, for
 we were always kept well supplied with sheep and lard by the
 inhabitants of the country ; and I have surely said sufficient to
@@ -10772,7 +10772,7 @@ camels managed to do the day's march, though it was quite as
 much as some of the horses were able to accomplish."
 CentralAsia_Tibet_Vol2,7493,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"Some of
 the camels, however, were suffering from their feet."
-CentralAsia_Tibet_Vol2,7500,Commodity circuits|Route/place circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | the lake -[connects_to/Route/place circuits]-> the southern shore | the lake -[depends_on/Commodity circuits]-> salter water,"To the north-west we saw the lake of
+CentralAsia_Tibet_Vol2,7500,Commodity circuits|Route/place circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | the lake -[connects_to/Route/place circuits]-> the southern shore | the lake -[depends_on/Commodity circuits]-> salter water | tibetans -[supplies/Commodity circuits]-> sheep,"To the north-west we saw the lake of
 Doddap-tso ; and in the locality of Na-ngamba an obo, consisting
 of a stone cist, 13 feet long, filled with maneh slabs and yaks'
 and sheep's horns, and bearing a little red flag on the top."
@@ -10857,7 +10857,7 @@ by robbers from Amdo, Nakkchu, and Nakktsong."
 CentralAsia_Tibet_Vol2,7607,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"Our informant was a
 jocular old man : he used to .ride beside me singing, and would
 often delight my men by imitating the gurgling of the camels."
-CentralAsia_Tibet_Vol2,7611,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"We lay rolledlup like mummies
+CentralAsia_Tibet_Vol2,7611,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"We lay rolledlup like mummies
 in our sheep-skins and furs, but even then we were unable to
 , keep warm."
 CentralAsia_Tibet_Vol2,7613,Commodity circuits,no,no,,"Our satellites wanted of
@@ -10881,7 +10881,7 @@ CentralAsia_Tibet_Vol2,7635,Commodity circuits,no,no,,The yak-men were quite rig
 CentralAsia_Tibet_Vol2,7646,Commodity circuits,no,yes,cossacks -[governs/Political economy]-> military salute | cossacks -[governs/Political economy]-> routes | cossacks -[licenses/Political economy]-> horses | cossacks -[supplies/Commodity circuits]-> tea | cossacks -[supplies/Commodity circuits]-> tobacco,"I simply put
 the yaks in the hands of my Cossacks, with instructions to drive
 them on to our next encampment."
-CentralAsia_Tibet_Vol2,7648,Commodity circuits|Social actors,no,yes,chief -[licenses/Political economy]-> nomads | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"There we rested
+CentralAsia_Tibet_Vol2,7648,Commodity circuits|Social actors,no,yes,chief -[licenses/Political economy]-> nomads | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"There we rested
 two days, and bought sheep and milk from the nomads."
 CentralAsia_Tibet_Vol2,7657,Commodity circuits,no,no,,"The last of the little camel foals was unable to reach Camp
 no."
@@ -10889,13 +10889,13 @@ CentralAsia_Tibet_Vol2,7661,Commodity circuits,no,no,,"The little beast never th
 even though we took the utmost care of him, feeding him upon
 bread and paste and milk, and keeping him well wrapped up
 a t night, close beside the camp-fire."
-CentralAsia_Tibet_Vol2,7662,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"The hardiest and most
+CentralAsia_Tibet_Vol2,7662,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"The hardiest and most
 enduring of 011s animals were the two sheep--Vanka, the ram,
 
 -
 
 VOL."
-CentralAsia_Tibet_Vol2,7669,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep,"I t was positive cruelty to the men
+CentralAsia_Tibet_Vol2,7669,Commodity circuits,no,yes,dovlet caravan-bashi -[trades_with/Commodity circuits]-> animals | islam bai -[supplies/Commodity circuits]-> animals | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I t was positive cruelty to the men
 who were out watching our animals ; their sheep-skins were
 nothing like sufficient to keep out the cold."
 CentralAsia_Tibet_Vol2,7684,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> water | kalpet -[depends_on/Commodity circuits]-> water | kara-koshun -[governs/Political economy]-> water | khodai vardi -[supplies/Commodity circuits]-> water | lake -[supplies/Commodity circuits]-> water,"yaks, and then melt it over the fire before we could obtain water."
@@ -11045,7 +11045,7 @@ CentralAsia_Tibet_Vol2,7906,Commodity circuits|Route/place circuits,no,no,,"We h
 starting again on the 9th ; but found that all the yaks had run
 away, and their trail was obliterated by a fresh storm, so that
 we did not find them again until towards the close of the day."
-CentralAsia_Tibet_Vol2,7908,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> flour | q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"I t was high time we had succour ;
+CentralAsia_Tibet_Vol2,7908,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> flour | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"I t was high time we had succour ;
 our supply of rice, flour and talk3n had come to an end several
 days before, and we were living exclusively upon meat, having
 bought seven sheep at a neighbouring encampment."
@@ -11250,7 +11250,7 @@ CentralAsia_Tibet_Vol2,8508,Commodity circuits,no,yes,camels -[depends_on/Commod
 was said to be three hundred years old, were ranged row upon
 row of little brass bowls containing water, rice, corn, flour, lard
 and butter."
-CentralAsia_Tibet_Vol2,8552,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"astonished the world by the pretended "" discovery at Himis
+CentralAsia_Tibet_Vol2,8552,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"astonished the world by the pretended "" discovery at Himis
 of a manuscript describing the life of Jesus."" But as he has
 already been sufficiently exposed, I need not say anything further about him, The following afternoon, when I left the temple,
 the prior made me a present of various stores, and a sheep, for
@@ -11268,13 +11268,13 @@ on wild camels, i."
 CentralAsia_Tibet_Vol2,8613,Commodity circuits,no,yes,khodai kullu -[controls/Political economy]-> wild camel,"356 ; hunts
 wild camel, i."
 CentralAsia_Tibet_Vol2,8667,Salt anchor|Commodity circuits,no,no,,"Achik-kuduk, ""salt well,"" ii."
-CentralAsia_Tibet_Vol2,8684,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"526 ; shoots wild
+CentralAsia_Tibet_Vol2,8684,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"526 ; shoots wild
 Aghil, "" sheep-fold,"" i."
 CentralAsia_Tibet_Vol2,8686,Commodity circuits,no,no,,"yaks, i."
 CentralAsia_Tibet_Vol2,8690,Commodity circuits,no,no,,"357,
 author's boat ashore, i."
 CentralAsia_Tibet_Vol2,8744,Commodity circuits,no,no,,"Apricots, i."
-CentralAsia_Tibet_Vol2,8835,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Arkharis, "" mountain sheep,"" i."
+CentralAsia_Tibet_Vol2,8835,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Arkharis, "" mountain sheep,"" i."
 CentralAsia_Tibet_Vol2,8846,Commodity circuits,no,no,,"149, 328, Artan, "" castrated male camel,""
 ii."
 CentralAsia_Tibet_Vol2,8857,Commodity circuits,no,no,,"Ash, "" Turkestan rice-pudding,""
@@ -11300,7 +11300,7 @@ camels, ii."
 CentralAsia_Tibet_Vol2,9099,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"261, 2 7 , 3x1 ; divides caravan, ii."
 CentralAsia_Tibet_Vol2,9116,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"328-335 ; ordered to fetch in
 horses, ii."
-CentralAsia_Tibet_Vol2,9117,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"332 ; describes killing
+CentralAsia_Tibet_Vol2,9117,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"332 ; describes killing
 of sheep, ii."
 CentralAsia_Tibet_Vol2,9119,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"337-338 ; and
 the tea caravan, ii."
@@ -11323,7 +11323,7 @@ CentralAsia_Tibet_Vol2,9394,Commodity circuits,no,yes,ferry-boat -[trades_with/C
 CentralAsia_Tibet_Vol2,9428,Commodity circuits,no,yes,ferry-boat -[trades_with/Commodity circuits]-> goose,"CABIN,black, of ferry-boat, i."
 CentralAsia_Tibet_Vol2,9451,Commodity circuits,no,no,,"Camel, that hated passes, i."
 CentralAsia_Tibet_Vol2,9458,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"Camels, tame, i."
-CentralAsia_Tibet_Vol2,9502,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"536 ;
+CentralAsia_Tibet_Vol2,9502,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"536 ;
 230; of sheep, 11."
 CentralAsia_Tibet_Vol2,9504,Commodity circuits,no,no,,"518 ; on
 568 ; of yaks, ii."
@@ -11347,7 +11347,7 @@ a
 
 INDEX."
 CentralAsia_Tibet_Vol2,9656,Commodity circuits,no,no,,"178 ; hunts yaks, i."
-CentralAsia_Tibet_Vol2,9659,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"29 ; lassoes sheep, 1."
+CentralAsia_Tibet_Vol2,9659,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"29 ; lassoes sheep, 1."
 CentralAsia_Tibet_Vol2,9665,Commodity circuits,no,no,,"514-517 ; hauls
 author's boat ashore, i."
 CentralAsia_Tibet_Vol2,9666,Commodity circuits,no,no,,"539 ;
@@ -11458,12 +11458,12 @@ CentralAsia_Tibet_Vol2,11452,Route/place circuits,no,yes,caravan -[supplies/Comm
 CentralAsia_Tibet_Vol2,11528,Commodity circuits,no,no,,"Mules, i."
 CentralAsia_Tibet_Vol2,11544,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"496 ;
 looks after horses, i."
-CentralAsia_Tibet_Vol2,11614,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"562 ;
+CentralAsia_Tibet_Vol2,11614,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"562 ;
 story of lost sheep, i."
 CentralAsia_Tibet_Vol2,11622,Commodity circuits,no,yes,ferry-boat -[trades_with/Commodity circuits]-> goose,"515 : on ferry-boat, i."
 CentralAsia_Tibet_Vol2,11681,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"392 ; takes charge of
 horse; and camels, i."
-CentralAsia_Tibet_Vol2,11690,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,sends author sheep.
+CentralAsia_Tibet_Vol2,11690,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,sends author sheep.
 CentralAsia_Tibet_Vol2,11724,Commodity circuits,no,yes,cossacks -[governs/Political economy]-> military salute | cossacks -[governs/Political economy]-> routes | cossacks -[licenses/Political economy]-> horses | cossacks -[supplies/Commodity circuits]-> tea | cossacks -[supplies/Commodity circuits]-> tobacco,"590 ; decorates Cossacks,
 Oma, "" fresh milk,"" ii."
 CentralAsia_Tibet_Vol2,11752,Commodity circuits|Political economy,no,no,,"227 ; in his canoe, Otter skins, tribute of, i."
@@ -11475,13 +11475,13 @@ charge of horses, i."
 CentralAsia_Tibet_Vol2,11824,Commodity circuits,no,no,,"266 ; pursues runaway camel, i."
 CentralAsia_Tibet_Vol2,11881,Commodity circuits,no,no,,"Pilmen, meat boded In dough.""
 i."
-CentralAsia_Tibet_Vol2,11927,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"Pustun, "" sheep-skins,"" i."
+CentralAsia_Tibet_Vol2,11927,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"Pustun, "" sheep-skins,"" i."
 CentralAsia_Tibet_Vol2,11933,Commodity circuits,no,no,,"236-237, 286,404,
 413 ; camel sinking in, ii."
 CentralAsia_Tibet_Vol2,11980,Salt anchor|Commodity circuits,no,no,,"Salt, i."
 CentralAsia_Tibet_Vol2,11986,Salt anchor|Commodity circuits,no,yes,high official -[governs/Political economy]-> tibet | russian men -[trades_with/Commodity circuits]-> tibet | tibet -[governs/Political economy]-> highlands | tibet -[governs/Political economy]-> lower tarim | watercourses -[connects_to/Route/place circuits]-> salt lakes,"Salt lakes, in Tibet, i."
 CentralAsia_Tibet_Vol2,11988,Salt anchor|Commodity circuits,no,no,,"Salt-pans, ii."
-CentralAsia_Tibet_Vol2,12009,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"333 ; kills a sheep,
+CentralAsia_Tibet_Vol2,12009,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"333 ; kills a sheep,
 home, ii."
 CentralAsia_Tibet_Vol2,12157,Commodity circuits,no,no,,"yak, ii."
 CentralAsia_Tibet_Vol2,12169,Commodity circuits,no,no,,"428, 432, 472, 496 ;
@@ -11492,8 +11492,8 @@ caravan, 11."
 CentralAsia_Tibet_Vol2,12210,Commodity circuits,no,yes,ferry-boat -[trades_with/Commodity circuits]-> goose,"on ferry-boat, i."
 CentralAsia_Tibet_Vol2,12224,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"481 ; meets caravan, i."
 CentralAsia_Tibet_Vol2,12239,Commodity circuits,no,yes,khodai kullu -[controls/Political economy]-> wild camel,"wild camel, ii."
-CentralAsia_Tibet_Vol2,12244,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"shoots wild sheep, ii."
-CentralAsia_Tibet_Vol2,12273,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"181 ; Sheep, i."
+CentralAsia_Tibet_Vol2,12244,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"shoots wild sheep, ii."
+CentralAsia_Tibet_Vol2,12273,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"181 ; Sheep, i."
 CentralAsia_Tibet_Vol2,12275,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"327, 495.; caravan, ii."
 CentralAsia_Tibet_Vol2,12282,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"baby camels, ii."
 CentralAsia_Tibet_Vol2,12300,Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"177,178,194,224 ;
@@ -11511,7 +11511,7 @@ CentralAsia_Tibet_Vol2,12776,Commodity circuits,no,no,,"441 ; hair, ii."
 CentralAsia_Tibet_Vol2,12778,Commodity circuits,no,yes,cossacks -[licenses/Political economy]-> horses | horses -[depends_on/Commodity circuits]-> pasture | kamba bombo -[controls/Political economy]-> horses | the ancient inhabitants -[supplies/Commodity circuits]-> horses | tibetan horsemen -[controls/Political economy]-> horses,"481,489,557,
 573 ;
 horses, ii."
-CentralAsia_Tibet_Vol2,12801,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"218,221, 222,329,419,421 ;
+CentralAsia_Tibet_Vol2,12801,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"218,221, 222,329,419,421 ;
 501, 5251 5351 5529 565, 5669
 sheep-folds, ii."
 CentralAsia_Tibet_Vol2,12827,Commodity circuits|Route/place circuits,no,yes,caravan -[supplies/Commodity circuits]-> corn | caravan -[trades_with/Commodity circuits]-> provisions | caravan -[trades_with/Commodity circuits]-> siriap peninsula | chernoff -[governs/Political economy]-> caravan | faisullah -[governs/Political economy]-> caravan,"423,425 ; yak caravan, 11."
@@ -11529,7 +11529,7 @@ the road, ii."
 CentralAsia_Tibet_Vol2,13072,Salt anchor|Commodity circuits,no,no,,"251 ; camp Tuz-algutsh-koll, "" I ake where
 Salt is Taken,"" i."
 CentralAsia_Tibet_Vol2,13094,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"183 ; takes charge of camels, Ullug-tshat, i."
-CentralAsia_Tibet_Vol2,13099,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"214, 217 ; buying
+CentralAsia_Tibet_Vol2,13099,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"214, 217 ; buying
 sheep a t , ii."
 CentralAsia_Tibet_Vol2,13102,Commodity circuits,no,yes,camels -[depends_on/Commodity circuits]-> firm ground | camels -[depends_on/Commodity circuits]-> flour | camels -[depends_on/Commodity circuits]-> fuel | camels -[depends_on/Commodity circuits]-> lake shore | camels -[depends_on/Commodity circuits]-> pasture,"193, 224, 227 ; fondness
 for camels, i."
@@ -11550,7 +11550,7 @@ CentralAsia_Tibet_Vol2,13182,Commodity circuits,no,yes,dovlet caravan-bashi -[tr
 CentralAsia_Tibet_Vol2,13187,Commodity circuits,no,no,,"Yaks, wild, i."
 CentralAsia_Tibet_Vol2,13194,Commodity circuits,no,no,,"282 ; meat of, frozen,
 Wang-Kuei, ii."
-CentralAsia_Tibet_Vol2,13247,Commodity circuits,no,yes,q e tibetans -[trades_with/Commodity circuits]-> sheep | shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep,"281, 300, 307; frighten sheep, i."
+CentralAsia_Tibet_Vol2,13247,Commodity circuits,no,yes,shepherds -[supplies/Commodity circuits]-> sheep | the ancient inhabitants -[supplies/Commodity circuits]-> sheep | tibetans -[supplies/Commodity circuits]-> sheep | tibetans -[trades_with/Commodity circuits]-> sheep,"281, 300, 307; frighten sheep, i."
 CentralAsia_Tibet_Vol2,13352,Commodity circuits,no,no,,"257 ; attacks two yaks,
 i."
 CentralAsia_Tibet_Vol2,13362,Commodity circuits,no,yes,ferry-boat -[trades_with/Commodity circuits]-> goose,"97;

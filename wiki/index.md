@@ -1,6 +1,6 @@
 # Project knowledge index
 
-Last verified: 2026-12-02 (abstract metrics and normalization-count reconciliation; other pages retain their dates). Status: source-inspected working-tree snapshot; selected browser checks are recorded in the log; general runtime
+Last verified: 2026-12-18 (shorter overlaid PNG legend preserving graph dimensions, following salt-neighbour category corrections and actor merges; other sections retain their verification dates). Status: source-inspected working-tree snapshot; selected runtime checks are recorded in the log; general runtime
 and historical claims are not independently verified.
 
 This persistent wiki compiles project knowledge from existing files using the
@@ -18,7 +18,7 @@ includes pre-existing uncommitted work; it is not a description of a clean relea
 | [Data models](data-models.md) | File schemas, identity, provenance, evidence categories and graph projections. |
 | [Dependencies and integrations](dependencies.md) | Imported packages, system tools, SDK boundaries and API endpoint inventory. |
 | [Workflows](workflows.md) | Run, resume, rebuild, review, analysis, figures and source removal. |
-| [Implementation decisions](decisions.md) | Observed design choices, research constraints and their consequences. |
+| [Implementation decisions](decisions.md) | Observed design choices, research constraints, source-based salt-neighbour merge recommendations and their consequences. |
 | [Documentation health](documentation-health.md) | Confirmed stale documentation, contradictions and unverified assumptions. |
 
 ## Wiki operations

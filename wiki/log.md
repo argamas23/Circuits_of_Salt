@@ -214,3 +214,209 @@ count of 23 was a counting error, not a missing module.
   whitespace and sensitive-material review passed. No code, configuration,
   research data or generated research output changed; no source-text entailment
   review, extraction or report regeneration was performed.
+
+
+## [2026-12-18] update | Reviewed salt-neighbour node categories
+
+- Applied the eight user-requested categories through `ENTITY_TYPE_OVERRIDES`
+  in [graph_rules.py](../pipeline/graph_rules.py), including the government alias;
+  aligned its canonical type in [normalization rules](../pipeline/entity_normalization_rules.csv).
+  Added stale-input and canonical-agreement assertions to
+  [rebuild_graph.self_check](../pipeline/rebuild_graph.py).
+- Rebuilt all four HTML viewers and cleaned tables, ran stored-evidence validation,
+  and refreshed normalization, network and salt analyses. The unfiltered viewer's
+  salt neighbourhood remains 48 nodes: 29 GROUP, 6 CONCEPT, 6 LOCATION, 4 PERSON
+  and 3 COMMODITY. Node IDs and edges are unchanged; embedded edge differences
+  are confined to original endpoint types. Unrelated node payloads, weights,
+  evidence, acceptance counts and frozen reference files were preserved.
+- Reconciled [data models](data-models.md), [decisions](decisions.md),
+  [modules](modules.md), [workflows](workflows.md), [health](documentation-health.md)
+  and [index](index.md). H09 records stale type encodings in static abstract figures.
+- Checks passed: rebuild and salt self-checks; both Cytoscape presentation checks;
+  embedded viewer/CSV/JSON type agreement; salt evidence/community type checks;
+  sensitivity-production graph assertions; wiki local links, metadata, catalog
+  coverage and cross-references. Diff whitespace checks respect existing CSV CRLF
+  endings (`git -c core.whitespace=cr-at-eol diff --check`); reviewed the task diff
+  for unintended scope and sensitive additions. This log entry is append-only.
+- Skipped extraction, recall audit (node IDs/evidence unchanged), citation/corpus
+  audits, static figure generation and a fresh browser rendering. No paid service
+  calls or independent historical-source verification were performed.
+
+
+## [2026-12-18] query | Source-based salt-neighbour merge recommendations
+
+- Traced salt-neighbour assertions and the other incident assertions of overlap
+  candidates in [cleaned edges](../pipeline/outputs/cleaned_aggregated_edges.csv).
+  Read relevant passages in the available local Ahmed, Rizvi, Haimendorf,
+  Hedin, Lazcano, Lecoq and Humla texts. Visually checked Hedin volume II PDF
+  page 588 and Haimendorf PDF pages 177 and 217 against their OCR passages.
+- Added an unapplied [merge review](decisions.md#salt-neighbour-merge-review-2026-12-18)
+  distinguishing supported aliases, optional community aggregations, geographic
+  subgroups, ambiguous generic nodes and compound mentions. Added H10/U11 to
+  [health](documentation-health.md) for confirmed subject/predicate errors and
+  unresolved scope; updated the [index](index.md) description.
+- Original TransHimalayan_Traders_Fisher PDF/TXT was not available in the local
+  Books/corpus collections. Its retained graph excerpts do not complete source
+  verification; Tarangpurians/Tichurong equivalence and the circuit assertion
+  remain unresolved. This is local source reading, not external corroboration.
+- Checked local links, new section cross-references, metadata/index coverage,
+  append-only log changes and documentation diff confidentiality/whitespace.
+  No graph data, normalization rules, category overrides, analysis outputs or
+  static figures were changed; no pipeline rerun or external extraction occurred.
+
+
+## [2026-12-18] update | Apply approved salt-neighbour actor merges
+
+- Updated [normalization rules](../pipeline/entity_normalization_rules.csv):
+  q e tibetans -> tibetans; champas -> chang-pa; thakali traders, thakali
+  families and thakalis -> thakali traders and family. The existing thakali
+  merchants alias follows its former trader target into the combined group.
+  Tibetan Changpas and Tarali traders remain distinct. This implements the
+  user's approved community aggregation, not a claim that household and trader
+  roles are identical.
+- [rebuild_graph.main](../pipeline/rebuild_graph.py) displays the canonical
+  lowercase ID as Thakali Traders and Family. Added alias/scenario/type and
+  preserved-distinction assertions to
+  [normalize_entities.self_check](../pipeline/normalize_entities.py).
+- Ran the complete existing `make graph` sequence successfully: rebuild,
+  validation, normalization sensitivity, network analysis, salt analysis and
+  recall audit. Current viewer data contain 1,363 nodes and 1,508 relation rows;
+  the full salt neighbourhood contains 44 nodes and 49 incident relation rows.
+  Validation has 1,254 Validated, 139 Probable and 115 Missing merged rows.
+- Before/after assertions across all four viewers confirmed exact requested
+  endpoint projection, summed weights, maximum confidence, source/evidence
+  unions and retention of every original assertion. Acceptance weights by
+  category and frozen reference hashes are unchanged. Canonical cleaned rows
+  and regenerated salt community memberships omit the retired IDs.
+- Reconciled [data models](data-models.md), [decisions](decisions.md),
+  [modules](modules.md), [workflows](workflows.md), [health](documentation-health.md)
+  and [index](index.md), including current counts, the approved subset of the
+  source review and stale static/corpus/citation outputs. Earlier log entries
+  are preserved as snapshots.
+- Normalization/rebuild self-checks, both Cytoscape presentation regressions,
+  sensitivity-production assertions, wiki links/metadata/catalog coverage,
+  append-only log preservation and whitespace checks respecting existing CSV
+  CRLF endings passed. Reviewed source/doc changes for sensitive additions.
+  No extraction, paid service, static figure regeneration, citation/corpus audit
+  or fresh browser rendering was performed. Other source-review recommendations
+  remain unapplied.
+
+
+## [2026-12-18] update | Chinese actor categories, desert location and Tibetan population merge
+
+- Updated `ENTITY_TYPE_OVERRIDES` in [graph_rules.py](../pipeline/graph_rules.py):
+  chinese authorities and chinese government are CONCEPT; the desert is LOCATION.
+  Added stale-type assertions to [rebuild_graph.self_check](../pipeline/rebuild_graph.py).
+  Added tibetan populations -> tibetans in
+  [normalization rules](../pipeline/entity_normalization_rules.csv) and its
+  scenario/type assertion in [normalize_entities.self_check](../pipeline/normalize_entities.py).
+- The complete existing `make graph` sequence passed: rebuild, evidence
+  validation, normalization sensitivity, network analysis, salt analysis and
+  recall audit. All four viewers contain the requested types and population
+  projection. There are 1,362 nodes and 1,508 relation rows; salt plus neighbours
+  has 43 nodes (6 CONCEPT, 7 LOCATION, 23 GROUP, 3 COMMODITY, 4 PERSON), with
+  49 incident relation rows and 42 distinct neighbours.
+- Before/after checks confirmed exact endpoint projection, preserved weights,
+  confidence, source/evidence unions and original assertion content apart from
+  requested type corrections. Acceptance weights and frozen reference hashes
+  are unchanged. Canonical CSV types and regenerated salt community types agree
+  with viewer data; tibetan populations is retired as a canonical endpoint.
+- Updated [data models](data-models.md), [decisions](decisions.md),
+  [modules](modules.md), [workflows](workflows.md), [health](documentation-health.md)
+  and [index](index.md). The source-attribution errors in H10 remain unresolved:
+  the population merge projects those original claims onto tibetans and does
+  not repair their subjects or predicates. Earlier review recommendations are
+  distinguished from the user's subsequent grouping instruction.
+- Rebuild/normalization self-checks, both Cytoscape presentation regressions,
+  sensitivity-production assertions, wiki links/metadata/index coverage,
+  append-only log preservation and whitespace checks respecting CSV CRLF
+  endings passed. Source/doc additions were reviewed for sensitive material.
+  Static figures, corpus/citation reports and fresh browser rendering were
+  skipped. No extraction or paid service ran.
+
+
+## [2026-12-18] update | Download a companion legend with each graph PNG
+
+- Added `exportLegendPng` and paired-download handling to `exportPng` in both
+  [Cytoscape source](../pipeline/network_cytoscape.html) and
+  [output copy](../pipeline/outputs/network_cytoscape.html). Each export prepares
+  the existing graph PNG plus a matching `-legend.png`; the visible Download
+  legend PNG link retains the latest legend for manual recovery if the browser
+  blocks the second automatic download. Previous legend URLs are released on
+  replacement; the current manual link remains usable.
+- The canvas legend reuses the on-screen entity palette, adds gold salt focus,
+  derives border circuits and relation colours from the filtered graph, includes
+  connects_to when present, and explains arrowheads, sizing and mode-specific
+  emphasis/fading. It records filtered graph counts rather than asserting every
+  filtered element falls within the exported viewport. No dependency was added.
+- Added [cytoscape_export.cjs](../pipeline/tests/cytoscape_export.cjs). Node
+  checks pass for both copies across main, paper, salt and degree presentations,
+  including paired names, hidden-element exclusion, legend notes/colours,
+  fallback link, URL lifecycle, null-encoding failure cleanup, original data and
+  restored positions. Existing presentation regression checks also pass.
+- Native Chrome canvas drawing and PNG encoding produced valid graph/legend
+  PNG signatures and dimensions; the legend was visually inspected. Headless
+  virtual-time checks stalled with native asynchronous frame/encoding callbacks,
+  so the rendering harness used deterministic callbacks and native toDataURL
+  encoding. Actual OS downloads, native asynchronous timing in an ordinary
+  browser, and automatic-download permission prompts were not exercised.
+- Updated [architecture](architecture.md), [modules](modules.md),
+  [decisions](decisions.md), [workflows](workflows.md),
+  [health](documentation-health.md) U12 and [index](index.md). Local links,
+  metadata/catalog coverage, append-only log preservation and whitespace checks
+  passed; source/doc additions were reviewed for sensitive material. Both HTML
+  copies agree and embedded node/edge payload hashes are unchanged. No graph
+  rebuild, research analysis, extraction, paid service or static figure
+  regeneration was needed for this export-only change.
+
+## [2026-12-18] correction | Embed the legend in the graph PNG
+
+Corrects the earlier companion-PNG implementation at the user’s request.
+[Viewer source](../pipeline/network_cytoscape.html) and its
+[output copy](../pipeline/outputs/network_cytoscape.html) now use
+`drawExportLegend`/`exportPng` to compose one PNG with the legend below the graph;
+the separate download/link is removed. Updated architecture, modules, decisions,
+workflows, health U12 and index. Graph payload hashes and identical HTML copies
+were checked; no extraction or research artifacts were regenerated.
+
+Both Node presentation/export checks passed, including narrow/wide composition,
+one download, decode/encoding failures, cleanup and unchanged graph state. A native
+Chrome canvas fixture produced and visually verified one 6000×5541 PNG containing
+a 6000×3333 graph above its legend. The harness uses deterministic frame/encoding
+callbacks and canvas reuse instead of native Blob bitmap decoding; actual OS
+downloads and native bitmap decoding remain untested. Wiki link/catalog/metadata
+checks passed; previous log content remains unchanged.
+
+## [2026-12-18] update | Compact embedded legend matching the paper reference
+
+Updated `drawExportLegend` and its caller in both [viewer copies](../pipeline/network_cytoscape.html)
+to show a boxed lower-right key with node types and sorted relations only. Removed
+the circuit/node-border key, graph counts and styling notes. Gold uses RESEARCH FOCUS.
+The supplied [paper figure](../figures/paper_pngs/himalayan-salt-harmonized-islands-readable.png)
+was the visual reference; graph payloads and graph borders remain unchanged.
+Reconciled architecture, modules, decisions, workflows, health and index.
+
+Both Node export and presentation suites passed. Native Chrome fixture composition
+produced one 6000×4549 PNG, visually checked for the two-column legend and divider.
+The harness still substitutes bitmap decoding and deterministic encoding/frame
+callbacks; actual OS downloads/native Blob decoding were not tested. HTML copies
+match, embedded graph hashes are unchanged, wiki links/catalog/metadata pass and
+prior log history is preserved. No extraction or research artifacts regenerated.
+
+## [2026-12-18] update | Overlay the shorter legend without extending graph height
+
+Changed `drawExportLegend`/`exportPng` in both [viewer copies](../pipeline/network_cytoscape.html):
+removed footer space, preserved exact graph PNG width/height, and pasted a shorter
+two-column legend over the lower-right corner. The proportional key fits within
+32% width and 28% height with a 1.5% short-side margin; row spacing is tighter.
+Reconciled architecture, modules, decisions, workflows, health and index.
+
+Both Node suites passed, including tall/narrow/wide images, a 13-relation key,
+overlay bounds, unchanged dimensions/state, failure cleanup and one download.
+Native Chrome fixture rendering with 13 relations produced one 6000×3333 PNG,
+matching its graph raster exactly; visually checked overlay size and placement.
+The fixture still substitutes bitmap decoding and deterministic encoding/frame
+callbacks; real OS downloads and native Blob decoding remain untested. The legend
+can obscure graph content beneath its opaque box, as expected for an overlay.
+Payload hashes, HTML parity, wiki links/catalog/metadata, append-only log and
+whitespace checks pass. No research artifacts were regenerated.

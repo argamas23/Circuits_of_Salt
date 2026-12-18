@@ -3,6 +3,12 @@
 Last verified: 2026-11-29. Status: observed implementation and explicit existing
 documentation; motivations beyond those sources are not established.
 
+Category decision verified: 2026-12-18 by explicit user instruction and rebuilt
+viewer data; this does not reverify historical sources or older metric snapshots.
+
+Merge-source review: 2026-12-18, available local passages inspected and three
+PDF page images checked. The approved alias and Thakali groupings below were subsequently applied; other recommendations remain unapplied.
+
 Abstract metrics verified: 2026-12-02 by CSV inspection and read-only graph
 recomputation; see the dated section below.
 
@@ -14,6 +20,8 @@ author intent. See [architecture](architecture.md) and [data models](data-models
 
 | Observed choice | Source and consequence |
 | --- | --- |
+| Embed the legend in the graph PNG | `drawExportLegend`/`exportPng` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) overlay a shorter legend at the lower right of one PNG, preserving the graph’s exact width and height without new dependencies. This supersedes the companion-file implementation at the user’s request. The key fits within 32% of image width and 28% of height and can cover graph content underneath. The compact boxed legend follows the supplied paper figure: node types and sorted relations only, without the node-border key or explanatory notes. Entity colours reuse the visible key; relation entries use filtered graph data. Both HTML copies retain existing filenames and layout restoration. See [workflows](workflows.md) and U12 in [health](documentation-health.md). Verified 2026-12-18 by Node tests and native canvas composition; native bitmap decoding and real OS downloads remain untested. |
+| User-reviewed salt-neighbour categories | `ENTITY_TYPE_OVERRIDES` in [graph_rules.py](../pipeline/graph_rules.py) and the government alias in [normalization rules](../pipeline/entity_normalization_rules.csv) preserve the requested node type corrections on rebuild, including Chinese authorities/government as `CONCEPT` and the desert as `LOCATION`. Government of Nepal is explicitly `CONCEPT` by user request; the requested People category uses the existing `PERSON` type. See [data models](data-models.md). Concept-excluding analysis views change when nodes cross the `CONCEPT` boundary. |
 | Files and subprocess stages | [pipeline.py](../pipeline/pipeline.py), [Makefile](../Makefile): independently inspectable stage outputs, resumable one-book runs, aggregation across all retained result CSVs. No transaction spans the whole run, no content-addressed cache. |
 | Keep evidence alongside extraction | [extract_relations.main](../pipeline/extract_relations.py): snippets/confidence in CSV and detailed JSONL sidecar. Rebuild consumes the CSV, so not every sidecar evidence item enters the graph. |
 | Focus selection on topics plus salt recall lane | `build_relevant_chunks` in [extract_relations](../pipeline/extract_relations.py): select anchor-pair or salt-term sentences. Research framing can bias which relations are examined; output is not an exhaustive corpus graph. |
@@ -32,10 +40,61 @@ author intent. See [architecture](architecture.md) and [data models](data-models
 | Preserve only marked interpretation notes | `preserve_editable_notes` in [network](../pipeline/analyze_network.py) and [salt](../pipeline/analyze_salt.py) modules: text between editable markers survives regenerated interpretation reports; other hand-edited report text can be overwritten. |
 | Keep a Markdown-only project wiki | [llm-wiki.md](../llm-wiki.md), [AGENTS.md](../AGENTS.md): compile cross-linked knowledge in place, update index/log with changes. No raw-source copy, vector index, dependency, hook or runtime integration was needed. |
 
+## Salt-neighbour merge review, 2026-12-18
+
+Status: local source passages and current graph assertions inspected; selected
+PDF images checked. The review itself made no graph changes. The user subsequently
+approved q e tibetans -> tibetans, champas -> chang-pa, and the Thakali community,
+trader and family labels -> thakali traders and family. These are now applied in
+the [rule table](../pipeline/entity_normalization_rules.csv), including the existing
+thakali merchants alias. The displayed label is **Thakali Traders and Family**.
+The user subsequently also approved tibetan populations -> tibetans and category
+changes placing Chinese authorities/government in `CONCEPT` and the desert in
+`LOCATION`. This population grouping does not resolve the source-attribution
+errors below. Other recommendations remain unapplied. Original assertions
+retain their prior labels, roles and evidence; extraction records are unchanged. Evidence is bounded to the available sources, not external
+historical corroboration. See [data models](data-models.md) and
+[documentation health](documentation-health.md).
+
+| Labels | Recommendation and source basis |
+| --- | --- |
+| q e tibetans / tibetans | Merge into tibetans. [Hedin volume II OCR](../corpus/CentralAsia_Tibet_Vol2.txt) contains an OCR-corrupted article before Tibetans; [PDF](../Books/CentralAsia_Tibet_Vol2.pdf), PDF page 588 / printed page 560, visually confirms the phrase. Both pre-merge q e tibetans assertions use this passage. This alias is now applied. |
+| champas / chang-pa | Merge into chang-pa. [Ahmed](../corpus/salttrade_rupshutrek_ahmed.txt) quotes Drew's historical Champas spelling for salt collectors at Tso Kar, within an account identifying the Rupshu Changpas. [Rizvi](../corpus/Janet%20Rizvi%20-%20Ladakh.txt) identifies Rupshu's inhabitants as Chang-pa. The user approved this alias; the former review-only row in the current [rule table](../pipeline/entity_normalization_rules.csv) now applies the merge. |
+| thakali traders / thakali families / thakalis | User-approved aggregation into thakali traders and family for this graph; displayed as Thakali Traders and Family. [Haimendorf](../corpus/Himalayan-Traders-Life-In-Highland-Nepal.txt), printed pages 183, 189-192 and 292-293, discusses merchants and households within the Thakali community. PDF page 217 / printed page 189 was visually checked for the household passage. Preserve merchant/household scope and the 1928 monopoly change in original assertions. These labels are not strict synonyms. |
+| tibetan partners / tibetans | Optional community-level aggregation only. [Lecoq](../corpus/Salt_routes_and_barter_caravans_in_the_H.txt), printed page 43, describes Dolpo caravans bartering with Tibetan partners. The partner label denotes a role; the passage does not establish that these partners are Changpas or Purangbas. |
+| tibetan changpas / chang-pa | Keep geographically distinguishable. [Ahmed](../corpus/salttrade_rupshutrek_ahmed.txt), printed page 33, explicitly distinguishes Tibetan suppliers from Changpas within Ladakh. A broad Changpa roll-up would be an analytical grouping that loses cross-border roles. |
+| bhotias of panchsati and barthapale / bhotias | Keep the locality-specific subgroup. [Haimendorf](../corpus/Himalayan-Traders-Life-In-Highland-Nepal.txt), printed page 262, identifies their villages and caravan movement; the generic bhotias node pools several regions and sources. |
+| chinese authorities / chinese government | Do not merge globally. The authorities node includes [Hedin volume I](../corpus/CentralAsia_Tibet_Vol1.txt) toll collection in East Turkestan as well as modern Nepal-Tibet regulation in [Haimendorf](../corpus/Himalayan-Traders-Life-In-Highland-Nepal.txt) and [Lecoq](../corpus/Salt_routes_and_barter_caravans_in_the_H.txt). [Ahmed](../corpus/salttrade_rupshutrek_ahmed.txt), printed page 46, describes modern government trucking in western Tibet. Separate historical regimes before any institutional grouping. |
+| nomads / nomads of the lake area / traders / men | Resolve individual mentions, not whole-node aliases. [Lazcano](../corpus/Santiago_Lazcano.txt), printed page 78, distinguishes lake-area nomads from traders visiting from agricultural areas. Ahmed's salt-removing men are local Rupshu participants, whereas the current men node also pools unrelated people from other books. |
+| the lake / salt lakes | Do not merge. Current [cleaned edges](../pipeline/outputs/cleaned_aggregated_edges.csv) pool singular and plural lake mentions from both Hedin volumes and Rizvi, including Tarim-linked lakes and Tibetan salt lakes. Identify locations separately before assigning canonical names. |
+| consumers | Rename the source-specific role to middle-hill salt consumers rather than merging with humlis. [Humla study](../corpus/HUMLA_NEPAL.txt), printed page 44, distinguishes southern household buyers from travelling Humla traders. |
+| newars / thakalis; humlis / purangbas / bhotias | Keep distinct. Haimendorf's printed pages 292-293 compare Newars and Thakalis as separate communities. The Humla study distinguishes Humla's mixed Hindu/Buddhist populations from Purang suppliers and southern customers. Broad ethnonyms, regional residents and trading roles should not become interchangeable aliases. |
+| tarangpurians / tichurong people | Unresolved at source level. Their current assertions cite TransHimalayan_Traders_Fisher, whose original PDF/TXT is absent from the inspected local Books/corpus collections. Haimendorf describes Tichurong but does not establish equivalence of these two labels. Obtain Fisher's relevant passages before considering a village/region aggregation. |
+
+Several apparent duplicates require assertion repair instead. The two original assertions labeled
+tibetan populations, now projected onto tibetans by user request, cite Haimendorf's printed page 153 (PDF page 177,
+visually checked), which attributes the salt monopoly to Thakalis of Tukche.
+Reassign the salt-monopoly subject to that community after reviewing identity
+granularity; do not preserve the separate assertion claiming a monopoly over
+Tibet. The [volume I](../corpus/CentralAsia_Tibet_Vol1.txt) evidence attached to
+shepherds trading salt describes predator-deterrent fires. Its water, desert and
+lake salt passages describe salinity, not evidence of the current trade-like
+or administrative predicates. Review/remove unsupported edges independently of
+node deduplication; see H10 in [health](documentation-health.md).
+
+Two compound nodes also need separate treatment: Rizvi's semi-luxuries like tea
+and rice denotes two goods, while Lecoq's Jumla and Botechaur denotes two places.
+Consider splitting these mentions with preserved provenance rather than treating
+them as aliases. The grain-salt-rice circuit node is a thematic label; its current
+evidence is an index-style cross-reference in the unavailable Fisher source,
+so its salt trades_with edge remains unverified.
+
 ## Abstract number check, 2026-12-02
 
 Status: read-only CSV inspection and in-memory graph recomputation; historical
 source support was not independently revalidated. This is a dated snapshot.
+The approved 2026-12-18 actor merges supersede these production counts and
+centrality values; use the regenerated reports linked above for current metrics.
 
 - [edge_validation.csv](../pipeline/outputs/edge_validation.csv) contains 1,511
   cleaned relation records: 1,256 Validated, 140 Probable and 115 Missing, with

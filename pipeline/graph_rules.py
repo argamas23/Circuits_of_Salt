@@ -379,6 +379,17 @@ ENTITY_EXPANSIONS = {
 }
 
 ENTITY_TYPE_OVERRIDES = {
+    "chinese government": ("CONCEPT", 1.0),
+    "the desert": ("LOCATION", 1.0),
+    "government of nepal": ("CONCEPT", 1.0),
+    "nepal government": ("CONCEPT", 1.0),
+    "tarangpurians": ("GROUP", 1.0),
+    "thakalis": ("GROUP", 1.0),
+    "purangbas": ("GROUP", 1.0),
+    "newars": ("GROUP", 1.0),
+    "tibetan populations": ("GROUP", 1.0),
+    "jang bahadur rana": ("PERSON", 1.0),
+    "ma bufang": ("PERSON", 1.0),
     "aurangzeb": ("PERSON", 1.0),
     "abdall": ("PERSON", 0.8),
     "abdu rehim": ("PERSON", 0.8),
@@ -391,7 +402,7 @@ ENTITY_TYPE_OVERRIDES = {
     "caterpillar fungus": ("COMMODITY", 1.0),
     "chang-luk sheep": ("COMMODITY", 1.0),
     "chang-pa": ("GROUP", 1.0),
-    "chinese authorities": ("GROUP", 1.0),
+    "chinese authorities": ("CONCEPT", 1.0),
     "coarse wool": ("COMMODITY", 1.0),
     "deldan": ("PERSON", 1.0),
     "dried apricots": ("COMMODITY", 1.0),

@@ -3,6 +3,31 @@
 Last verified: 2026-11-29. Status: commands traced through source; no data-changing
 commands, service requests or figure generation executed for wiki integration.
 
+Category correction refresh: 2026-12-18. Rebuilt the graph, validated stored
+evidence and refreshed normalization, network and salt analyses after the
+reviewed overrides in [graph_rules.py](../pipeline/graph_rules.py) and
+[normalization rules](../pipeline/entity_normalization_rules.csv). Node IDs,
+relation keys, weights, evidence and frozen reference files were checked for
+preservation; both viewer pairs carry the corrected types. No extraction or
+paid service ran. Static figures were not regenerated; see
+[health](documentation-health.md).
+
+Approved actor merge refresh: 2026-12-18, after the category correction. Updated
+the [normalization rules](../pipeline/entity_normalization_rules.csv) and ran the
+existing `make graph` sequence. All four viewer payloads project exactly onto
+the approved identities, retain original assertions and evidence, and display
+Thakali Traders and Family. Frozen references are unchanged. See
+[data models](data-models.md) for current counts and
+[decisions](decisions.md#salt-neighbour-merge-review-2026-12-18) for scope.
+
+The subsequent 2026-12-18 category/merge refresh uses the same sequence: Chinese
+authorities/government are `CONCEPT`, the desert is `LOCATION`, and tibetan
+populations maps to tibetans. Viewer assertions check the exact endpoint
+projection, types, weights/evidence and original assertion content apart from
+the requested type corrections. Original references are preserved; static
+figures and the source-attribution corrections in [health](documentation-health.md)
+remain outstanding.
+
 Browser presentation workflow checked: 2026-12-01 with Node assertions and
 headless Chrome, including actual PNG rendering. Other commands were not rerun.
 
@@ -100,9 +125,29 @@ At extreme zoom, blocks may extend beyond the viewport; inspect screenshot frami
 Sources: `showPresentation`, `updatePresentationScale`, `spreadPresentationNodes`, `clearHighlight`,
 `exportPng` in the [viewer](../pipeline/network_cytoscape.html).
 
-Run the isolated presentation regression check with
-`node pipeline/tests/cytoscape_presentation.cjs`; it uses the bundled library and
-checks both HTML copies without invoking extraction or rebuilding graph data.
+PNG legend export verified: 2026-12-18 with Node export checks and a native
+Chrome canvas composition/PNG rendering harness. **Export PNG** saves one
+`himalayan-<view>[-core].png`, with a compact bordered legend overlaid on the graph
+at the lower right, following the supplied paper-figure reference. Two
+columns show **Node types** (including gold **RESEARCH FOCUS**) and **Relations**
+with circle/line swatches. Relation names retain their stored underscores and are
+sorted alphabetically. The node-border/circuit key, counts and explanatory notes
+are omitted. Relations come from the filtered graph, including faded context;
+entity colours reuse the on-screen key. The output retains the graph’s exact raster
+width and height: no footer or graph scaling. Tighter row spacing shortens the key;
+it scales proportionally within 32% of image width and 28% of height, with a 1.5%
+short-side inset. The opaque legend covers graph content beneath its box.
+No separate legend download or manual fallback link remains. These exports do
+not change graph data or graph node borders.
+
+Run `node pipeline/tests/cytoscape_presentation.cjs` and
+`node pipeline/tests/cytoscape_export.cjs` for both HTML copies without extraction
+or graph rebuilds. The export check covers a single filename, composition geometry,
+narrow/wide/tall graphs, a 13-relation key, overlay bounds and unchanged output dimensions, legend contents, overview/paper/presentation variants,
+URL/bitmap lifecycle, decode/encoding failure cleanup and unchanged data/positions.
+The native Chrome fixture verifies canvas composition and PNG output with deterministic
+frame/encoding callbacks and canvas reuse in place of bitmap decoding. Native Blob
+decoding and actual operating-system downloads remain untested.
 
 After authorized graph regeneration, existing README commands build abstract panels:
 

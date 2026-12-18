@@ -71,14 +71,14 @@ gurkhalis,gurkhas,GROUP,merge,Alternative Gurkha group label in the British Garh
 sherpa,sherpas,GROUP,merge,Singular class-label and plural ethnic-group form; scoped Sherpa groups remain separate
 nepali traders,nepalese traders,GROUP,merge,Nepali and Nepalese are interchangeable geographic adjectives for this trader class
 sherpa merchants,sherpa traders,GROUP,merge,Merchant and trader class labels with identical Sherpa scope; no claim of individual identity
-thakali merchants,thakali traders,GROUP,merge,Merchant and trader class labels with identical Thakali scope
+thakali merchants,thakali traders and family,GROUP,merge,Existing merchant alias follows the user-approved Thakali trader and household grouping
 khumbu merchants,khumbu traders,GROUP,merge,Merchant and trader class labels with identical Khumbu scope
 mugu bhotias,bhotias of mugu,GROUP,merge,Word-order variant of Bhotias explicitly scoped to Mugu
 the british,british,GROUP,merge,Article before the named collective group
 the tibetans,tibetans,GROUP,merge,Article before the same named ethnic group class
 lopmen,lop-men,GROUP,merge,Hyphenation variant of the inhabitants of Lop; distinct from the place
 the british government,british government,GROUP,merge,Article before the same named institution
-nepal government,government of nepal,GROUP,merge,Word-order variant of the same named national institution
+nepal government,government of nepal,CONCEPT,merge,Word-order variant of the same named national institution; user-reviewed CONCEPT classification
 the himalayan hill states' regional council,himalayan hill states' regional council,GROUP,merge,Article before the same named council; Unicode apostrophes normalize uniformly
 the chang-pa tribe,chang-pa,GROUP,merge,Tribe descriptor explicitly names Chang-pa; do not merge all Tibetan pastoralist groups
 traders of the kamali zone,traders of the karnali zone,GROUP,merge,OCR rn-to-m substitution in Karnali in the same Nepal source section
@@ -118,7 +118,7 @@ highlands,highlands,LOCATION,keep,Geographic class is distinct from its inhabita
 estate,estate,LOCATION,keep,Property holding is distinct from a political state
 state,state,LOCATION,review,An unspecified political state needs identification; not an alias of an estate
 tarali traders,tarali traders,GROUP,keep,Tarali and Thakali designate different scoped groups; do not merge on spelling similarity
-thakali traders,thakali traders,GROUP,keep,Thakali and Tarali designate different scoped groups
+thakali traders,thakali traders and family,GROUP,merge,User-approved community aggregation of Thakali traders families and Thakalis; retain role scope in original assertions
 dolpo villagers,dolpo villagers,GROUP,keep,Residents are distinct from Dolpo villages as places
 dolpo villages,dolpo villages,LOCATION,keep,Places are distinct from their residents
 tarangpur villagers,tarangpur villagers,GROUP,keep,Residents are distinct from the named village
@@ -156,6 +156,10 @@ people of dolpo,people of dolpo,GROUP,review,Residents and trader or ethnic subg
 dolpo traders,dolpo traders,GROUP,keep,Trader subset is distinct from all residents of Dolpo
 humlis,humlis,GROUP,review,Check resident versus ethnic and upper-valley scope before merging with Humla people
 humla people,humla people,GROUP,review,The evidence specifically discusses upper Humla; scope is not established by the generic label
-champas,champas,GROUP,review,Possible Chang-pa variant in Rupshu; verify the source-specific ethnic scope before merging
+champas,chang-pa,GROUP,merge,User-approved historical spelling variant in the Rupshu source; Tibetan Changpas remain separate
 drogpa,drogpa,GROUP,review,Pastoralist ethnonyms can have broader scope than Chang-pa; spelling similarity alone is insufficient
 drokpas,drokpas,GROUP,review,Pastoralist ethnonyms can have broader scope than Chang-pa; spelling similarity alone is insufficient
+q e tibetans,tibetans,GROUP,merge,User-approved OCR correction; the source page reads The Tibetans
+thakali families,thakali traders and family,GROUP,merge,User-approved Thakali household aggregation; retain original family wording and historical context
+thakalis,thakali traders and family,GROUP,merge,User-approved Thakali community aggregation; distinct from Tarali traders
+tibetan populations,tibetans,GROUP,merge,User-approved population grouping; original labels and source assertions remain attached

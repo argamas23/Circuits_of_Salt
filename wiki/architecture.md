@@ -141,11 +141,22 @@ views, presentation highlighting, component dragging and PNG export.
 `rebuild_graph.main` updates embedded payloads in existing HTML, copies CSS and
 bundled JS to outputs, and uses the pipeline Cytoscape file as the source for its
 output copy. Existing HTML scaffolds must exist; rebuilding is not a complete
-viewer generator. It does not update hardcoded menus or legends. The viewers
+viewer generator. It does not update hardcoded menus or on-screen legends. The viewers
 show cleaned extraction data, without a `ValidationCategory` filter; their strength
 labels are heuristic visual scores, not evidence verification. Components of size
 two or less are hidden by default. Their directed arrows differ from the
 undirected projections used in analysis; see [data models](data-models.md).
+
+PNG export update verified: 2026-12-18. `exportPng` in the Cytoscape source and
+output copy calls `drawExportLegend`, decodes the graph PNG with `createImageBitmap`
+and draws both onto a browser canvas. Output dimensions exactly match the graph
+PNG; the legend overlays the lower-right corner rather than extending the canvas.
+The legend preserves its aspect ratio within 32% of image width and 28% of height,
+with a margin of 1.5% of the shorter image side. Existing filenames are retained.
+The compact bordered key at the lower right contains node types and relations
+only; relation keys derive from the filtered graph and entity colours reuse the
+on-screen legend. Circuit keys and explanatory notes are omitted. No graph payload, service or dependency changes are required;
+see [workflows](workflows.md) for verification and limitations.
 
 Related: [modules](modules.md), [implementation decisions](decisions.md),
 [documentation health](documentation-health.md).

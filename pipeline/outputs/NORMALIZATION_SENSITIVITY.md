@@ -12,9 +12,9 @@ The baseline is the existing cleaner (including its pre-existing aliases and exp
 | Scenario | Nodes | Links | Components | Salt degree | Salt betweenness (LCC) | Salt removal Δ components |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | legacy | 1171 | 1184 | 141 | 44 | 0.217277 | 16 |
-| aliases | 1117 | 1175 | 123 | 45 | 0.201503 | 16 |
-| normalized | 1117 | 1206 | 115 | 45 | 0.187976 | 16 |
-| pooled_salt | 1115 | 1203 | 115 | 62 | 0.256479 | 22 |
+| aliases | 1113 | 1170 | 123 | 41 | 0.177997 | 15 |
+| normalized | 1113 | 1201 | 115 | 41 | 0.172090 | 15 |
+| pooled_salt | 1111 | 1198 | 115 | 58 | 0.235841 | 21 |
 
 Full results for every commodity and both evidence views are in `normalization_commodity_sensitivity.csv`. Betweenness is unweighted within each scenario's largest connected component, following the existing salt analysis; its denominator and component membership can change between scenarios. Degree counts distinct neighbours. Removal always starts from that scenario's own baseline.
 

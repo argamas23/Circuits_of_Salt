@@ -150,358 +150,358 @@ validated,legacy,yak,14,15.0,0.07695418254826043,0.004068991723333906,True,141,1
 validated,legacy,"yak, sheep and goats",1,1.0,0,0.0008539709649871904,False,141,141,0
 validated,legacy,yak-caravan,1,1.0,0.0,0.00037695309742996695,True,141,141,0
 validated,legacy,yaks and horses,1,1.0,0.0,0.00037695309742996695,True,141,141,0
-validated,aliases,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.000454491800072871,True,123,123,0
-validated,aliases,animals,5,5.0,0.019733184597294794,0.001586925687273449,True,123,125,2
-validated,aliases,apricots,1,1.0,0.0,0.0004118493447252018,True,123,123,0
-validated,aliases,baggage animals,1,1.0,0.0,0.0003890548759760871,True,123,123,0
-validated,aliases,barley,4,4.0,0.004901801084103645,0.0011299203601626345,True,123,124,1
-validated,aliases,"barley, buckwheat and oats",1,1.0,0,0.0005563706151800013,False,123,123,0
-validated,aliases,"barley, wooden wares and other basic necessities",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,"beds, warm clothes, and provisions",1,1.0,0.0,0.0005358142957988866,True,123,123,0
-validated,aliases,blankets,1,1.0,0.0,0.00036262252864137823,True,123,123,0
-validated,aliases,boat,8,10.0,0.01690252353315019,0.0030866930300219118,True,123,127,4
-validated,aliases,buckets,1,1.0,0,0.000601256894723464,False,123,123,0
-validated,aliases,buffaloes,1,1.0,0.0,0.0004954885123885306,True,123,123,0
-validated,aliases,butter,6,6.0,0.019972705166883188,0.0016157336495500236,True,123,123,0
-validated,aliases,camel's back,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,camels,17,22.0,0.06125129729084012,0.006082694120104653,True,123,128,5
-validated,aliases,cartridges,1,1.0,0.0,0.0003999490865859297,True,123,123,0
-validated,aliases,cash crops and pastoral goods,2,2.0,0.0024242424242424242,0.0007639434572868857,True,123,124,1
-validated,aliases,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,chang-luk sheep,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,charas,1,1.0,0.0,0.0004126047990106015,True,123,123,0
-validated,aliases,chinu millet,1,1.0,0.0,0.00041552552910090033,True,123,123,0
-validated,aliases,chronometers,2,2.0,0.007255075022065313,0.0008782352051531938,True,123,124,1
-validated,aliases,cigarettes,2,2.0,0.0024242424242424242,0.0008064156503572993,True,123,124,1
-validated,aliases,cloth,3,3.0,0.0005088198389169261,0.0008541951877526653,True,123,123,0
-validated,aliases,"cloth, chinese porcelain cups, and knives",1,1.0,0.0,0.0003890548759760871,True,123,123,0
-validated,aliases,clothes,2,2.0,0.007255075022065313,0.0007232775714038389,True,123,124,1
-validated,aliases,coarse wool,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,copper and brass vessels,1,1.0,0.0,0.0003846859439430896,True,123,123,0
-validated,aliases,corn,2,2.0,0.004508979708914669,0.0006534256555078289,True,123,123,0
-validated,aliases,cotton clothes,1,1.0,0.0,0.0004539472063001167,True,123,123,0
-validated,aliases,cotton textiles and manufactured goods,1,1.0,0.0,0.0003737088677774757,True,123,123,0
-validated,aliases,crops,2,2.0,0.0024242424242424242,0.0008332506526588242,True,123,124,1
-validated,aliases,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,cultivator,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,dairy produce,1,1.0,0.0,0.00036554844147440216,True,123,123,0
-validated,aliases,dairy produce and meat,1,1.0,0.0,0.00036262252864137823,True,123,123,0
-validated,aliases,dried apricots,2,2.0,0.0016572608335051258,0.0006512931125290342,True,123,123,0
-validated,aliases,enormous herds of yak and sheep,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,ferry-boat,4,4.0,0.018212858480215408,0.0012779343656290317,True,123,123,0
-validated,aliases,fish,2,3.0,0.016846131215063252,0.0010408468743056602,True,123,124,1
-validated,aliases,fuel,3,3.0,0.0024242424242424242,0.0009829750757624845,True,123,124,1
-validated,aliases,goats,5,5.0,0.0022639834636421097,0.001305745405109959,True,123,123,0
-validated,aliases,goods,2,3.0,0.0024278250075249123,0.0008593400523290793,True,123,123,0
-validated,aliases,goods imported and expo.rtoa,1,1.0,0,0.0005694879926606512,False,123,123,0
-validated,aliases,goose,3,3.0,0.0033643050094947697,0.0010453440297276935,True,123,124,1
-validated,aliases,grain,22,24.0,0.05739894845049268,0.006294583526567364,True,123,130,7
-validated,aliases,grain and cloth,1,1.0,0.0,0.00041809544336532774,True,123,123,0
-validated,aliases,"grain, salt, and borrr",2,2.0,1.9671561154350203e-05,0.0005846669148330676,True,123,123,0
-validated,aliases,hair,1,1.0,0.0,0.0003678410461654127,True,123,123,0
-validated,aliases,horses,9,9.0,0.012295679692649882,0.002577659858558389,True,123,124,1
-validated,aliases,indian salt,7,9.0,0.009758982208667673,0.0023746635690299316,True,123,125,2
-validated,aliases,indian tea,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,iron,1,1.0,0.0,0.00041392646079930616,True,123,123,0
-validated,aliases,kashmiri goat,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,kashmiri shawl,1,1.0,0.0,0.0005207466541611612,True,123,123,0
-validated,aliases,livestock,5,5.0,0.006009210424747305,0.0013917956697121633,True,123,124,1
-validated,aliases,long dagger,1,1.0,0.0,0.00039608058155547087,True,123,123,0
-validated,aliases,maize or millet,1,1.0,0.0,0.0003846859439430896,True,123,123,0
-validated,aliases,manufactured goods,2,2.0,0.0048426007649308616,0.0007825389635590671,True,123,124,1
-validated,aliases,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003846859439430896,True,123,123,0
-validated,aliases,meat,4,4.0,0.016096084915094094,0.0012298600506351629,True,123,124,1
-validated,aliases,milk,1,1.0,0.0,0.0003678410461654127,True,123,123,0
-validated,aliases,mining and minerals,1,1.0,0.0,0.00036724360732923503,True,123,123,0
-validated,aliases,mules,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,pack-horses,2,2.0,0.0024242424242424242,0.0007877561995346719,True,123,124,1
-validated,aliases,pashm,4,5.0,0.0056210658336350834,0.0014107707565638103,True,123,124,1
-validated,aliases,porcelain cups,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,provisions,2,2.0,0.0024242424242424242,0.0008032496093621031,True,123,124,1
-validated,aliases,rib muscles of an old he-camel,1,1.0,0.0,0.00039147124679338126,True,123,123,0
-validated,aliases,rice,3,3.0,0.002522191515130618,0.0009701573723157881,True,123,124,1
-validated,aliases,rice and ice,1,1.0,0.0,0.0004370341158472442,True,123,123,0
-validated,aliases,salt,45,53.0,0.20150300794350456,0.014051183734777348,True,123,139,16
-validated,aliases,salter water,1,1.0,0.0,0.0004629500820276747,True,123,123,0
-validated,aliases,semi-luxuries like tea and rice,1,1.0,0.0,0.00035968313289692775,True,123,123,0
-validated,aliases,sheep,8,9.0,0.008764290297472395,0.002417636770843887,True,123,125,2
-validated,aliases,sheep and goats,4,4.0,0.00503919096323437,0.0012928175093938356,True,123,125,2
-validated,aliases,sheep and goats or horses,1,1.0,0.0,0.00036943086033406106,True,123,123,0
-validated,aliases,soil,2,2.0,0.001266464926659102,0.0006671049005423214,True,123,123,0
-validated,aliases,spices,1,1.0,0.0,0.00035274333549752774,True,123,123,0
-validated,aliases,sugar,1,1.0,0.0,0.00035274333549752774,True,123,123,0
-validated,aliases,sugar candy,1,1.0,0.0,0.0003846859439430896,True,123,123,0
-validated,aliases,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003919563881808643,True,123,123,0
-validated,aliases,sugarcane and tobacco cultivation,1,1.0,0.0,0.0004811371894715878,True,123,123,0
-validated,aliases,tea,8,8.0,0.03193894999320747,0.0025079457411156104,True,123,127,4
-validated,aliases,tea and home-brewed beer,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,tea and tobacco,1,1.0,0.0,0.00043181266031804726,True,123,123,0
-validated,aliases,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00046203793915458905,True,123,123,0
-validated,aliases,tea-caravan,1,1.0,0.0,0.0003890548759760871,True,123,123,0
-validated,aliases,the big ferry-boat,1,1.0,0.0,0.0004145596337734232,True,123,123,0
-validated,aliases,the bodily warmth of camels,1,1.0,0.0,0.0003999490865859297,True,123,123,0
-validated,aliases,the expedition (mainly meat),1,1.0,0.0,0.0003999490865859297,True,123,123,0
-validated,aliases,"the horses, cattle, sheep and camels",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,tibetan horses,1,1.0,0.0,0.00040091769528635153,True,123,123,0
-validated,aliases,tibetan luxury goods,1,1.0,0.0,0.00046632962204816707,True,123,123,0
-validated,aliases,tibetan salt,14,18.0,0.021323543946310888,0.004637705039926485,True,123,127,4
-validated,aliases,tibetan wool,1,2.0,0.0,0.0005619969185700718,True,123,123,0
-validated,aliases,tobacco,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,trade goods,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,unrefined sugar,2,2.0,0.003623124448367167,0.0007043448780856414,True,123,123,0
-validated,aliases,walnuts,1,1.0,0.0,0.0004118493447252018,True,123,123,0
-validated,aliases,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.0004663359214550546,True,123,123,0
-validated,aliases,wells,2,2.0,0,0.0010682255172893632,False,123,124,1
-validated,aliases,wheat,1,1.0,0.0,0.0004300629291181054,True,123,123,0
-validated,aliases,white radish,1,1.0,0.0,0.0004118493447252018,True,123,123,0
-validated,aliases,wild camel,1,1.0,0.0,0.00047574718290206946,True,123,123,0
-validated,aliases,wood,2,2.0,0,0.0011622610689705237,False,123,124,1
-validated,aliases,"wood, milk, vegetables",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,wooden tubes or buckets,1,1.0,0,0.000601256894723464,False,123,123,0
-validated,aliases,wool,10,10.0,0.015732763847854003,0.0024849281829466326,True,123,123,0
-validated,aliases,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.0004090037343946517,True,123,123,0
-validated,aliases,woolen blankets,1,1.0,0.0,0.00036328771088464933,True,123,123,0
-validated,aliases,woolen goods,1,1.0,0.0,0.00037384747316203946,True,123,123,0
-validated,aliases,yak,15,16.0,0.07667643775287976,0.004396534792138916,True,123,128,5
-validated,aliases,"yak, sheep and goats",1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,yak-caravan,1,1.0,0.0,0.0003890548759760871,True,123,123,0
-validated,aliases,yak-dung,1,1.0,0,0.0008952551477170994,False,123,123,0
-validated,aliases,yaks and horses,1,1.0,0.0,0.0003890548759760871,True,123,123,0
-validated,normalized,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.00045278178063032197,True,115,115,0
-validated,normalized,animals,5,5.0,0.012826041028857156,0.0015724813898123178,True,115,117,2
-validated,normalized,apricots,1,1.0,0.0,0.0004092556475147107,True,115,115,0
-validated,normalized,baggage animals,1,1.0,0.0,0.00038130674608896756,True,115,115,0
-validated,normalized,barley,6,6.0,0.03259102061664648,0.0017921592596081312,True,115,118,3
-validated,normalized,beds,1,1.0,0.0,0.00047588086647416426,True,115,115,0
-validated,normalized,blankets,3,3.0,4.333345879032257e-05,0.0007300763061064598,True,115,115,0
-validated,normalized,boat,8,10.0,0.01648495144406386,0.0030749627781459458,True,115,119,4
-validated,normalized,buckets,1,1.0,0,0.0006032661526082369,False,115,115,0
-validated,normalized,buckwheat,1,1.0,0.0,0.00046121898752256324,True,115,115,0
-validated,normalized,buffaloes,1,1.0,0.0,0.0004961208817618619,True,115,115,0
-validated,normalized,butter,6,6.0,0.018850700605839533,0.0015913781942955391,True,115,115,0
-validated,normalized,camel's back,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,camels,18,23.0,0.05822254204386534,0.006236096277218092,True,115,120,5
-validated,normalized,cartridges,1,1.0,0.0,0.00039358123175688137,True,115,115,0
-validated,normalized,cash crops and pastoral goods,2,2.0,0.0023557126030624266,0.0007580491687270018,True,115,116,1
-validated,normalized,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,cattle,1,1.0,0.0,0.00036939647944979,True,115,115,0
-validated,normalized,chang-luk sheep,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,charas,1,1.0,0.0,0.0004116836351946252,True,115,115,0
-validated,normalized,chinese porcelain cups,1,1.0,0.0,0.00038130674608896756,True,115,115,0
-validated,normalized,chinu millet,1,1.0,0.0,0.00041314183722215993,True,115,115,0
-validated,normalized,chronometers,2,2.0,0.0027688279048109694,0.0008079598909851446,True,115,115,0
-validated,normalized,cigarettes,2,2.0,0.0023557126030624266,0.000804087756578442,True,115,116,1
-validated,normalized,cloth,5,5.0,0.007997001715930244,0.0013081085197157204,True,115,115,0
-validated,normalized,clothes,2,2.0,0.007050470031335423,0.0007172208089915342,True,115,116,1
-validated,normalized,coarse wool,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,copper and brass vessels,1,1.0,0.0,0.0003827075417801879,True,115,115,0
-validated,normalized,corn,2,2.0,0.0045341447293463415,0.000643709948499106,True,115,115,0
-validated,normalized,cotton clothes,1,1.0,0.0,0.00045359735822657647,True,115,115,0
-validated,normalized,cotton textiles and manufactured goods,1,1.0,0.0,0.00037068903930542133,True,115,115,0
-validated,normalized,crops,2,2.0,0.0023557126030624266,0.0008307459201990143,True,115,116,1
-validated,normalized,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,cultivator,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,dairy produce,2,2.0,9.916607084488468e-05,0.0005625300609709857,True,115,115,0
-validated,normalized,dried apricots,2,2.0,0.0014139749522108357,0.0006471116488018627,True,115,115,0
-validated,normalized,enormous herds of yak and sheep,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,ferry-boat,4,4.0,0.009588930666978877,0.0012587618321697476,True,115,115,0
-validated,normalized,fish,2,3.0,0.00465949469764825,0.0010262748330016076,True,115,115,0
-validated,normalized,fuel,3,3.0,0.002355712603062426,0.0009744597114989474,True,115,116,1
-validated,normalized,goats,14,14.0,0.0073369811924956325,0.0031274285543264964,True,115,115,0
-validated,normalized,goods,2,3.0,0.0022165821773175816,0.0008430627158779719,True,115,115,0
-validated,normalized,goods imported and expo.rtoa,1,1.0,0,0.0005727033309119723,False,115,115,0
-validated,normalized,goose,3,3.0,0.0030201836086811754,0.001035018816387491,True,115,116,1
-validated,normalized,grain,23,25.0,0.057612120266406316,0.006408197655857309,True,115,122,7
-validated,normalized,"grain, salt, and borrr",2,2.0,6.525449367472172e-06,0.0005208764856533094,True,115,115,0
-validated,normalized,hair,1,1.0,0.0,0.00035818961014116293,True,115,115,0
-validated,normalized,home-brewed beer,1,1.0,0.0,0.0004762573845179191,True,115,115,0
-validated,normalized,horses,11,11.0,0.033991538010394014,0.002988654732275103,True,115,116,1
-validated,normalized,indian salt,7,9.0,0.009117416915523749,0.0023464504953000136,True,115,117,2
-validated,normalized,indian tea,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,iron,1,1.0,0.0,0.00040924302008417466,True,115,115,0
-validated,normalized,kashmiri goat,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,kashmiri shawl,1,1.0,0.0,0.0005204001716961023,True,115,115,0
-validated,normalized,knives,1,1.0,0.0,0.00038130674608896756,True,115,115,0
-validated,normalized,livestock,5,5.0,0.005626127789430066,0.001374730672181034,True,115,116,1
-validated,normalized,long dagger,1,1.0,0.0,0.00039417627656967817,True,115,115,0
-validated,normalized,maize or millet,1,1.0,0.0,0.0003827075417801879,True,115,115,0
-validated,normalized,manufactured goods,2,2.0,0.004705869280174233,0.0007802881761082155,True,115,116,1
-validated,normalized,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003827075417801879,True,115,115,0
-validated,normalized,meat,5,5.0,0.027204532214437218,0.0014066282418626608,True,115,116,1
-validated,normalized,milk,2,2.0,0.014050936729115275,0.0007031664725162359,True,115,116,1
-validated,normalized,mining and minerals,1,1.0,0.0,0.0003643856867788627,True,115,115,0
-validated,normalized,mufflers,2,2.0,6.525449367472172e-06,0.0005208764856533094,True,115,115,0
-validated,normalized,mules,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,oats,1,1.0,0.0,0.00046121898752256324,True,115,115,0
-validated,normalized,other basic necessities,1,1.0,0.0,0.0004714038733923639,True,115,115,0
-validated,normalized,other woolen goods,2,2.0,6.525449367472172e-06,0.0005208764856533094,True,115,115,0
-validated,normalized,pack-horses,2,2.0,0.0023557126030624266,0.0007756751959387439,True,115,116,1
-validated,normalized,pashm,4,5.0,0.005352280630664492,0.0013995940533004783,True,115,116,1
-validated,normalized,porcelain cups,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,provisions,3,3.0,0.01636452595134741,0.0011177459451862878,True,115,116,1
-validated,normalized,rib muscles of an old he-camel,1,1.0,0.0,0.00038983504111461854,True,115,115,0
-validated,normalized,rice,3,3.0,0.0024512570953348187,0.0009675223458400386,True,115,116,1
-validated,normalized,rice and ice,1,1.0,0.0,0.00043260914857677754,True,115,115,0
-validated,normalized,salt,45,53.0,0.18797556945058425,0.013824368580066769,True,115,131,16
-validated,normalized,salter water,1,1.0,0.0,0.0004618106177479457,True,115,115,0
-validated,normalized,semi-luxuries like tea and rice,1,1.0,0.0,0.0003559594892662033,True,115,115,0
-validated,normalized,sheep,18,19.0,0.03304625888792376,0.004397360393570384,True,115,117,2
-validated,normalized,sheep and goats or horses,1,1.0,0.0,0.0003651662570520671,True,115,115,0
-validated,normalized,soil,2,2.0,0.001161479548372008,0.0006627362900522395,True,115,115,0
-validated,normalized,spices,1,1.0,0.0,0.00035253810905869177,True,115,115,0
-validated,normalized,sugar,1,1.0,0.0,0.00035253810905869177,True,115,115,0
-validated,normalized,sugar candy,1,1.0,0.0,0.0003827075417801879,True,115,115,0
-validated,normalized,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003869372601582812,True,115,115,0
-validated,normalized,sugarcane and tobacco cultivation,1,1.0,0.0,0.00048328280054007837,True,115,115,0
-validated,normalized,sweaters,2,2.0,6.525449367472172e-06,0.0005208764856533094,True,115,115,0
-validated,normalized,tea,10,10.0,0.04425532071418722,0.00312261085108177,True,115,120,5
-validated,normalized,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0004602085622314802,True,115,115,0
-validated,normalized,tea-caravan,1,1.0,0.0,0.00038130674608896756,True,115,115,0
-validated,normalized,the big ferry-boat,1,1.0,0.0,0.00041452216222011236,True,115,115,0
-validated,normalized,the bodily warmth of camels,1,1.0,0.0,0.00039358123175688137,True,115,115,0
-validated,normalized,the expedition (mainly meat),1,1.0,0.0,0.00039358123175688137,True,115,115,0
-validated,normalized,tibetan horses,1,1.0,0.0,0.00039951070161831895,True,115,115,0
-validated,normalized,tibetan luxury goods,1,1.0,0.0,0.0004622926704140856,True,115,115,0
-validated,normalized,tibetan salt,14,18.0,0.020627831538793214,0.004553217407321087,True,115,119,4
-validated,normalized,tibetan wool,1,2.0,0.0,0.0005232896830989183,True,115,115,0
-validated,normalized,tobacco,2,2.0,0.0023557126030624266,0.0008305579804207162,True,115,116,1
-validated,normalized,trade goods,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,normalized,unrefined sugar,2,2.0,0.003521068071204747,0.0007020166278491995,True,115,115,0
-validated,normalized,vegetables,1,1.0,0.0,0.0004792651345326378,True,115,115,0
-validated,normalized,walnuts,1,1.0,0.0,0.0004092556475147107,True,115,115,0
-validated,normalized,warm clothes,1,1.0,0.0,0.00047588086647416426,True,115,115,0
-validated,normalized,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.0004646750002375903,True,115,115,0
-validated,normalized,wells,2,2.0,0,0.0010722440330589089,False,115,116,1
-validated,normalized,wheat,1,1.0,0.0,0.00042800904274704893,True,115,115,0
-validated,normalized,white radish,1,1.0,0.0,0.0004092556475147107,True,115,115,0
-validated,normalized,wild camel,1,1.0,0.0,0.0004755456157564202,True,115,115,0
-validated,normalized,wood,3,3.0,0.007056025957286042,0.0013299768020517732,True,115,117,2
-validated,normalized,wooden tubes or buckets,1,1.0,0,0.0006032661526082369,False,115,115,0
-validated,normalized,wooden wares,1,1.0,0.0,0.0004714038733923639,True,115,115,0
-validated,normalized,wool,12,12.0,0.01679370661038755,0.0027747250982534093,True,115,115,0
-validated,normalized,woolen blankets,1,1.0,0.0,0.0003521204869044637,True,115,115,0
-validated,normalized,woolen goods,1,1.0,0.0,0.0003700601575098371,True,115,115,0
-validated,normalized,yak,16,18.0,0.0789124682689172,0.004740517194814034,True,115,120,5
-validated,normalized,yak-caravan,1,1.0,0.0,0.00038130674608896756,True,115,115,0
-validated,normalized,yak-dung,1,1.0,0,0.0008952551477170994,False,115,115,0
-validated,pooled_salt,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004535723713529093,True,115,115,0
-validated,pooled_salt,animals,5,5.0,0.012363385448055635,0.0015746652205881442,True,115,117,2
-validated,pooled_salt,apricots,1,1.0,0.0,0.0004095755335015545,True,115,115,0
-validated,pooled_salt,baggage animals,1,1.0,0.0,0.000381801064777905,True,115,115,0
-validated,pooled_salt,barley,6,6.0,0.032837825015779,0.0017918877243792751,True,115,118,3
-validated,pooled_salt,beds,1,1.0,0.0,0.00047672515153721637,True,115,115,0
-validated,pooled_salt,blankets,3,3.0,4.3538466068547195e-05,0.0007309781782887885,True,115,115,0
-validated,pooled_salt,boat,8,10.0,0.016486493670254464,0.003080384442164439,True,115,119,4
-validated,pooled_salt,buckets,1,1.0,0,0.0006043482443617944,False,115,115,0
-validated,pooled_salt,buckwheat,1,1.0,0.0,0.0004618723338446067,True,115,115,0
-validated,pooled_salt,buffaloes,1,1.0,0.0,0.0004970062096391161,True,115,115,0
-validated,pooled_salt,butter,6,6.0,0.01726215640311232,0.0015977270685853463,True,115,115,0
-validated,pooled_salt,camel's back,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,camels,18,23.0,0.05778619169197599,0.0062466986653958115,True,115,120,5
-validated,pooled_salt,cartridges,1,1.0,0.0,0.0003942533939941108,True,115,115,0
-validated,pooled_salt,cash crops and pastoral goods,2,2.0,0.0023612750885478157,0.000759509257556389,True,115,116,1
-validated,pooled_salt,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,cattle,1,1.0,0.0,0.0003699888660561761,True,115,115,0
-validated,pooled_salt,chang-luk sheep,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,charas,1,1.0,0.0,0.00041237631355990634,True,115,115,0
-validated,pooled_salt,chinese porcelain cups,1,1.0,0.0,0.000381801064777905,True,115,115,0
-validated,pooled_salt,chinu millet,1,1.0,0.0,0.0004131947127730994,True,115,115,0
-validated,pooled_salt,chronometers,2,2.0,0.0027113676652725607,0.0008093950646223401,True,115,115,0
-validated,pooled_salt,cigarettes,2,2.0,0.002361275088547816,0.0008054021001411595,True,115,116,1
-validated,pooled_salt,cloth,5,5.0,0.00699112953271812,0.0013096649492583255,True,115,115,0
-validated,pooled_salt,clothes,2,2.0,0.007067078633809775,0.0007193567921655966,True,115,116,1
-validated,pooled_salt,coarse wool,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,copper and brass vessels,1,1.0,0.0,0.0003833806294442839,True,115,115,0
-validated,pooled_salt,corn,2,2.0,0.004529451100787564,0.000644781613629859,True,115,115,0
-validated,pooled_salt,cotton clothes,1,1.0,0.0,0.0004544054361373805,True,115,115,0
-validated,pooled_salt,cotton textiles and manufactured goods,1,1.0,0.0,0.0003727306231098394,True,115,115,0
-validated,pooled_salt,crops,2,2.0,0.002361275088547816,0.0008321729814030379,True,115,116,1
-validated,pooled_salt,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,cultivator,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,dairy produce,2,2.0,9.459629292215173e-05,0.0005633571751346452,True,115,115,0
-validated,pooled_salt,dried apricots,2,2.0,0.0014145637632996825,0.000648287532450401,True,115,115,0
-validated,pooled_salt,enormous herds of yak and sheep,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,ferry-boat,4,4.0,0.010112024673941329,0.0012604117756716403,True,115,115,0
-validated,pooled_salt,fish,2,3.0,0.004735351131266635,0.001028082023013961,True,115,115,0
-validated,pooled_salt,fuel,3,3.0,0.0023612750885478157,0.0009761700357196664,True,115,116,1
-validated,pooled_salt,goats,14,14.0,0.006883757580434976,0.0031315477557075696,True,115,115,0
-validated,pooled_salt,goods,2,3.0,0.002167542495001943,0.0008438668112566096,True,115,115,0
-validated,pooled_salt,goods imported and expo.rtoa,1,1.0,0,0.0005737306014606935,False,115,115,0
-validated,pooled_salt,goose,3,3.0,0.0030288896556574718,0.0010366611221212336,True,115,116,1
-validated,pooled_salt,grain,23,25.0,0.05294941570959953,0.006438792287192616,True,115,122,7
-validated,pooled_salt,"grain, salt, and borrr",2,2.0,6.556320769187209e-06,0.0005215403014340274,True,115,115,0
-validated,pooled_salt,hair,1,1.0,0.0,0.00035875738628714986,True,115,115,0
-validated,pooled_salt,home-brewed beer,1,1.0,0.0,0.0004770526112032363,True,115,115,0
-validated,pooled_salt,horses,11,11.0,0.03392672140998673,0.002993278836845659,True,115,116,1
-validated,pooled_salt,indian tea,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,iron,1,1.0,0.0,0.0004095636202538339,True,115,115,0
-validated,pooled_salt,kashmiri goat,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,kashmiri shawl,1,1.0,0.0,0.0005211545355414765,True,115,115,0
-validated,pooled_salt,knives,1,1.0,0.0,0.000381801064777905,True,115,115,0
-validated,pooled_salt,livestock,5,5.0,0.004723249683602634,0.0013765356881646116,True,115,116,1
-validated,pooled_salt,long dagger,1,1.0,0.0,0.0003944511420195427,True,115,115,0
-validated,pooled_salt,maize or millet,1,1.0,0.0,0.0003833806294442839,True,115,115,0
-validated,pooled_salt,manufactured goods,2,2.0,0.004716967966484407,0.0007810765295789564,True,115,116,1
-validated,pooled_salt,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003833806294442839,True,115,115,0
-validated,pooled_salt,meat,5,5.0,0.025905932382301565,0.00140884633869813,True,115,116,1
-validated,pooled_salt,milk,2,2.0,0.014083917372118532,0.0007043366995166451,True,115,116,1
-validated,pooled_salt,mining and minerals,1,1.0,0.0,0.0003650099790220991,True,115,115,0
-validated,pooled_salt,mufflers,2,2.0,6.556320769187209e-06,0.0005215403014340274,True,115,115,0
-validated,pooled_salt,mules,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,oats,1,1.0,0.0,0.0004618723338446067,True,115,115,0
-validated,pooled_salt,other basic necessities,1,1.0,0.0,0.0004719827729210735,True,115,115,0
-validated,pooled_salt,other woolen goods,2,2.0,6.556320769187209e-06,0.0005215403014340274,True,115,115,0
-validated,pooled_salt,pack-horses,2,2.0,0.0023612750885478157,0.0007767671548564081,True,115,116,1
-validated,pooled_salt,pashm,4,5.0,0.005205305404645142,0.0014021076220172748,True,115,116,1
-validated,pooled_salt,porcelain cups,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,provisions,3,3.0,0.0163378926554339,0.001119654913174757,True,115,116,1
-validated,pooled_salt,rib muscles of an old he-camel,1,1.0,0.0,0.0003905203276852753,True,115,115,0
-validated,pooled_salt,rice,3,3.0,0.0024326660806383484,0.0009670532318200322,True,115,116,1
-validated,pooled_salt,rice and ice,1,1.0,0.0,0.0004333580175096976,True,115,115,0
-validated,pooled_salt,salt,62,74.0,0.25647936047418174,0.01916099364113525,True,115,137,22
-validated,pooled_salt,salter water,1,1.0,0.0,0.00046180721424105497,True,115,115,0
-validated,pooled_salt,semi-luxuries like tea and rice,1,1.0,0.0,0.00035459087657528827,True,115,115,0
-validated,pooled_salt,sheep,18,19.0,0.030619246515599167,0.004401027265454689,True,115,117,2
-validated,pooled_salt,sheep and goats or horses,1,1.0,0.0,0.00036556202122141514,True,115,115,0
-validated,pooled_salt,soil,2,2.0,0.0011365247894675914,0.0006638602730781871,True,115,115,0
-validated,pooled_salt,spices,1,1.0,0.0,0.0003526252723166434,True,115,115,0
-validated,pooled_salt,sugar,1,1.0,0.0,0.0003526252723166434,True,115,115,0
-validated,pooled_salt,sugar candy,1,1.0,0.0,0.0003833806294442839,True,115,115,0
-validated,pooled_salt,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003875887039634943,True,115,115,0
-validated,pooled_salt,sugarcane and tobacco cultivation,1,1.0,0.0,0.0004841484281438058,True,115,115,0
-validated,pooled_salt,sweaters,2,2.0,6.556320769187209e-06,0.0005215403014340274,True,115,115,0
-validated,pooled_salt,tea,10,10.0,0.04410406787936954,0.0031271974876969397,True,115,120,5
-validated,pooled_salt,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00046129562990717896,True,115,115,0
-validated,pooled_salt,tea-caravan,1,1.0,0.0,0.000381801064777905,True,115,115,0
-validated,pooled_salt,the big ferry-boat,1,1.0,0.0,0.0004152578106273896,True,115,115,0
-validated,pooled_salt,the bodily warmth of camels,1,1.0,0.0,0.0003942533939941108,True,115,115,0
-validated,pooled_salt,the expedition (mainly meat),1,1.0,0.0,0.0003942533939941108,True,115,115,0
-validated,pooled_salt,tibetan horses,1,1.0,0.0,0.0004001447345631749,True,115,115,0
-validated,pooled_salt,tibetan luxury goods,1,1.0,0.0,0.000463033083582895,True,115,115,0
-validated,pooled_salt,tibetan wool,1,2.0,0.0,0.0005249056152257964,True,115,115,0
-validated,pooled_salt,tobacco,2,2.0,0.0023612750885478157,0.0008319784340860665,True,115,116,1
-validated,pooled_salt,trade goods,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008968609865470852,False,115,115,0
-validated,pooled_salt,unrefined sugar,2,2.0,0.0035293526589464694,0.0007032569175996016,True,115,115,0
-validated,pooled_salt,vegetables,1,1.0,0.0,0.000480108461211558,True,115,115,0
-validated,pooled_salt,walnuts,1,1.0,0.0,0.0004095755335015545,True,115,115,0
-validated,pooled_salt,warm clothes,1,1.0,0.0,0.00047672515153721637,True,115,115,0
-validated,pooled_salt,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.0004654993532085148,True,115,115,0
-validated,pooled_salt,wells,2,2.0,0,0.001074167340741526,False,115,116,1
-validated,pooled_salt,wheat,1,1.0,0.0,0.00042877047062222975,True,115,115,0
-validated,pooled_salt,white radish,1,1.0,0.0,0.0004095755335015545,True,115,115,0
-validated,pooled_salt,wild camel,1,1.0,0.0,0.00047639443866222405,True,115,115,0
-validated,pooled_salt,wood,3,3.0,0.007072660844420999,0.0013323361062252783,True,115,117,2
-validated,pooled_salt,wooden tubes or buckets,1,1.0,0,0.0006043482443617944,False,115,115,0
-validated,pooled_salt,wooden wares,1,1.0,0.0,0.0004719827729210735,True,115,115,0
-validated,pooled_salt,wool,12,12.0,0.013789517896474018,0.0027796956091770742,True,115,115,0
-validated,pooled_salt,woolen blankets,1,1.0,0.0,0.0003523948218045993,True,115,115,0
-validated,pooled_salt,woolen goods,1,1.0,0.0,0.00037079194494381523,True,115,115,0
-validated,pooled_salt,yak,16,18.0,0.07564955749937914,0.004747363269655772,True,115,120,5
-validated,pooled_salt,yak-caravan,1,1.0,0.0,0.000381801064777905,True,115,115,0
-validated,pooled_salt,yak-dung,1,1.0,0,0.0008968609865470852,False,115,115,0
+validated,aliases,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004556147703114622,True,123,123,0
+validated,aliases,animals,5,5.0,0.01930521403844265,0.0015900962403452507,True,123,125,2
+validated,aliases,apricots,1,1.0,0.0,0.00041184561505019267,True,123,123,0
+validated,aliases,baggage animals,1,1.0,0.0,0.00038236149730335345,True,123,123,0
+validated,aliases,barley,4,4.0,0.004714952240633879,0.0011251432124241823,True,123,124,1
+validated,aliases,"barley, buckwheat and oats",1,1.0,0,0.0005583701501851407,False,123,123,0
+validated,aliases,"barley, wooden wares and other basic necessities",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,"beds, warm clothes, and provisions",1,1.0,0.0,0.0005377312434327959,True,123,123,0
+validated,aliases,blankets,1,1.0,0.0,0.00036299060028130615,True,123,123,0
+validated,aliases,boat,8,10.0,0.016984878792980163,0.0030969249905551843,True,123,127,4
+validated,aliases,buckets,1,1.0,0,0.0006034177460971335,False,123,123,0
+validated,aliases,buffaloes,1,1.0,0.0,0.00049706246732031,True,123,123,0
+validated,aliases,butter,6,6.0,0.017472401346305143,0.0016152266504832408,True,123,123,0
+validated,aliases,camel's back,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,camels,17,22.0,0.06000032018924989,0.006099029349136294,True,123,128,5
+validated,aliases,cartridges,1,1.0,0.0,0.00040062690067853957,True,123,123,0
+validated,aliases,cash crops and pastoral goods,2,2.0,0.0024360535931790502,0.000764379787051275,True,123,124,1
+validated,aliases,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,chang-luk sheep,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,charas,1,1.0,0.0,0.00041375887662251955,True,123,123,0
+validated,aliases,chinu millet,1,1.0,0.0,0.00041546667018881815,True,123,123,0
+validated,aliases,chronometers,2,2.0,0.007290335997148035,0.0008813535125434409,True,123,124,1
+validated,aliases,cigarettes,2,2.0,0.0024360535931790502,0.0008088038409715386,True,123,124,1
+validated,aliases,cloth,3,3.0,0.0005141230930720251,0.0008538037736514409,True,123,123,0
+validated,aliases,"cloth, chinese porcelain cups, and knives",1,1.0,0.0,0.00038236149730335345,True,123,123,0
+validated,aliases,clothes,2,2.0,0.007290335997148035,0.0007246045276200588,True,123,124,1
+validated,aliases,coarse wool,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,copper and brass vessels,1,1.0,0.0,0.0003846994234009729,True,123,123,0
+validated,aliases,corn,2,2.0,0.0027721766101493376,0.0006522783411245122,True,123,123,0
+validated,aliases,cotton clothes,1,1.0,0.0,0.0004550294207104717,True,123,123,0
+validated,aliases,cotton textiles and manufactured goods,1,1.0,0.0,0.0003743806654184606,True,123,123,0
+validated,aliases,crops,2,2.0,0.0024360535931790502,0.0008354365417293308,True,123,124,1
+validated,aliases,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,cultivator,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,dairy produce,1,1.0,0.0,0.00036572109907280286,True,123,123,0
+validated,aliases,dairy produce and meat,1,1.0,0.0,0.00036299060028130615,True,123,123,0
+validated,aliases,dried apricots,2,2.0,0.0016140446566978756,0.0006528525597941644,True,123,123,0
+validated,aliases,enormous herds of yak and sheep,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,ferry-boat,4,4.0,0.017545553950316973,0.0012802060409567398,True,123,123,0
+validated,aliases,fish,2,3.0,0.016927601675529546,0.001044335162174032,True,123,124,1
+validated,aliases,fuel,3,3.0,0.0024360535931790502,0.000986128703156734,True,123,124,1
+validated,aliases,goats,5,5.0,0.002046983332616373,0.0012996939852198057,True,123,123,0
+validated,aliases,goods,2,3.0,0.0017601334361085999,0.0008519292669807782,True,123,123,0
+validated,aliases,goods imported and expo.rtoa,1,1.0,0,0.0005715346700826125,False,123,123,0
+validated,aliases,goose,3,3.0,0.0033735201154469737,0.0010481387746631083,True,123,124,1
+validated,aliases,grain,22,24.0,0.05470662833972138,0.00628938851196298,True,123,130,7
+validated,aliases,grain and cloth,1,1.0,0.0,0.0004190324199993973,True,123,123,0
+validated,aliases,"grain, salt, and borrr",2,2.0,1.9757729570272272e-05,0.0005825573843375408,True,123,123,0
+validated,aliases,hair,1,1.0,0.0,0.00036717542218797736,True,123,123,0
+validated,aliases,horses,9,9.0,0.0118599648950649,0.0025830998997991785,True,123,124,1
+validated,aliases,indian salt,7,9.0,0.008918353601167398,0.0023712836816960504,True,123,125,2
+validated,aliases,indian tea,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,iron,1,1.0,0.0,0.00041443165560141174,True,123,123,0
+validated,aliases,kashmiri goat,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,kashmiri shawl,1,1.0,0.0,0.0005222059506227691,True,123,123,0
+validated,aliases,livestock,5,5.0,0.0059007430722649796,0.00138972425332234,True,123,124,1
+validated,aliases,long dagger,1,1.0,0.0,0.00039647999353461334,True,123,123,0
+validated,aliases,maize or millet,1,1.0,0.0,0.0003846994234009729,True,123,123,0
+validated,aliases,manufactured goods,2,2.0,0.004866165592228395,0.0007839150546695116,True,123,124,1
+validated,aliases,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003846994234009729,True,123,123,0
+validated,aliases,meat,4,4.0,0.01668279286378433,0.001230918042383449,True,123,124,1
+validated,aliases,milk,1,1.0,0.0,0.00036717542218797736,True,123,123,0
+validated,aliases,mining and minerals,1,1.0,0.0,0.00036780890969595904,True,123,123,0
+validated,aliases,mules,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,pack-horses,2,2.0,0.0024360535931790502,0.0007779222163063751,True,123,124,1
+validated,aliases,pashm,4,5.0,0.006034700810418558,0.0014133071353675476,True,123,124,1
+validated,aliases,porcelain cups,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,provisions,2,2.0,0.0024360535931790502,0.0008016798677925228,True,123,124,1
+validated,aliases,rib muscles of an old he-camel,1,1.0,0.0,0.0003927806284314471,True,123,123,0
+validated,aliases,rice,3,3.0,0.002534960030875188,0.0009689662976821959,True,123,124,1
+validated,aliases,rice and ice,1,1.0,0.0,0.0004378281340968337,True,123,123,0
+validated,aliases,salt,41,53.0,0.1779966182838262,0.01385532873441531,True,123,138,15
+validated,aliases,salter water,1,1.0,0.0,0.0004630079755637122,True,123,123,0
+validated,aliases,semi-luxuries like tea and rice,1,1.0,0.0,0.0003570272997122187,True,123,123,0
+validated,aliases,sheep,7,9.0,0.008253219966108179,0.002401061994950803,True,123,125,2
+validated,aliases,sheep and goats,4,4.0,0.005318341379641154,0.0012911435741195527,True,123,125,2
+validated,aliases,sheep and goats or horses,1,1.0,0.0,0.000369554774326583,True,123,123,0
+validated,aliases,soil,2,2.0,0.001119431700668147,0.0006685204720755043,True,123,123,0
+validated,aliases,spices,1,1.0,0.0,0.0003527054105513454,True,123,123,0
+validated,aliases,sugar,1,1.0,0.0,0.0003527054105513454,True,123,123,0
+validated,aliases,sugar candy,1,1.0,0.0,0.0003846994234009729,True,123,123,0
+validated,aliases,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.00039313137781806163,True,123,123,0
+validated,aliases,sugarcane and tobacco cultivation,1,1.0,0.0,0.00048280785992073984,True,123,123,0
+validated,aliases,tea,8,8.0,0.029865320243182624,0.0025137759386765885,True,123,127,4
+validated,aliases,tea and home-brewed beer,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,tea and tobacco,1,1.0,0.0,0.0004330734910576414,True,123,123,0
+validated,aliases,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0004632969360774163,True,123,123,0
+validated,aliases,tea-caravan,1,1.0,0.0,0.00038236149730335345,True,123,123,0
+validated,aliases,the big ferry-boat,1,1.0,0.0,0.00041599144057433954,True,123,123,0
+validated,aliases,the bodily warmth of camels,1,1.0,0.0,0.00040062690067853957,True,123,123,0
+validated,aliases,the expedition (mainly meat),1,1.0,0.0,0.00040062690067853957,True,123,123,0
+validated,aliases,"the horses, cattle, sheep and camels",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,tibetan horses,1,1.0,0.0,0.0004020298015097092,True,123,123,0
+validated,aliases,tibetan luxury goods,1,1.0,0.0,0.00046396655207204526,True,123,123,0
+validated,aliases,tibetan salt,14,18.0,0.023312283400321362,0.004636669234121892,True,123,127,4
+validated,aliases,tibetan wool,1,2.0,0.0,0.0005575513689578917,True,123,123,0
+validated,aliases,tobacco,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,trade goods,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,unrefined sugar,2,2.0,0.003640711802976739,0.000704957954623574,True,123,123,0
+validated,aliases,walnuts,1,1.0,0.0,0.00041184561505019267,True,123,123,0
+validated,aliases,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.0004671116261737157,True,123,123,0
+validated,aliases,wells,2,2.0,0,0.0010720646027063965,False,123,124,1
+validated,aliases,wheat,1,1.0,0.0,0.00043128271268921283,True,123,123,0
+validated,aliases,white radish,1,1.0,0.0,0.00041184561505019267,True,123,123,0
+validated,aliases,wild camel,1,1.0,0.0,0.0004774178204832673,True,123,123,0
+validated,aliases,wood,2,2.0,0,0.0011664381078527182,False,123,124,1
+validated,aliases,"wood, milk, vegetables",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,wooden tubes or buckets,1,1.0,0,0.0006034177460971335,False,123,123,0
+validated,aliases,wool,10,10.0,0.01441612294868851,0.0024802274900915266,True,123,123,0
+validated,aliases,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.0004091350773772686,True,123,123,0
+validated,aliases,woolen blankets,1,1.0,0.0,0.0003632691582404925,True,123,123,0
+validated,aliases,woolen goods,1,1.0,0.0,0.00037371941863552247,True,123,123,0
+validated,aliases,yak,15,16.0,0.07715418532787444,0.004374887366951562,True,123,128,5
+validated,aliases,"yak, sheep and goats",1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,yak-caravan,1,1.0,0.0,0.00038236149730335345,True,123,123,0
+validated,aliases,yak-dung,1,1.0,0,0.0008984725965858042,False,123,123,0
+validated,aliases,yaks and horses,1,1.0,0.0,0.00038236149730335345,True,123,123,0
+validated,normalized,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004538190650033999,True,115,115,0
+validated,normalized,animals,5,5.0,0.01233737467610099,0.001575324102220472,True,115,117,2
+validated,normalized,apricots,1,1.0,0.0,0.0004094776584533073,True,115,115,0
+validated,normalized,baggage animals,1,1.0,0.0,0.0003749507620266084,True,115,115,0
+validated,normalized,barley,6,6.0,0.03264778707569338,0.0017885210676413816,True,115,118,3
+validated,normalized,beds,1,1.0,0.0,0.0004771971952576873,True,115,115,0
+validated,normalized,blankets,3,3.0,4.149107310094635e-05,0.000731548012359825,True,115,115,0
+validated,normalized,boat,8,10.0,0.016523776887429835,0.0030848696329521244,True,115,119,4
+validated,normalized,buckets,1,1.0,0,0.000605434225034502,False,115,115,0
+validated,normalized,buckwheat,1,1.0,0.0,0.0004623584452817721,True,115,115,0
+validated,normalized,buffaloes,1,1.0,0.0,0.0004978254222983355,True,115,115,0
+validated,normalized,butter,6,6.0,0.016877429070503797,0.0015909546888284109,True,115,115,0
+validated,normalized,camel's back,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,camels,18,23.0,0.0568792046684543,0.0062503671233072565,True,115,120,5
+validated,normalized,cartridges,1,1.0,0.0,0.0003941236911225826,True,115,115,0
+validated,normalized,cash crops and pastoral goods,2,2.0,0.002366863905325444,0.000758915329461235,True,115,116,1
+validated,normalized,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,cattle,1,1.0,0.0,0.00037029492765583156,True,115,115,0
+validated,normalized,chang-luk sheep,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,charas,1,1.0,0.0,0.0004128311363424728,True,115,115,0
+validated,normalized,chinese porcelain cups,1,1.0,0.0,0.0003749507620266084,True,115,115,0
+validated,normalized,chinu millet,1,1.0,0.0,0.00041313336629049884,True,115,115,0
+validated,normalized,chronometers,2,2.0,0.0028148086277458777,0.0008103711588524037,True,115,115,0
+validated,normalized,cigarettes,2,2.0,0.002366863905325444,0.0008064734525663701,True,115,116,1
+validated,normalized,cloth,5,5.0,0.007347144212707356,0.0013019734450973365,True,115,115,0
+validated,normalized,clothes,2,2.0,0.007083765669256009,0.0007194109679294854,True,115,116,1
+validated,normalized,coarse wool,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,copper and brass vessels,1,1.0,0.0,0.00038239741750262083,True,115,115,0
+validated,normalized,corn,2,2.0,0.0028006734817654596,0.0006430299920246502,True,115,115,0
+validated,normalized,cotton clothes,1,1.0,0.0,0.00045457368354291823,True,115,115,0
+validated,normalized,cotton textiles and manufactured goods,1,1.0,0.0,0.00037172886771642496,True,115,115,0
+validated,normalized,crops,2,2.0,0.002366863905325444,0.0008329365669889493,True,115,116,1
+validated,normalized,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,cultivator,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,dairy produce,2,2.0,9.12891954874776e-05,0.0005626099579694637,True,115,115,0
+validated,normalized,dried apricots,2,2.0,0.0014072830040047308,0.0006489316640496178,True,115,115,0
+validated,normalized,enormous herds of yak and sheep,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,ferry-boat,4,4.0,0.008926583856511584,0.0012608874270528987,True,115,115,0
+validated,normalized,fish,2,3.0,0.004636258958210522,0.0010296165365311677,True,115,115,0
+validated,normalized,fuel,3,3.0,0.002366863905325444,0.0009774393594708182,True,115,116,1
+validated,normalized,goats,14,14.0,0.006804304503256879,0.0031337637467003044,True,115,115,0
+validated,normalized,goods,2,3.0,0.0016180427099129217,0.0008361419779303347,True,115,115,0
+validated,normalized,goods imported and expo.rtoa,1,1.0,0,0.0005747615639071638,False,115,115,0
+validated,normalized,goose,3,3.0,0.0030229762338767076,0.0010377217573671257,True,115,116,1
+validated,normalized,grain,23,25.0,0.05569603203952151,0.006422709179236342,True,115,122,7
+validated,normalized,"grain, salt, and borrr",2,2.0,5.134793580248321e-06,0.0005222611724908135,True,115,115,0
+validated,normalized,hair,1,1.0,0.0,0.0003570294595428239,True,115,115,0
+validated,normalized,home-brewed beer,1,1.0,0.0,0.00047776792199046237,True,115,115,0
+validated,normalized,horses,11,11.0,0.036631228578432234,0.002984256113759233,True,115,116,1
+validated,normalized,indian salt,7,9.0,0.00835374209078608,0.0023432407067337045,True,115,117,2
+validated,normalized,indian tea,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,iron,1,1.0,0.0,0.0004095884483714191,True,115,115,0
+validated,normalized,kashmiri goat,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,kashmiri shawl,1,1.0,0.0,0.0005218732671904078,True,115,115,0
+validated,normalized,knives,1,1.0,0.0,0.0003749507620266084,True,115,115,0
+validated,normalized,livestock,5,5.0,0.005530067675873505,0.0013729946382201217,True,115,116,1
+validated,normalized,long dagger,1,1.0,0.0,0.0003945586211114489,True,115,115,0
+validated,normalized,maize or millet,1,1.0,0.0,0.00038239741750262083,True,115,115,0
+validated,normalized,manufactured goods,2,2.0,0.00472811912841078,0.0007816609988139859,True,115,116,1
+validated,normalized,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00038239741750262083,True,115,115,0
+validated,normalized,meat,5,5.0,0.026054513337341576,0.001407016866725042,True,115,116,1
+validated,normalized,milk,2,2.0,0.014117053198351048,0.0007026563618364814,True,115,116,1
+validated,normalized,mining and minerals,1,1.0,0.0,0.00036479571042278603,True,115,115,0
+validated,normalized,mufflers,2,2.0,5.134793580248321e-06,0.0005222611724908135,True,115,115,0
+validated,normalized,mules,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,oats,1,1.0,0.0,0.0004623584452817721,True,115,115,0
+validated,normalized,other basic necessities,1,1.0,0.0,0.00047231513638755826,True,115,115,0
+validated,normalized,other woolen goods,2,2.0,5.134793580248321e-06,0.0005222611724908135,True,115,115,0
+validated,normalized,pack-horses,2,2.0,0.002366863905325444,0.000766357490509677,True,115,116,1
+validated,normalized,pashm,4,5.0,0.005760383597021293,0.001402416143111867,True,115,116,1
+validated,normalized,porcelain cups,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,provisions,3,3.0,0.01648363463707498,0.0011178097747160485,True,115,116,1
+validated,normalized,rib muscles of an old he-camel,1,1.0,0.0,0.00039110410643778965,True,115,115,0
+validated,normalized,rice,3,3.0,0.002463395720413587,0.0009664966234691345,True,115,116,1
+validated,normalized,rice and ice,1,1.0,0.0,0.00043338419703633114,True,115,115,0
+validated,normalized,salt,41,53.0,0.1720899506336589,0.013631840097071591,True,115,130,15
+validated,normalized,salter water,1,1.0,0.0,0.0004619219129863699,True,115,115,0
+validated,normalized,semi-luxuries like tea and rice,1,1.0,0.0,0.0003533519643023389,True,115,115,0
+validated,normalized,sheep,17,19.0,0.028755000310600694,0.004408999372515342,True,115,117,2
+validated,normalized,sheep and goats or horses,1,1.0,0.0,0.0003653664974397338,True,115,115,0
+validated,normalized,soil,2,2.0,0.0010439493669533774,0.000664402005270215,True,115,115,0
+validated,normalized,spices,1,1.0,0.0,0.0003525757354061204,True,115,115,0
+validated,normalized,sugar,1,1.0,0.0,0.0003525757354061204,True,115,115,0
+validated,normalized,sugar candy,1,1.0,0.0,0.00038239741750262083,True,115,115,0
+validated,normalized,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003878313807095842,True,115,115,0
+validated,normalized,sugarcane and tobacco cultivation,1,1.0,0.0,0.0004849887587485418,True,115,115,0
+validated,normalized,sweaters,2,2.0,5.134793580248321e-06,0.0005222611724908135,True,115,115,0
+validated,normalized,tea,10,10.0,0.04053927047697191,0.003130193675238035,True,115,120,5
+validated,normalized,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0004617531274013155,True,115,115,0
+validated,normalized,tea-caravan,1,1.0,0.0,0.0003749507620266084,True,115,115,0
+validated,normalized,the big ferry-boat,1,1.0,0.0,0.0004159452631112353,True,115,115,0
+validated,normalized,the bodily warmth of camels,1,1.0,0.0,0.0003941236911225826,True,115,115,0
+validated,normalized,the expedition (mainly meat),1,1.0,0.0,0.0003941236911225826,True,115,115,0
+validated,normalized,tibetan horses,1,1.0,0.0,0.00040062687873689375,True,115,115,0
+validated,normalized,tibetan luxury goods,1,1.0,0.0,0.0004601301056181735,True,115,115,0
+validated,normalized,tibetan salt,14,18.0,0.02226882420232767,0.004570590244614616,True,115,119,4
+validated,normalized,tibetan wool,1,2.0,0.0,0.0005405116872852586,True,115,115,0
+validated,normalized,tobacco,2,2.0,0.002366863905325444,0.0008329382978227793,True,115,116,1
+validated,normalized,trade goods,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,normalized,unrefined sugar,2,2.0,0.0035376763229479236,0.0007022002115576683,True,115,115,0
+validated,normalized,vegetables,1,1.0,0.0,0.00048039779178152823,True,115,115,0
+validated,normalized,walnuts,1,1.0,0.0,0.0004094776584533073,True,115,115,0
+validated,normalized,warm clothes,1,1.0,0.0,0.0004771971952576873,True,115,115,0
+validated,normalized,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00046521062478020926,True,115,115,0
+validated,normalized,wells,2,2.0,0,0.0010760975605811332,False,115,116,1
+validated,normalized,wheat,1,1.0,0.0,0.0004294490959158551,True,115,115,0
+validated,normalized,white radish,1,1.0,0.0,0.0004094776584533073,True,115,115,0
+validated,normalized,wild camel,1,1.0,0.0,0.0004772026565293313,True,115,115,0
+validated,normalized,wood,3,3.0,0.007089374351496116,0.0013337288349584728,True,115,117,2
+validated,normalized,wooden tubes or buckets,1,1.0,0,0.000605434225034502,False,115,115,0
+validated,normalized,wooden wares,1,1.0,0.0,0.00047231513638755826,True,115,115,0
+validated,normalized,wool,12,12.0,0.014940374755925556,0.0027822955434098243,True,115,115,0
+validated,normalized,woolen blankets,1,1.0,0.0,0.0003523236501006428,True,115,115,0
+validated,normalized,woolen goods,1,1.0,0.0,0.00037019936818567854,True,115,115,0
+validated,normalized,yak,16,18.0,0.07961146130851302,0.004705757814168189,True,115,120,5
+validated,normalized,yak-caravan,1,1.0,0.0,0.0003749507620266084,True,115,115,0
+validated,normalized,yak-dung,1,1.0,0,0.0008984725965858042,False,115,115,0
+validated,pooled_salt,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004546012831061471,True,115,115,0
+validated,pooled_salt,animals,5,5.0,0.011929921250828602,0.0015778062624134685,True,115,117,2
+validated,pooled_salt,apricots,1,1.0,0.0,0.0004099601557806942,True,115,115,0
+validated,pooled_salt,baggage animals,1,1.0,0.0,0.0003754784781066689,True,115,115,0
+validated,pooled_salt,barley,6,6.0,0.0328896129885513,0.0017899417409866503,True,115,118,3
+validated,pooled_salt,beds,1,1.0,0.0,0.00047805014916294826,True,115,115,0
+validated,pooled_salt,blankets,3,3.0,4.168829724478649e-05,0.000732558672012181,True,115,115,0
+validated,pooled_salt,boat,8,10.0,0.01654955694883507,0.003090366420363524,True,115,119,4
+validated,pooled_salt,buckets,1,1.0,0,0.0006065241156286233,False,115,115,0
+validated,pooled_salt,buckwheat,1,1.0,0.0,0.00046310424612900416,True,115,115,0
+validated,pooled_salt,buffaloes,1,1.0,0.0,0.0004987069243084093,True,115,115,0
+validated,pooled_salt,butter,6,6.0,0.016166746785803595,0.001594982683104077,True,115,115,0
+validated,pooled_salt,camel's back,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,camels,18,23.0,0.05648988587751452,0.006261226422490996,True,115,120,5
+validated,pooled_salt,cartridges,1,1.0,0.0,0.00039480694853161674,True,115,115,0
+validated,pooled_salt,cash crops and pastoral goods,2,2.0,0.0023724792408066427,0.0007601707385644416,True,115,116,1
+validated,pooled_salt,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,cattle,1,1.0,0.0,0.00037091526236183764,True,115,115,0
+validated,pooled_salt,chang-luk sheep,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,charas,1,1.0,0.0,0.0004134756126618703,True,115,115,0
+validated,pooled_salt,chinese porcelain cups,1,1.0,0.0,0.0003754784781066689,True,115,115,0
+validated,pooled_salt,chinu millet,1,1.0,0.0,0.0004135178445733584,True,115,115,0
+validated,pooled_salt,chronometers,2,2.0,0.0027665159007032683,0.0008118218098073217,True,115,115,0
+validated,pooled_salt,cigarettes,2,2.0,0.002372479240806643,0.0008078545438861883,True,115,116,1
+validated,pooled_salt,cloth,5,5.0,0.0063998309765437205,0.0013036523791210264,True,115,115,0
+validated,pooled_salt,clothes,2,2.0,0.007100531694575701,0.0007209686494916567,True,115,116,1
+validated,pooled_salt,coarse wool,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,copper and brass vessels,1,1.0,0.0,0.00038305925491588706,True,115,115,0
+validated,pooled_salt,corn,2,2.0,0.0028069162845259918,0.0006441005419534013,True,115,115,0
+validated,pooled_salt,cotton clothes,1,1.0,0.0,0.0004553830163159749,True,115,115,0
+validated,pooled_salt,cotton textiles and manufactured goods,1,1.0,0.0,0.00037289251786229774,True,115,115,0
+validated,pooled_salt,crops,2,2.0,0.002372479240806643,0.0008343762861479057,True,115,116,1
+validated,pooled_salt,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,cultivator,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,dairy produce,2,2.0,8.717120570429755e-05,0.0005634702489807394,True,115,115,0
+validated,pooled_salt,dried apricots,2,2.0,0.0014076393871650641,0.0006500655582520846,True,115,115,0
+validated,pooled_salt,enormous herds of yak and sheep,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,ferry-boat,4,4.0,0.009474739554366955,0.0012628369104942467,True,115,115,0
+validated,pooled_salt,fish,2,3.0,0.0047030636477259965,0.001031453814458013,True,115,115,0
+validated,pooled_salt,fuel,3,3.0,0.002372479240806643,0.0009791752258852824,True,115,116,1
+validated,pooled_salt,goats,14,14.0,0.006451968173163734,0.0031378253173952207,True,115,115,0
+validated,pooled_salt,goods,2,3.0,0.0016248729776087913,0.0008371996232921748,True,115,115,0
+validated,pooled_salt,goods imported and expo.rtoa,1,1.0,0,0.0005757962381896248,False,115,115,0
+validated,pooled_salt,goose,3,3.0,0.003031710341242805,0.0010394748589155837,True,115,116,1
+validated,pooled_salt,grain,23,25.0,0.05344252123521048,0.006440043620386097,True,115,122,7
+validated,pooled_salt,"grain, salt, and borrr",2,2.0,5.1592013670798744e-06,0.0005229942156104641,True,115,115,0
+validated,pooled_salt,hair,1,1.0,0.0,0.00035761456897676216,True,115,115,0
+validated,pooled_salt,home-brewed beer,1,1.0,0.0,0.00047859379902710574,True,115,115,0
+validated,pooled_salt,horses,11,11.0,0.0361635457230208,0.002989130950552527,True,115,116,1
+validated,pooled_salt,indian tea,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,iron,1,1.0,0.0,0.00041009924737681877,True,115,115,0
+validated,pooled_salt,kashmiri goat,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,kashmiri shawl,1,1.0,0.0,0.0005227144814924725,True,115,115,0
+validated,pooled_salt,knives,1,1.0,0.0,0.0003754784781066689,True,115,115,0
+validated,pooled_salt,livestock,5,5.0,0.004684935418371002,0.0013748335293647328,True,115,116,1
+validated,pooled_salt,long dagger,1,1.0,0.0,0.00039504378014862515,True,115,115,0
+validated,pooled_salt,maize or millet,1,1.0,0.0,0.00038305925491588706,True,115,115,0
+validated,pooled_salt,manufactured goods,2,2.0,0.004739323138998544,0.0007827447602909625,True,115,116,1
+validated,pooled_salt,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00038305925491588706,True,115,115,0
+validated,pooled_salt,meat,5,5.0,0.024956852007021052,0.0014093266535799632,True,115,116,1
+validated,pooled_salt,milk,2,2.0,0.014150345305618718,0.0007038524018824262,True,115,116,1
+validated,pooled_salt,mining and minerals,1,1.0,0.0,0.00036540127589516956,True,115,115,0
+validated,pooled_salt,mufflers,2,2.0,5.1592013670798744e-06,0.0005229942156104641,True,115,115,0
+validated,pooled_salt,mules,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,oats,1,1.0,0.0,0.00046310424612900416,True,115,115,0
+validated,pooled_salt,other basic necessities,1,1.0,0.0,0.00047303040162047835,True,115,115,0
+validated,pooled_salt,other woolen goods,2,2.0,5.1592013670798744e-06,0.0005229942156104641,True,115,115,0
+validated,pooled_salt,pack-horses,2,2.0,0.002372479240806643,0.0007675028314773291,True,115,116,1
+validated,pooled_salt,pashm,4,5.0,0.005619434076957572,0.0014048103847885537,True,115,116,1
+validated,pooled_salt,porcelain cups,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,provisions,3,3.0,0.016466503409027142,0.001119750200609472,True,115,116,1
+validated,pooled_salt,rib muscles of an old he-camel,1,1.0,0.0,0.0003917999587108471,True,115,115,0
+validated,pooled_salt,rice,3,3.0,0.0024446301998834116,0.0009670941991684772,True,115,116,1
+validated,pooled_salt,rice and ice,1,1.0,0.0,0.00043414492291717554,True,115,115,0
+validated,pooled_salt,salt,58,74.0,0.23584072245932775,0.018977833953047214,True,115,136,21
+validated,pooled_salt,salter water,1,1.0,0.0,0.00046231769422070367,True,115,115,0
+validated,pooled_salt,semi-luxuries like tea and rice,1,1.0,0.0,0.00035296952326690286,True,115,115,0
+validated,pooled_salt,sheep,17,19.0,0.027742694078153527,0.00441422341583159,True,115,117,2
+validated,pooled_salt,sheep and goats or horses,1,1.0,0.0,0.00036587407394288803,True,115,115,0
+validated,pooled_salt,soil,2,2.0,0.0010202519454343194,0.000665461490368201,True,115,115,0
+validated,pooled_salt,spices,1,1.0,0.0,0.0003529241010867468,True,115,115,0
+validated,pooled_salt,sugar,1,1.0,0.0,0.0003529241010867468,True,115,115,0
+validated,pooled_salt,sugar candy,1,1.0,0.0,0.00038305925491588706,True,115,115,0
+validated,pooled_salt,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003885035234481177,True,115,115,0
+validated,pooled_salt,sugarcane and tobacco cultivation,1,1.0,0.0,0.00048585711508268423,True,115,115,0
+validated,pooled_salt,sweaters,2,2.0,5.1592013670798744e-06,0.0005229942156104641,True,115,115,0
+validated,pooled_salt,tea,10,10.0,0.04078517754382348,0.003135250609453146,True,115,120,5
+validated,pooled_salt,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00046266067055086797,True,115,115,0
+validated,pooled_salt,tea-caravan,1,1.0,0.0,0.0003754784781066689,True,115,115,0
+validated,pooled_salt,the big ferry-boat,1,1.0,0.0,0.00041668994054787405,True,115,115,0
+validated,pooled_salt,the bodily warmth of camels,1,1.0,0.0,0.00039480694853161674,True,115,115,0
+validated,pooled_salt,the expedition (mainly meat),1,1.0,0.0,0.00039480694853161674,True,115,115,0
+validated,pooled_salt,tibetan horses,1,1.0,0.0,0.00040130211022434953,True,115,115,0
+validated,pooled_salt,tibetan luxury goods,1,1.0,0.0,0.00046089383662825537,True,115,115,0
+validated,pooled_salt,tibetan wool,1,2.0,0.0,0.0005410740386531866,True,115,115,0
+validated,pooled_salt,tobacco,2,2.0,0.002372479240806643,0.0008343963722991348,True,115,116,1
+validated,pooled_salt,trade goods,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0009000900090009,False,115,115,0
+validated,pooled_salt,unrefined sugar,2,2.0,0.0035460393403267936,0.0007034287698817269,True,115,115,0
+validated,pooled_salt,vegetables,1,1.0,0.0,0.0004812513342557991,True,115,115,0
+validated,pooled_salt,walnuts,1,1.0,0.0,0.0004099601557806942,True,115,115,0
+validated,pooled_salt,warm clothes,1,1.0,0.0,0.00047805014916294826,True,115,115,0
+validated,pooled_salt,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00046602761972555087,True,115,115,0
+validated,pooled_salt,wells,2,2.0,0,0.0010780347299071116,False,115,116,1
+validated,pooled_salt,wheat,1,1.0,0.0,0.0004302016700627,True,115,115,0
+validated,pooled_salt,white radish,1,1.0,0.0,0.0004099601557806942,True,115,115,0
+validated,pooled_salt,wild camel,1,1.0,0.0,0.00047805929585812616,True,115,115,0
+validated,pooled_salt,wood,3,3.0,0.0071061670371904435,0.0013361139436518198,True,115,117,2
+validated,pooled_salt,wooden tubes or buckets,1,1.0,0,0.0006065241156286233,False,115,115,0
+validated,pooled_salt,wooden wares,1,1.0,0.0,0.00047303040162047835,True,115,115,0
+validated,pooled_salt,wool,12,12.0,0.012353051293454013,0.0027862936263221665,True,115,115,0
+validated,pooled_salt,woolen blankets,1,1.0,0.0,0.00035274590040316393,True,115,115,0
+validated,pooled_salt,woolen goods,1,1.0,0.0,0.00037079895031533834,True,115,115,0
+validated,pooled_salt,yak,16,18.0,0.07571683885428021,0.004712914823013038,True,115,120,5
+validated,pooled_salt,yak-caravan,1,1.0,0.0,0.0003754784781066689,True,115,115,0
+validated,pooled_salt,yak-dung,1,1.0,0,0.0009000900090009,False,115,115,0
 validated_probable,legacy,"10,000 maunds of wood annually",1,1.0,0,0.0005810952366204381,False,163,163,0
 validated_probable,legacy,260 young goats,1,1.0,0.0,0.0003838486626087726,True,163,163,0
 validated_probable,legacy,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004400108282904353,True,163,163,0
@@ -678,410 +678,410 @@ validated_probable,legacy,yak blood,1,1.0,0.0,0.00033465840053539147,True,163,16
 validated_probable,legacy,"yak, sheep and goats",1,1.0,0,0.0007564296520423601,False,163,163,0
 validated_probable,legacy,yak-caravan,1,1.0,0.0,0.00033714824831078166,True,163,163,0
 validated_probable,legacy,yaks and horses,1,1.0,0.0,0.00033714824831078166,True,163,163,0
-validated_probable,aliases,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004610133899844216,True,139,139,0
-validated_probable,aliases,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004060020454408004,True,139,139,0
-validated_probable,aliases,animals,5,5.0,0.018277728982089146,0.0014118716644039454,True,139,141,2
-validated_probable,aliases,apricots,1,1.0,0.0,0.0003672845286040211,True,139,139,0
-validated_probable,aliases,baggage animals,1,1.0,0.0,0.00034903129683314587,True,139,139,0
-validated_probable,aliases,barley,5,5.0,0.009162369682362125,0.0013237927598486457,True,139,141,2
-validated_probable,aliases,"barley, buckwheat and oats",1,1.0,0,0.0004944041186603513,False,139,139,0
-validated_probable,aliases,"barley, wooden wares and other basic necessities",1,1.0,0.0,0.0004242882477068261,True,139,139,0
-validated_probable,aliases,"beds, warm clothes, and provisions",1,1.0,0.0,0.00046881555907481534,True,139,139,0
-validated_probable,aliases,best-quality pashm,1,1.0,0.0,0.0004176564428896809,True,139,139,0
-validated_probable,aliases,blankets,1,1.0,0.0,0.0003278646496978221,True,139,139,0
-validated_probable,aliases,blue chinese cloth,1,1.0,0,0.0006111439163183924,False,139,139,0
-validated_probable,aliases,boat,8,10.0,0.015315247951611599,0.0027526594932295216,True,139,143,4
-validated_probable,aliases,buckets,1,1.0,0,0.0005342911307924501,False,139,139,0
-validated_probable,aliases,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.00041594355234144396,True,139,139,0
-validated_probable,aliases,buffaloes,1,1.0,0.0,0.0004405491445024371,True,139,139,0
-validated_probable,aliases,butter,6,6.0,0.019883836206083066,0.0014556516063723068,True,139,139,0
-validated_probable,aliases,camel's back,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,camels,17,22.0,0.05571859061178741,0.005412207493599325,True,139,144,5
-validated_probable,aliases,cartridges,1,1.0,0.0,0.00035781935380700095,True,139,139,0
-validated_probable,aliases,cash crops and pastoral goods,2,2.0,0.0021621621621621618,0.0006805860900854703,True,139,140,1
-validated_probable,aliases,cash instead of cloth,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,chang-luk sheep,2,2.0,0.002162162162162162,0.0007174663006623023,True,139,140,1
-validated_probable,aliases,chang-pa goats,1,1.0,0.0,0.000346858945789018,True,139,139,0
-validated_probable,aliases,chang-thang sheep's wool,1,1.0,0.0,0.00034797379758115434,True,139,139,0
-validated_probable,aliases,charas,1,1.0,0.0,0.00036324119537911386,True,139,139,0
-validated_probable,aliases,chinu millet,1,1.0,0.0,0.00037665924293640336,True,139,139,0
-validated_probable,aliases,chronometers,2,2.0,0.006472446472446472,0.0007478772483830749,True,139,140,1
-validated_probable,aliases,cigarettes,2,2.0,0.0021621621621621618,0.0007113363974541369,True,139,140,1
-validated_probable,aliases,cloth,3,3.0,0.00043565843565843555,0.0007640270041793114,True,139,139,0
-validated_probable,aliases,"cloth, chinese porcelain cups, and knives",1,1.0,0.0,0.00034903129683314587,True,139,139,0
-validated_probable,aliases,"cloth, cigarettes, sugar and a few other commodities",1,1.0,0.0,0.0004133681587754703,True,139,139,0
-validated_probable,aliases,clothes,2,2.0,0.006472446472446472,0.0006450508819688375,True,139,140,1
-validated_probable,aliases,coarse wool,1,1.0,0.0,0.00042400752539603647,True,139,139,0
-validated_probable,aliases,copper and brass vessels,1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,corn,2,2.0,0.003773085681493062,0.0005859790279249562,True,139,139,0
-validated_probable,aliases,cotton clothes,1,1.0,0.0,0.0004056402980178238,True,139,139,0
-validated_probable,aliases,cotton textiles and manufactured goods,1,1.0,0.0,0.0003216940045580162,True,139,139,0
-validated_probable,aliases,crops,2,2.0,0.002162162162162162,0.0007414796738412266,True,139,140,1
-validated_probable,aliases,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,cultivator,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,dairy produce,1,1.0,0.0,0.0003313962496529297,True,139,139,0
-validated_probable,aliases,dairy produce and meat,1,1.0,0.0,0.0003278646496978221,True,139,139,0
-validated_probable,aliases,dried apricots,2,2.0,0.0020157517195913566,0.0005956203137147094,True,139,139,0
-validated_probable,aliases,enormous herds of yak and sheep,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,ferry-boat,4,4.0,0.017294999182732234,0.0011443644712147945,True,139,139,0
-validated_probable,aliases,fish,2,3.0,0.0016837486837486839,0.0008869703487103156,True,139,139,0
-validated_probable,aliases,fuel,3,3.0,0.002162162162162162,0.000874982277038043,True,139,140,1
-validated_probable,aliases,goats,5,5.0,0.0021119324765422522,0.0011747816280436195,True,139,139,0
-validated_probable,aliases,goods,2,3.0,0.0023015365479078214,0.0007763728579082208,True,139,139,0
-validated_probable,aliases,goods imported and expo.rtoa,1,1.0,0,0.0004984417153107019,False,139,139,0
-validated_probable,aliases,goose,3,3.0,0.002866020684202504,0.0009295428224457417,True,139,140,1
-validated_probable,aliases,grain,22,24.0,0.05836146540834506,0.005643354121372096,True,139,146,7
-validated_probable,aliases,grain and cloth,1,1.0,0.0,0.00036350899989387225,True,139,139,0
-validated_probable,aliases,"grain, salt, and borrr",2,2.0,1.733729006456279e-05,0.0005265341444505503,True,139,139,0
-validated_probable,aliases,hair,1,1.0,0.0,0.00033049317348561146,True,139,139,0
-validated_probable,aliases,horses,9,9.0,0.011510901249878865,0.0023146567432431172,True,139,140,1
-validated_probable,aliases,indian salt,8,10.0,0.010470427588023721,0.002340226887822569,True,139,141,2
-validated_probable,aliases,indian tea,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,iron,1,1.0,0.0,0.00036872076806921517,True,139,139,0
-validated_probable,aliases,kashmiri goat,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,kashmiri shawl,1,1.0,0.0,0.00046532647835089693,True,139,139,0
-validated_probable,aliases,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,kiraiyakashi,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,livestock,5,5.0,0.005665657510556262,0.0012457836973137717,True,139,140,1
-validated_probable,aliases,livestock and fuel,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,long dagger,1,1.0,0.0,0.000358550861986272,True,139,139,0
-validated_probable,aliases,maize or millet,1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,manufactured goods,2,2.0,0.00431964431964432,0.0007045455980937322,True,139,140,1
-validated_probable,aliases,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,meat,5,5.0,0.021931512887915748,0.0013956047716785554,True,139,141,2
-validated_probable,aliases,milk,1,1.0,0.0,0.00033049317348561146,True,139,139,0
-validated_probable,aliases,mining and minerals,1,1.0,0.0,0.00032957867086817245,True,139,139,0
-validated_probable,aliases,mules,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037848498262275454,True,139,139,0
-validated_probable,aliases,pack-horses,2,2.0,0.002162162162162162,0.0007051927455376086,True,139,140,1
-validated_probable,aliases,pashm,5,6.0,0.010238693295619201,0.0016065016670374541,True,139,141,2
-validated_probable,aliases,porcelain cups,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,provisions,2,2.0,0.002162162162162162,0.0007176277811802692,True,139,140,1
-validated_probable,aliases,raw wool,1,1.0,0.0,0.00034343523267869983,True,139,139,0
-validated_probable,aliases,rib muscles of an old he-camel,1,1.0,0.0,0.00032710176993164296,True,139,139,0
-validated_probable,aliases,rice,3,3.0,0.0022503065879689284,0.0008747071016163532,True,139,140,1
-validated_probable,aliases,rice and ice,1,1.0,0.0,0.0003901860718763987,True,139,139,0
-validated_probable,aliases,salt,46,54.0,0.20994684229558397,0.012887096244877464,True,139,155,16
-validated_probable,aliases,salter water,1,1.0,0.0,0.00039376917584365504,True,139,139,0
-validated_probable,aliases,semi-luxuries like tea and rice,1,1.0,0.0,0.0003222363382384684,True,139,139,0
-validated_probable,aliases,sheep,8,9.0,0.008405079971475625,0.0021961099969189627,True,139,141,2
-validated_probable,aliases,sheep and goats,4,4.0,0.004562435832698779,0.001159721611449375,True,139,141,2
-validated_probable,aliases,sheep and goats or horses,1,1.0,0.0,0.00033300252278097427,True,139,139,0
-validated_probable,aliases,sheep-owners from chala,1,1.0,0.0,0.00036915152396762755,True,139,139,0
-validated_probable,aliases,soil,2,2.0,0.0014354493640207943,0.0005922752267061487,True,139,139,0
-validated_probable,aliases,spices,1,1.0,0.0,0.0003204019426929834,True,139,139,0
-validated_probable,aliases,sugar,1,1.0,0.0,0.0003204019426929834,True,139,139,0
-validated_probable,aliases,sugar candy,1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003490693248809623,True,139,139,0
-validated_probable,aliases,sugarcane and tobacco cultivation,1,1.0,0.0,0.0004276303573948526,True,139,139,0
-validated_probable,aliases,tarim ferry-boat,1,1.0,0,0.0006111439163183924,False,139,139,0
-validated_probable,aliases,tea,9,9.0,0.03844106653047567,0.002471875529092563,True,139,143,4
-validated_probable,aliases,tea and home-brewed beer,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,tea and tobacco,1,1.0,0.0,0.0003872139884142525,True,139,139,0
-validated_probable,aliases,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0004133681587754703,True,139,139,0
-validated_probable,aliases,tea-caravan,1,1.0,0.0,0.00034903129683314587,True,139,139,0
-validated_probable,aliases,the big ferry-boat,1,1.0,0.0,0.00037044662832158044,True,139,139,0
-validated_probable,aliases,the bodily warmth of camels,1,1.0,0.0,0.00035781935380700095,True,139,139,0
-validated_probable,aliases,the expedition (mainly meat),1,1.0,0.0,0.00035781935380700095,True,139,139,0
-validated_probable,aliases,"the horses, cattle, sheep and camels",1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,tibetan horses,1,1.0,0.0,0.00035290922517612204,True,139,139,0
-validated_probable,aliases,tibetan luxury goods,1,1.0,0.0,0.0004054394630906479,True,139,139,0
-validated_probable,aliases,tibetan salt,15,20.0,0.023171175588710794,0.0045607349818571246,True,139,143,4
-validated_probable,aliases,tibetan wool,2,3.0,0.006472446472446472,0.0007995805059088258,True,139,140,1
-validated_probable,aliases,tibetan wool and woollen cloth,1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,tobacco,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,tonkuzlik (belt of wood),1,1.0,0.0,0.00037044662832158044,True,139,139,0
-validated_probable,aliases,trade goods,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,unrefined sugar,2,2.0,0.0032327132327132327,0.0006339602266069014,True,139,139,0
-validated_probable,aliases,walnuts,1,1.0,0.0,0.0003672845286040211,True,139,139,0
-validated_probable,aliases,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00041832422719212105,True,139,139,0
-validated_probable,aliases,water of salt lakes,1,1.0,0.0,0.000386216999909028,True,139,139,0
-validated_probable,aliases,wells,2,2.0,0,0.0009492505193414634,False,139,140,1
-validated_probable,aliases,wheat,1,1.0,0.0,0.0003826861904354553,True,139,139,0
-validated_probable,aliases,white radish,1,1.0,0.0,0.0003672845286040211,True,139,139,0
-validated_probable,aliases,wild camel,1,1.0,0.0,0.0004231865666026804,True,139,139,0
-validated_probable,aliases,wood,2,2.0,0,0.0010328127398886832,False,139,140,1
-validated_probable,aliases,"wood, milk, vegetables",1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,wooden tubes or buckets,1,1.0,0,0.0005342911307924501,False,139,139,0
-validated_probable,aliases,wool,10,10.0,0.015373194029096248,0.0022365348908805443,True,139,139,0
-validated_probable,aliases,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.00036575883454263014,True,139,139,0
-validated_probable,aliases,woolen blankets,1,1.0,0.0,0.0003244788605258014,True,139,139,0
-validated_probable,aliases,woolen goods,1,1.0,0.0,0.00033331477718073955,True,139,139,0
-validated_probable,aliases,yak,15,16.0,0.07606078140537528,0.0039751434866016466,True,139,144,5
-validated_probable,aliases,yak blood,1,1.0,0.0,0.00034765167083251425,True,139,139,0
-validated_probable,aliases,"yak, sheep and goats",1,1.0,0,0.0007955449482895784,False,139,139,0
-validated_probable,aliases,yak-caravan,1,1.0,0.0,0.00034903129683314587,True,139,139,0
-validated_probable,aliases,yak-dung,1,1.0,0,0.0006111439163183924,False,139,139,0
-validated_probable,aliases,yaks and horses,1,1.0,0.0,0.00034903129683314587,True,139,139,0
-validated_probable,normalized,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004603032362255388,True,131,131,0
-validated_probable,normalized,a few other commodities,1,1.0,0.0,0.00035783705915210233,True,131,131,0
-validated_probable,normalized,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.00040452901738142344,True,131,131,0
-validated_probable,normalized,animals,5,5.0,0.01180931380145586,0.0013991045256155025,True,131,133,2
-validated_probable,normalized,apricots,1,1.0,0.0,0.0003641584139096616,True,131,131,0
-validated_probable,normalized,baggage animals,1,1.0,0.0,0.0003421512722423738,True,131,131,0
-validated_probable,normalized,barley,7,7.0,0.030804110411230143,0.0018513929752989678,True,131,134,3
-validated_probable,normalized,beds,1,1.0,0.0,0.0004195660056561874,True,131,131,0
-validated_probable,normalized,best-quality pashm,1,1.0,0.0,0.00041678774564605456,True,131,131,0
-validated_probable,normalized,blankets,3,3.0,4.641908305041718e-05,0.0006596412936274037,True,131,131,0
-validated_probable,normalized,blue chinese cloth,1,1.0,0,0.0006152042873621027,False,131,131,0
-validated_probable,normalized,boat,8,10.0,0.01554614181754928,0.0027200136382985953,True,131,135,4
-validated_probable,normalized,buckets,1,1.0,0,0.0005365034175664018,False,131,131,0
-validated_probable,normalized,buckwheat,1,1.0,0.0,0.00040979822655675877,True,131,131,0
-validated_probable,normalized,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.00041607502344808903,True,131,131,0
-validated_probable,normalized,buffaloes,1,1.0,0.0,0.0004415362326604495,True,131,131,0
-validated_probable,normalized,butter,6,6.0,0.019226400579960373,0.0014288898826856043,True,131,131,0
-validated_probable,normalized,camel's back,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,camels,18,23.0,0.0504227009363402,0.0055263616876516574,True,131,136,5
-validated_probable,normalized,cartridges,1,1.0,0.0,0.0003523790055688892,True,131,131,0
-validated_probable,normalized,cash crops and pastoral goods,2,2.0,0.0021097046413502112,0.0006749377577881974,True,131,132,1
-validated_probable,normalized,cash instead of cloth,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,cattle,1,1.0,0.0,0.0003295277038769988,True,131,131,0
-validated_probable,normalized,chang-luk sheep,2,2.0,0.0021097046413502112,0.0006888699519402978,True,131,132,1
-validated_probable,normalized,chang-pa goats,1,1.0,0.0,0.00034550924624224624,True,131,131,0
-validated_probable,normalized,chang-thang sheep's wool,1,1.0,0.0,0.0003452555459889042,True,131,131,0
-validated_probable,normalized,charas,1,1.0,0.0,0.00036260362424978313,True,131,131,0
-validated_probable,normalized,chinese porcelain cups,1,1.0,0.0,0.0003421512722423738,True,131,131,0
-validated_probable,normalized,chinu millet,1,1.0,0.0,0.00037478667445664917,True,131,131,0
-validated_probable,normalized,chronometers,2,2.0,0.00037718383126266787,0.0006923567101494912,True,131,131,0
-validated_probable,normalized,cigarettes,3,3.0,0.004167411846957985,0.000905249951053019,True,131,132,1
-validated_probable,normalized,cloth,6,6.0,0.01252046316914047,0.0014082153419864793,True,131,131,0
-validated_probable,normalized,clothes,2,2.0,0.006315747263176187,0.0006363809817741001,True,131,132,1
-validated_probable,normalized,coarse wool,1,1.0,0.0,0.0004124129666007225,True,131,131,0
-validated_probable,normalized,copper and brass vessels,1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,corn,2,2.0,0.0037480630699723615,0.0005772861662180731,True,131,131,0
-validated_probable,normalized,cotton clothes,1,1.0,0.0,0.00040491789621779206,True,131,131,0
-validated_probable,normalized,cotton textiles and manufactured goods,1,1.0,0.0,0.00031832052641427125,True,131,131,0
-validated_probable,normalized,crops,2,2.0,0.0021097046413502112,0.0007393848050372871,True,131,132,1
-validated_probable,normalized,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,cultivator,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,dairy produce,2,2.0,0.00013479047070995198,0.0005123349418748565,True,131,131,0
-validated_probable,normalized,dried apricots,2,2.0,0.0016578855019366674,0.0005917131213042162,True,131,131,0
-validated_probable,normalized,enormous herds of yak and sheep,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,ferry-boat,4,4.0,0.008611080806583968,0.0011259206487238722,True,131,131,0
-validated_probable,normalized,fish,2,3.0,0.0008620839355471037,0.0008781980710991497,True,131,131,0
-validated_probable,normalized,fuel,4,4.0,0.00424821766461284,0.0010901198850871315,True,131,132,1
-validated_probable,normalized,goats,14,14.0,0.0067074644672785655,0.0028139466550741263,True,131,131,0
-validated_probable,normalized,goods,2,3.0,0.002154805549286835,0.000762000121706147,True,131,131,0
-validated_probable,normalized,goods imported and expo.rtoa,1,1.0,0,0.0005024123553026547,False,131,131,0
-validated_probable,normalized,goose,3,3.0,0.002687091144812401,0.0009207885700076683,True,131,132,1
-validated_probable,normalized,grain,23,25.0,0.05276541779700538,0.005665728190191048,True,131,137,6
-validated_probable,normalized,"grain, salt, and borrr",2,2.0,5.0195639531717505e-06,0.0004680147867154632,True,131,131,0
-validated_probable,normalized,hair,1,1.0,0.0,0.0003211069463601193,True,131,131,0
-validated_probable,normalized,home-brewed beer,1,1.0,0.0,0.00041817220741860434,True,131,131,0
-validated_probable,normalized,horses,11,11.0,0.030309649227290805,0.0026810843449627305,True,131,132,1
-validated_probable,normalized,indian salt,8,10.0,0.009680141512864884,0.002311982828578635,True,131,133,2
-validated_probable,normalized,indian tea,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,iron,1,1.0,0.0,0.000364723297068606,True,131,131,0
-validated_probable,normalized,kashmiri goat,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,kashmiri shawl,1,1.0,0.0,0.00046522138723066136,True,131,131,0
-validated_probable,normalized,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,kiraiyakashi,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,knives,1,1.0,0.0,0.0003421512722423738,True,131,131,0
-validated_probable,normalized,livestock,6,6.0,0.010328799146393687,0.0014639648966389262,True,131,132,1
-validated_probable,normalized,long dagger,1,1.0,0.0,0.00035660671663617616,True,131,131,0
-validated_probable,normalized,maize or millet,1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,manufactured goods,2,2.0,0.004214953729075607,0.0007024013522744807,True,131,132,1
-validated_probable,normalized,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,meat,6,6.0,0.03147107729061285,0.0015480515610594658,True,131,133,2
-validated_probable,normalized,milk,2,2.0,0.012591394543729031,0.0006285150435546402,True,131,132,1
-validated_probable,normalized,mining and minerals,1,1.0,0.0,0.0003268180976912933,True,131,131,0
-validated_probable,normalized,mufflers,2,2.0,5.0195639531717505e-06,0.0004680147867154632,True,131,131,0
-validated_probable,normalized,mules,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,oats,1,1.0,0.0,0.00040979822655675877,True,131,131,0
-validated_probable,normalized,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037337698169696593,True,131,131,0
-validated_probable,normalized,other basic necessities,1,1.0,0.0,0.0003749509380596671,True,131,131,0
-validated_probable,normalized,other woolen goods,2,2.0,5.0195639531717505e-06,0.0004680147867154632,True,131,131,0
-validated_probable,normalized,pack-horses,2,2.0,0.0021097046413502112,0.0006946047204791749,True,131,132,1
-validated_probable,normalized,pashm,5,6.0,0.00985894166183107,0.0015954614011993997,True,131,133,2
-validated_probable,normalized,porcelain cups,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,provisions,3,3.0,0.01146671434054645,0.0009918503153915883,True,131,132,1
-validated_probable,normalized,raw wool,1,1.0,0.0,0.000336190583435769,True,131,131,0
-validated_probable,normalized,rib muscles of an old he-camel,1,1.0,0.0,0.0003257149145172333,True,131,131,0
-validated_probable,normalized,rice,3,3.0,0.0021974769225485582,0.0008649251944490713,True,131,132,1
-validated_probable,normalized,rice and ice,1,1.0,0.0,0.0003862686725765938,True,131,131,0
-validated_probable,normalized,salt,46,54.0,0.18718811807156902,0.012639617567229915,True,131,147,16
-validated_probable,normalized,salter water,1,1.0,0.0,0.000392560845684793,True,131,131,0
-validated_probable,normalized,semi-luxuries like tea and rice,1,1.0,0.0,0.00031833322172397996,True,131,131,0
-validated_probable,normalized,sheep,18,19.0,0.028722189643594898,0.003973910969431893,True,131,133,2
-validated_probable,normalized,sheep and goats or horses,1,1.0,0.0,0.00032935117632424337,True,131,131,0
-validated_probable,normalized,sheep-owners from chala,1,1.0,0.0,0.00036887463927339447,True,131,131,0
-validated_probable,normalized,soil,2,2.0,0.0013321495351690646,0.0005886661052055361,True,131,131,0
-validated_probable,normalized,spices,1,1.0,0.0,0.00031562466978308444,True,131,131,0
-validated_probable,normalized,sugar,2,2.0,0.0007223166936876643,0.00055403497734283,True,131,131,0
-validated_probable,normalized,sugar candy,1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.00034450738984825364,True,131,131,0
-validated_probable,normalized,sugarcane and tobacco cultivation,1,1.0,0.0,0.0004301032432161695,True,131,131,0
-validated_probable,normalized,sweaters,2,2.0,5.0195639531717505e-06,0.0004680147867154632,True,131,131,0
-validated_probable,normalized,tarim ferry-boat,1,1.0,0,0.0006152042873621027,False,131,131,0
-validated_probable,normalized,tea,11,11.0,0.050819854659761896,0.0029506590604686197,True,131,135,4
-validated_probable,normalized,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00035783705915210233,True,131,131,0
-validated_probable,normalized,tea-caravan,1,1.0,0.0,0.0003421512722423738,True,131,131,0
-validated_probable,normalized,the big ferry-boat,1,1.0,0.0,0.00037016856241247226,True,131,131,0
-validated_probable,normalized,the bodily warmth of camels,1,1.0,0.0,0.0003523790055688892,True,131,131,0
-validated_probable,normalized,the expedition (mainly meat),1,1.0,0.0,0.0003523790055688892,True,131,131,0
-validated_probable,normalized,tibetan horses,1,1.0,0.0,0.0003473179196443689,True,131,131,0
-validated_probable,normalized,tibetan luxury goods,1,1.0,0.0,0.00040233921584923105,True,131,131,0
-validated_probable,normalized,tibetan salt,15,20.0,0.022217762500537346,0.004468401891952963,True,131,135,4
-validated_probable,normalized,tibetan wool,3,4.0,0.007076712894029184,0.000975813083696802,True,131,132,1
-validated_probable,normalized,tobacco,2,2.0,0.0021097046413502112,0.0007420906435670269,True,131,132,1
-validated_probable,normalized,tonkuzlik (belt of wood),1,1.0,0.0,0.00037016856241247226,True,131,131,0
-validated_probable,normalized,trade goods,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0007961783439490446,False,131,131,0
-validated_probable,normalized,unrefined sugar,2,2.0,0.0031545319663694813,0.0006296102695519483,True,131,131,0
-validated_probable,normalized,vegetables,1,1.0,0.0,0.0004268348487868776,True,131,131,0
-validated_probable,normalized,walnuts,1,1.0,0.0,0.0003641584139096616,True,131,131,0
-validated_probable,normalized,warm clothes,1,1.0,0.0,0.0004195660056561874,True,131,131,0
-validated_probable,normalized,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.0004157083728106019,True,131,131,0
-validated_probable,normalized,water of salt lakes,1,1.0,0.0,0.00038575432394328954,True,131,131,0
-validated_probable,normalized,wells,2,2.0,0,0.000953580083540447,False,131,132,1
-validated_probable,normalized,wheat,1,1.0,0.0,0.00038096168209585183,True,131,131,0
-validated_probable,normalized,white radish,1,1.0,0.0,0.0003641584139096616,True,131,131,0
-validated_probable,normalized,wild camel,1,1.0,0.0,0.00042226238811279447,True,131,131,0
-validated_probable,normalized,wood,3,3.0,0.006320202816801002,0.001183839339188716,True,131,133,2
-validated_probable,normalized,wooden tubes or buckets,1,1.0,0,0.0005365034175664018,False,131,131,0
-validated_probable,normalized,wooden wares,1,1.0,0.0,0.0003749509380596671,True,131,131,0
-validated_probable,normalized,wool,12,12.0,0.01587313455783579,0.0024954028712213822,True,131,131,0
-validated_probable,normalized,woolen blankets,1,1.0,0.0,0.00031455011510163783,True,131,131,0
-validated_probable,normalized,woolen goods,1,1.0,0.0,0.00032960514491376313,True,131,131,0
-validated_probable,normalized,woollen cloth,1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,yak,16,18.0,0.07290192737699991,0.0042701072503297955,True,131,136,5
-validated_probable,normalized,yak blood,1,1.0,0.0,0.00034411912492651297,True,131,131,0
-validated_probable,normalized,yak-caravan,1,1.0,0.0,0.0003421512722423738,True,131,131,0
-validated_probable,normalized,yak-dung,1,1.0,0,0.0006152042873621027,False,131,131,0
-validated_probable,pooled_salt,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004610411906405098,True,131,131,0
-validated_probable,pooled_salt,a few other commodities,1,1.0,0.0,0.00035849031993680935,True,131,131,0
-validated_probable,pooled_salt,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.00040517866315386696,True,131,131,0
-validated_probable,pooled_salt,animals,5,5.0,0.011453660858126704,0.0014005762150252482,True,131,133,2
-validated_probable,pooled_salt,apricots,1,1.0,0.0,0.00036419697611421925,True,131,131,0
-validated_probable,pooled_salt,baggage animals,1,1.0,0.0,0.0003424626979108893,True,131,131,0
-validated_probable,pooled_salt,barley,7,7.0,0.031375731731692835,0.0018495854864302357,True,131,134,3
-validated_probable,pooled_salt,beds,1,1.0,0.0,0.00042020831783938755,True,131,131,0
-validated_probable,pooled_salt,best-quality pashm,1,1.0,0.0,0.0004174624452402304,True,131,131,0
-validated_probable,pooled_salt,blankets,3,3.0,4.661566979094413e-05,0.000660203092902416,True,131,131,0
-validated_probable,pooled_salt,blue chinese cloth,1,1.0,0,0.0006161854744232864,False,131,131,0
-validated_probable,pooled_salt,boat,8,10.0,0.015494472981804773,0.002724226538983497,True,131,135,4
-validated_probable,pooled_salt,buckets,1,1.0,0,0.0005373590848990435,False,131,131,0
-validated_probable,pooled_salt,buckwheat,1,1.0,0.0,0.0004102461134706389,True,131,131,0
-validated_probable,pooled_salt,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.00041635534397918046,True,131,131,0
-validated_probable,pooled_salt,buffaloes,1,1.0,0.0,0.00044223920841038886,True,131,131,0
-validated_probable,pooled_salt,butter,6,6.0,0.01781282885472639,0.0014359987266936273,True,131,131,0
-validated_probable,pooled_salt,camel's back,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,camels,18,23.0,0.050146996280981855,0.005534511353066112,True,131,136,5
-validated_probable,pooled_salt,cartridges,1,1.0,0.0,0.0003529057592319155,True,131,131,0
-validated_probable,pooled_salt,cash crops and pastoral goods,2,2.0,0.0021141649048625794,0.0006761854452189918,True,131,132,1
-validated_probable,pooled_salt,cash instead of cloth,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,cattle,1,1.0,0.0,0.0003299685261091259,True,131,131,0
-validated_probable,pooled_salt,chang-luk sheep,2,2.0,0.0021141649048625794,0.0006898885834744916,True,131,132,1
-validated_probable,pooled_salt,chang-pa goats,1,1.0,0.0,0.0003460736650511602,True,131,131,0
-validated_probable,pooled_salt,chang-thang sheep's wool,1,1.0,0.0,0.0003458405979596484,True,131,131,0
-validated_probable,pooled_salt,charas,1,1.0,0.0,0.00036317581572860015,True,131,131,0
-validated_probable,pooled_salt,chinese porcelain cups,1,1.0,0.0,0.0003424626979108893,True,131,131,0
-validated_probable,pooled_salt,chinu millet,1,1.0,0.0,0.0003745543917259986,True,131,131,0
-validated_probable,pooled_salt,chronometers,2,2.0,0.00037475423964903476,0.000693349162239701,True,131,131,0
-validated_probable,pooled_salt,cigarettes,3,3.0,0.0040617888943434806,0.0009066960325460903,True,131,132,1
-validated_probable,pooled_salt,cloth,6,6.0,0.011154303388031504,0.0014095663681595115,True,131,131,0
-validated_probable,pooled_salt,clothes,2,2.0,0.0063290714453505155,0.000638577889255551,True,131,132,1
-validated_probable,pooled_salt,coarse wool,1,1.0,0.0,0.00041303621657906006,True,131,131,0
-validated_probable,pooled_salt,copper and brass vessels,1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,corn,2,2.0,0.003724232137266134,0.0005781172673263885,True,131,131,0
-validated_probable,pooled_salt,cotton clothes,1,1.0,0.0,0.0004055675167571527,True,131,131,0
-validated_probable,pooled_salt,cotton textiles and manufactured goods,1,1.0,0.0,0.0003215389117361075,True,131,131,0
-validated_probable,pooled_salt,crops,2,2.0,0.0021141649048625794,0.0007405027178080562,True,131,132,1
-validated_probable,pooled_salt,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,cultivator,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,dairy produce,2,2.0,0.0001288648205756611,0.0005129645382335236,True,131,131,0
-validated_probable,pooled_salt,dried apricots,2,2.0,0.0016565921084243358,0.000592692056937389,True,131,131,0
-validated_probable,pooled_salt,enormous herds of yak and sheep,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,ferry-boat,4,4.0,0.009029418241445878,0.0011269480636417976,True,131,131,0
-validated_probable,pooled_salt,fish,2,3.0,0.000865094608824659,0.0008794304537165432,True,131,131,0
-validated_probable,pooled_salt,fuel,4,4.0,0.004130246679110868,0.0010917410007278646,True,131,132,1
-validated_probable,pooled_salt,goats,14,14.0,0.006300175057204424,0.0028167129546437736,True,131,131,0
-validated_probable,pooled_salt,goods,2,3.0,0.0021068500624861586,0.0007623465942426228,True,131,131,0
-validated_probable,pooled_salt,goods imported and expo.rtoa,1,1.0,0,0.0005032136509251471,False,131,131,0
-validated_probable,pooled_salt,goose,3,3.0,0.002693496159719862,0.0009219788807138934,True,131,132,1
-validated_probable,pooled_salt,grain,23,25.0,0.047619393340871397,0.005701343174646153,True,131,137,6
-validated_probable,pooled_salt,"grain, salt, and borrr",2,2.0,5.040822014545967e-06,0.00046843096115830284,True,131,131,0
-validated_probable,pooled_salt,hair,1,1.0,0.0,0.00032154123092087157,True,131,131,0
-validated_probable,pooled_salt,home-brewed beer,1,1.0,0.0,0.00041878370139831653,True,131,131,0
-validated_probable,pooled_salt,horses,11,11.0,0.03036965041819376,0.0026844960351126894,True,131,132,1
-validated_probable,pooled_salt,indian tea,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,iron,1,1.0,0.0,0.00036476753296711055,True,131,131,0
-validated_probable,pooled_salt,kashmiri goat,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,kashmiri shawl,1,1.0,0.0,0.00046574207628726237,True,131,131,0
-validated_probable,pooled_salt,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,kiraiyakashi,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,knives,1,1.0,0.0,0.0003424626979108893,True,131,131,0
-validated_probable,pooled_salt,livestock,6,6.0,0.009301350239191195,0.001465488381496719,True,131,132,1
-validated_probable,pooled_salt,long dagger,1,1.0,0.0,0.0003566341422623632,True,131,131,0
-validated_probable,pooled_salt,maize or millet,1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,manufactured goods,2,2.0,0.004223855386646084,0.0007027589936692429,True,131,132,1
-validated_probable,pooled_salt,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,meat,6,6.0,0.030582728663033548,0.0015501571213800182,True,131,133,2
-validated_probable,pooled_salt,milk,2,2.0,0.012617873082989362,0.0006294220810215788,True,131,132,1
-validated_probable,pooled_salt,mining and minerals,1,1.0,0.0,0.0003273485335472503,True,131,131,0
-validated_probable,pooled_salt,mufflers,2,2.0,5.040822014545967e-06,0.00046843096115830284,True,131,131,0
-validated_probable,pooled_salt,mules,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,oats,1,1.0,0.0,0.0004102461134706389,True,131,131,0
-validated_probable,pooled_salt,"ordinary goats, sheep, and cows",1,1.0,0.0,0.0003738727415410135,True,131,131,0
-validated_probable,pooled_salt,other basic necessities,1,1.0,0.0,0.0003752976693747039,True,131,131,0
-validated_probable,pooled_salt,other woolen goods,2,2.0,5.040822014545967e-06,0.00046843096115830284,True,131,131,0
-validated_probable,pooled_salt,pack-horses,2,2.0,0.0021141649048625794,0.0006953437095295294,True,131,132,1
-validated_probable,pooled_salt,pashm,5,6.0,0.00970140334754057,0.0015981074675329061,True,131,133,2
-validated_probable,pooled_salt,porcelain cups,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,provisions,3,3.0,0.0113311002730802,0.0009932926276744664,True,131,132,1
-validated_probable,pooled_salt,raw wool,1,1.0,0.0,0.00033887380375319216,True,131,131,0
-validated_probable,pooled_salt,rib muscles of an old he-camel,1,1.0,0.0,0.000326219884299067,True,131,131,0
-validated_probable,pooled_salt,rice,3,3.0,0.002177975603861598,0.0008634675277073029,True,131,132,1
-validated_probable,pooled_salt,rice and ice,1,1.0,0.0,0.0003868533497950649,True,131,131,0
-validated_probable,pooled_salt,salt,64,78.0,0.2557349516140895,0.01803866175492246,True,131,154,23
-validated_probable,pooled_salt,salter water,1,1.0,0.0,0.0003923730960138928,True,131,131,0
-validated_probable,pooled_salt,semi-luxuries like tea and rice,1,1.0,0.0,0.00031614936806400413,True,131,131,0
-validated_probable,pooled_salt,sheep,18,19.0,0.026419029379289704,0.003975047751871824,True,131,133,2
-validated_probable,pooled_salt,sheep and goats or horses,1,1.0,0.0,0.0003295591730462495,True,131,131,0
-validated_probable,pooled_salt,sheep-owners from chala,1,1.0,0.0,0.0003694748516311623,True,131,131,0
-validated_probable,pooled_salt,soil,2,2.0,0.001297052686864427,0.0005895883943083017,True,131,131,0
-validated_probable,pooled_salt,spices,1,1.0,0.0,0.00031546809322047486,True,131,131,0
-validated_probable,pooled_salt,sugar,2,2.0,0.0005074358955361673,0.0005543411882769015,True,131,131,0
-validated_probable,pooled_salt,sugar candy,1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.00034500646144100316,True,131,131,0
-validated_probable,pooled_salt,sugarcane and tobacco cultivation,1,1.0,0.0,0.00043078893414265167,True,131,131,0
-validated_probable,pooled_salt,sweaters,2,2.0,5.040822014545967e-06,0.00046843096115830284,True,131,131,0
-validated_probable,pooled_salt,tarim ferry-boat,1,1.0,0,0.0006161854744232864,False,131,131,0
-validated_probable,pooled_salt,tea,11,11.0,0.04965237982224249,0.00295430470982124,True,131,135,4
-validated_probable,pooled_salt,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00035849031993680935,True,131,131,0
-validated_probable,pooled_salt,tea-caravan,1,1.0,0.0,0.0003424626979108893,True,131,131,0
-validated_probable,pooled_salt,the big ferry-boat,1,1.0,0.0,0.0003707490815901949,True,131,131,0
-validated_probable,pooled_salt,the bodily warmth of camels,1,1.0,0.0,0.0003529057592319155,True,131,131,0
-validated_probable,pooled_salt,the expedition (mainly meat),1,1.0,0.0,0.0003529057592319155,True,131,131,0
-validated_probable,pooled_salt,tibetan horses,1,1.0,0.0,0.0003477914129383034,True,131,131,0
-validated_probable,pooled_salt,tibetan luxury goods,1,1.0,0.0,0.0004028790370358151,True,131,131,0
-validated_probable,pooled_salt,tibetan wool,3,4.0,0.0069862780207011034,0.0009783922353723824,True,131,132,1
-validated_probable,pooled_salt,tobacco,2,2.0,0.0021141649048625794,0.000743199184221316,True,131,132,1
-validated_probable,pooled_salt,tonkuzlik (belt of wood),1,1.0,0.0,0.0003707490815901949,True,131,131,0
-validated_probable,pooled_salt,trade goods,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0007974481658692185,False,131,131,0
-validated_probable,pooled_salt,unrefined sugar,2,2.0,0.003161179905365952,0.000630629706371764,True,131,131,0
-validated_probable,pooled_salt,vegetables,1,1.0,0.0,0.00042749807498109003,True,131,131,0
-validated_probable,pooled_salt,walnuts,1,1.0,0.0,0.00036419697611421925,True,131,131,0
-validated_probable,pooled_salt,warm clothes,1,1.0,0.0,0.00042020831783938755,True,131,131,0
-validated_probable,pooled_salt,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00041637926060192777,True,131,131,0
-validated_probable,pooled_salt,water of salt lakes,1,1.0,0.0,0.00038643739490316263,True,131,131,0
-validated_probable,pooled_salt,wells,2,2.0,0,0.0009551009449177042,False,131,132,1
-validated_probable,pooled_salt,wheat,1,1.0,0.0,0.0003815688077899634,True,131,131,0
-validated_probable,pooled_salt,white radish,1,1.0,0.0,0.00036419697611421925,True,131,131,0
-validated_probable,pooled_salt,wild camel,1,1.0,0.0,0.0004229305136893801,True,131,131,0
-validated_probable,pooled_salt,wood,3,3.0,0.006333545868429589,0.0011856983681548417,True,131,133,2
-validated_probable,pooled_salt,wooden tubes or buckets,1,1.0,0,0.0005373590848990435,False,131,131,0
-validated_probable,pooled_salt,wooden wares,1,1.0,0.0,0.0003752976693747039,True,131,131,0
-validated_probable,pooled_salt,wool,12,12.0,0.01307842356868614,0.002499674928157982,True,131,131,0
-validated_probable,pooled_salt,woolen blankets,1,1.0,0.0,0.0003145922483639834,True,131,131,0
-validated_probable,pooled_salt,woolen goods,1,1.0,0.0,0.00033024316270945434,True,131,131,0
-validated_probable,pooled_salt,woollen cloth,1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,yak,16,18.0,0.06991023273187232,0.0042752065850657234,True,131,136,5
-validated_probable,pooled_salt,yak blood,1,1.0,0.0,0.00034467941449499407,True,131,131,0
-validated_probable,pooled_salt,yak-caravan,1,1.0,0.0,0.0003424626979108893,True,131,131,0
-validated_probable,pooled_salt,yak-dung,1,1.0,0,0.0006161854744232864,False,131,131,0
+validated_probable,aliases,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004623794781568625,True,139,139,0
+validated_probable,aliases,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.00040714320857756137,True,139,139,0
+validated_probable,aliases,animals,5,5.0,0.017816061359785876,0.0014148242004170496,True,139,141,2
+validated_probable,aliases,apricots,1,1.0,0.0,0.0003667585210122471,True,139,139,0
+validated_probable,aliases,baggage animals,1,1.0,0.0,0.00034307948356265263,True,139,139,0
+validated_probable,aliases,barley,5,5.0,0.008944897733944888,0.00131705921653697,True,139,141,2
+validated_probable,aliases,"barley, buckwheat and oats",1,1.0,0,0.000496378576003244,False,139,139,0
+validated_probable,aliases,"barley, wooden wares and other basic necessities",1,1.0,0.0,0.0004250901637142295,True,139,139,0
+validated_probable,aliases,"beds, warm clothes, and provisions",1,1.0,0.0,0.00047062437484623153,True,139,139,0
+validated_probable,aliases,best-quality pashm,1,1.0,0.0,0.0004187370829678479,True,139,139,0
+validated_probable,aliases,blankets,1,1.0,0.0,0.0003281244807617648,True,139,139,0
+validated_probable,aliases,blue chinese cloth,1,1.0,0,0.0006135845869107181,False,139,139,0
+validated_probable,aliases,boat,8,10.0,0.015397190977216518,0.002762898917952036,True,139,143,4
+validated_probable,aliases,buckets,1,1.0,0,0.0005364248813147839,False,139,139,0
+validated_probable,aliases,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.0004162454508398895,True,139,139,0
+validated_probable,aliases,buffaloes,1,1.0,0.0,0.00044209053519847307,True,139,139,0
+validated_probable,aliases,butter,6,6.0,0.01763430788899569,0.0014552221935220048,True,139,139,0
+validated_probable,aliases,camel's back,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,camels,17,22.0,0.054636517518389736,0.005429049333941464,True,139,144,5
+validated_probable,aliases,cartridges,1,1.0,0.0,0.00035858839611761263,True,139,139,0
+validated_probable,aliases,cash crops and pastoral goods,2,2.0,0.002173913043478261,0.0006803089332505501,True,139,140,1
+validated_probable,aliases,cash instead of cloth,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,chang-luk sheep,2,2.0,0.002173913043478261,0.0007194479165688361,True,139,140,1
+validated_probable,aliases,chang-pa goats,1,1.0,0.0,0.0003473528623374863,True,139,139,0
+validated_probable,aliases,chang-thang sheep's wool,1,1.0,0.0,0.000347319213564421,True,139,139,0
+validated_probable,aliases,charas,1,1.0,0.0,0.0003644059754762949,True,139,139,0
+validated_probable,aliases,chinu millet,1,1.0,0.0,0.00037634443808956953,True,139,139,0
+validated_probable,aliases,chronometers,2,2.0,0.00650754600936746,0.0007506055067760962,True,139,140,1
+validated_probable,aliases,cigarettes,2,2.0,0.002173913043478261,0.0007136098552116315,True,139,140,1
+validated_probable,aliases,cloth,3,3.0,0.0004406721473949556,0.0007628111784626743,True,139,139,0
+validated_probable,aliases,"cloth, chinese porcelain cups, and knives",1,1.0,0.0,0.00034307948356265263,True,139,139,0
+validated_probable,aliases,"cloth, cigarettes, sugar and a few other commodities",1,1.0,0.0,0.0004145585442634355,True,139,139,0
+validated_probable,aliases,clothes,2,2.0,0.00650754600936746,0.000645971951058899,True,139,140,1
+validated_probable,aliases,coarse wool,1,1.0,0.0,0.00042532727185667,True,139,139,0
+validated_probable,aliases,copper and brass vessels,1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,corn,2,2.0,0.002350946522896184,0.0005851216439755142,True,139,139,0
+validated_probable,aliases,cotton clothes,1,1.0,0.0,0.0004067852476440724,True,139,139,0
+validated_probable,aliases,cotton textiles and manufactured goods,1,1.0,0.0,0.00032221860485085423,True,139,139,0
+validated_probable,aliases,crops,2,2.0,0.002173913043478261,0.0007436097009187896,True,139,140,1
+validated_probable,aliases,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,cultivator,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,dairy produce,1,1.0,0.0,0.0003317073510873438,True,139,139,0
+validated_probable,aliases,dairy produce and meat,1,1.0,0.0,0.0003281244807617648,True,139,139,0
+validated_probable,aliases,dried apricots,2,2.0,0.001967305821299999,0.0005956151638725535,True,139,139,0
+validated_probable,aliases,enormous herds of yak and sheep,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,ferry-boat,4,4.0,0.016606599760895874,0.0011464431297855083,True,139,139,0
+validated_probable,aliases,fish,2,3.0,0.001701650081741864,0.0008900050947483992,True,139,139,0
+validated_probable,aliases,fuel,3,3.0,0.002173913043478261,0.0008781481420930956,True,139,140,1
+validated_probable,aliases,goats,5,5.0,0.0019156423520752656,0.0011683112766526977,True,139,139,0
+validated_probable,aliases,goods,2,3.0,0.0016696271903964585,0.0007695703709602855,True,139,139,0
+validated_probable,aliases,goods imported and expo.rtoa,1,1.0,0,0.0005004322972408566,False,139,139,0
+validated_probable,aliases,goose,3,3.0,0.0028751965890632713,0.0009322328935707223,True,139,140,1
+validated_probable,aliases,grain,22,24.0,0.05491636518985051,0.005629806865664437,True,139,146,7
+validated_probable,aliases,grain and cloth,1,1.0,0.0,0.00036446684304977087,True,139,139,0
+validated_probable,aliases,"grain, salt, and borrr",2,2.0,1.744187118175858e-05,0.0005233010787556935,True,139,139,0
+validated_probable,aliases,hair,1,1.0,0.0,0.00033000642049080687,True,139,139,0
+validated_probable,aliases,horses,9,9.0,0.011056686424654932,0.0023205193043581334,True,139,140,1
+validated_probable,aliases,indian salt,8,10.0,0.00925231964411257,0.0023377714441574,True,139,141,2
+validated_probable,aliases,indian tea,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,iron,1,1.0,0.0,0.00036890164328676753,True,139,139,0
+validated_probable,aliases,kashmiri goat,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,kashmiri shawl,1,1.0,0.0,0.0004666934146601285,True,139,139,0
+validated_probable,aliases,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,kiraiyakashi,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,livestock,5,5.0,0.0055605101046819995,0.0012423641244443777,True,139,140,1
+validated_probable,aliases,livestock and fuel,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,long dagger,1,1.0,0.0,0.00035875963142203906,True,139,139,0
+validated_probable,aliases,maize or millet,1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,manufactured goods,2,2.0,0.0043430950466007475,0.0007056447393729024,True,139,140,1
+validated_probable,aliases,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,meat,5,5.0,0.022564441491789437,0.0013978684786751972,True,139,141,2
+validated_probable,aliases,milk,1,1.0,0.0,0.00033000642049080687,True,139,139,0
+validated_probable,aliases,mining and minerals,1,1.0,0.0,0.0003301848139197677,True,139,139,0
+validated_probable,aliases,mules,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037936392021704364,True,139,139,0
+validated_probable,aliases,pack-horses,2,2.0,0.002173913043478261,0.000696511241058863,True,139,140,1
+validated_probable,aliases,pashm,5,6.0,0.010673370063572427,0.0016066604971932898,True,139,141,2
+validated_probable,aliases,porcelain cups,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,provisions,2,2.0,0.002173913043478261,0.0007164756967461178,True,139,140,1
+validated_probable,aliases,raw wool,1,1.0,0.0,0.00034410566304342034,True,139,139,0
+validated_probable,aliases,rib muscles of an old he-camel,1,1.0,0.0,0.00032832785042809676,True,139,139,0
+validated_probable,aliases,rice,3,3.0,0.0022630186884811504,0.000871866960281164,True,139,140,1
+validated_probable,aliases,rice and ice,1,1.0,0.0,0.00039106386139349004,True,139,139,0
+validated_probable,aliases,salt,41,54.0,0.18357052259501025,0.012598471047114894,True,139,153,14
+validated_probable,aliases,salter water,1,1.0,0.0,0.00039372232880610316,True,139,139,0
+validated_probable,aliases,semi-luxuries like tea and rice,1,1.0,0.0,0.000318172433846086,True,139,139,0
+validated_probable,aliases,sheep,7,9.0,0.00795812973553429,0.0021684222889382094,True,139,141,2
+validated_probable,aliases,sheep and goats,4,4.0,0.004744919799410253,0.001156432669811185,True,139,141,2
+validated_probable,aliases,sheep and goats or horses,1,1.0,0.0,0.00033305375040808163,True,139,139,0
+validated_probable,aliases,sheep-owners from chala,1,1.0,0.0,0.00037053533291449194,True,139,139,0
+validated_probable,aliases,soil,2,2.0,0.0012858263663131915,0.0005937201416786877,True,139,139,0
+validated_probable,aliases,spices,1,1.0,0.0,0.0003199146306289477,True,139,139,0
+validated_probable,aliases,sugar,1,1.0,0.0,0.0003199146306289477,True,139,139,0
+validated_probable,aliases,sugar candy,1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.00035024228111145894,True,139,139,0
+validated_probable,aliases,sugarcane and tobacco cultivation,1,1.0,0.0,0.00042928000002913683,True,139,139,0
+validated_probable,aliases,tarim ferry-boat,1,1.0,0,0.0006135845869107181,False,139,139,0
+validated_probable,aliases,tea,9,9.0,0.036482060708075525,0.0024778062226910895,True,139,143,4
+validated_probable,aliases,tea and home-brewed beer,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,tea and tobacco,1,1.0,0.0,0.000388502501110973,True,139,139,0
+validated_probable,aliases,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0004145585442634355,True,139,139,0
+validated_probable,aliases,tea-caravan,1,1.0,0.0,0.00034307948356265263,True,139,139,0
+validated_probable,aliases,the big ferry-boat,1,1.0,0.0,0.0003718736508110696,True,139,139,0
+validated_probable,aliases,the bodily warmth of camels,1,1.0,0.0,0.00035858839611761263,True,139,139,0
+validated_probable,aliases,the expedition (mainly meat),1,1.0,0.0,0.00035858839611761263,True,139,139,0
+validated_probable,aliases,"the horses, cattle, sheep and camels",1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,tibetan horses,1,1.0,0.0,0.0003539538303859698,True,139,139,0
+validated_probable,aliases,tibetan luxury goods,1,1.0,0.0,0.0004037365782832387,True,139,139,0
+validated_probable,aliases,tibetan salt,15,20.0,0.025171674615613187,0.004557501644642724,True,139,143,4
+validated_probable,aliases,tibetan wool,2,3.0,0.00650754600936746,0.0007928308570688224,True,139,140,1
+validated_probable,aliases,tibetan wool and woollen cloth,1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,tobacco,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,tonkuzlik (belt of wood),1,1.0,0.0,0.0003718736508110696,True,139,139,0
+validated_probable,aliases,trade goods,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,unrefined sugar,2,2.0,0.003250224724416899,0.0006348324969744273,True,139,139,0
+validated_probable,aliases,walnuts,1,1.0,0.0,0.0003667585210122471,True,139,139,0
+validated_probable,aliases,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00041921679532234035,True,139,139,0
+validated_probable,aliases,water of salt lakes,1,1.0,0.0,0.0003875843536989487,True,139,139,0
+validated_probable,aliases,wells,2,2.0,0,0.0009530414559203026,False,139,140,1
+validated_probable,aliases,wheat,1,1.0,0.0,0.00038387331769267465,True,139,139,0
+validated_probable,aliases,white radish,1,1.0,0.0,0.0003667585210122471,True,139,139,0
+validated_probable,aliases,wild camel,1,1.0,0.0,0.00042484240865334324,True,139,139,0
+validated_probable,aliases,wood,2,2.0,0,0.0010369373914058105,False,139,140,1
+validated_probable,aliases,"wood, milk, vegetables",1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,wooden tubes or buckets,1,1.0,0,0.0005364248813147839,False,139,139,0
+validated_probable,aliases,wool,10,10.0,0.013502503475203854,0.00222944340659509,True,139,139,0
+validated_probable,aliases,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.00036554466016667933,True,139,139,0
+validated_probable,aliases,woolen blankets,1,1.0,0.0,0.0003241570290810477,True,139,139,0
+validated_probable,aliases,woolen goods,1,1.0,0.0,0.00033273626970786035,True,139,139,0
+validated_probable,aliases,yak,15,16.0,0.07685652789844859,0.003956964229486993,True,139,144,5
+validated_probable,aliases,yak blood,1,1.0,0.0,0.0003478555560396201,True,139,139,0
+validated_probable,aliases,"yak, sheep and goats",1,1.0,0,0.0007987220447284345,False,139,139,0
+validated_probable,aliases,yak-caravan,1,1.0,0.0,0.00034307948356265263,True,139,139,0
+validated_probable,aliases,yak-dung,1,1.0,0,0.0006135845869107181,False,139,139,0
+validated_probable,aliases,yaks and horses,1,1.0,0.0,0.00034307948356265263,True,139,139,0
+validated_probable,normalized,28 pathi of salt and r50 in cash,1,1.0,0.0,0.00046162686867762877,True,131,131,0
+validated_probable,normalized,a few other commodities,1,1.0,0.0,0.0003587151138594576,True,131,131,0
+validated_probable,normalized,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004056106174936803,True,131,131,0
+validated_probable,normalized,animals,5,5.0,0.011318742747144858,0.0014017273459805983,True,131,133,2
+validated_probable,normalized,apricots,1,1.0,0.0,0.000363829941749549,True,131,131,0
+validated_probable,normalized,baggage animals,1,1.0,0.0,0.00033645318044279196,True,131,131,0
+validated_probable,normalized,barley,7,7.0,0.03084045908566614,0.001845516142876023,True,131,134,3
+validated_probable,normalized,beds,1,1.0,0.0,0.0004208653821209529,True,131,131,0
+validated_probable,normalized,best-quality pashm,1,1.0,0.0,0.00041792917009936286,True,131,131,0
+validated_probable,normalized,blankets,3,3.0,4.448658947982909e-05,0.0006601364697497883,True,131,131,0
+validated_probable,normalized,blue chinese cloth,1,1.0,0,0.0006176631374314958,False,131,131,0
+validated_probable,normalized,boat,8,10.0,0.01555915876490325,0.00272960496764586,True,131,135,4
+validated_probable,normalized,buckets,1,1.0,0,0.000538647715798082,False,131,131,0
+validated_probable,normalized,buckwheat,1,1.0,0.0,0.0004108523891006793,True,131,131,0
+validated_probable,normalized,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.00041666448837696373,True,131,131,0
+validated_probable,normalized,buffaloes,1,1.0,0.0,0.00044320500868757085,True,131,131,0
+validated_probable,normalized,butter,6,6.0,0.017392042524603656,0.0014287970593370085,True,131,131,0
+validated_probable,normalized,camel's back,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,camels,18,23.0,0.04926356751856039,0.005540642834206231,True,131,136,5
+validated_probable,normalized,cartridges,1,1.0,0.0,0.0003530013783800367,True,131,131,0
+validated_probable,normalized,cash crops and pastoral goods,2,2.0,0.0021208907741251328,0.000675071170818362,True,131,132,1
+validated_probable,normalized,cash instead of cloth,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,cattle,1,1.0,0.0,0.0003302850787344211,True,131,131,0
+validated_probable,normalized,chang-luk sheep,2,2.0,0.0021208907741251328,0.0006905378309893163,True,131,132,1
+validated_probable,normalized,chang-pa goats,1,1.0,0.0,0.000346111194740244,True,131,131,0
+validated_probable,normalized,chang-thang sheep's wool,1,1.0,0.0,0.000344950086713082,True,131,131,0
+validated_probable,normalized,charas,1,1.0,0.0,0.00036376323908345753,True,131,131,0
+validated_probable,normalized,chinese porcelain cups,1,1.0,0.0,0.00033645318044279196,True,131,131,0
+validated_probable,normalized,chinu millet,1,1.0,0.0,0.00037450497283051743,True,131,131,0
+validated_probable,normalized,chronometers,2,2.0,0.00038052095518779303,0.0006945248831794189,True,131,131,0
+validated_probable,normalized,cigarettes,3,3.0,0.0041697071373878935,0.0009076799789248259,True,131,132,1
+validated_probable,normalized,cloth,6,6.0,0.011965790705739505,0.0014024233489064216,True,131,131,0
+validated_probable,normalized,clothes,2,2.0,0.00634916346394148,0.0006381162185922014,True,131,132,1
+validated_probable,normalized,coarse wool,1,1.0,0.0,0.00041360080259310295,True,131,131,0
+validated_probable,normalized,copper and brass vessels,1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,corn,2,2.0,0.002334608419471068,0.0005768335556937969,True,131,131,0
+validated_probable,normalized,cotton clothes,1,1.0,0.0,0.000406020164401266,True,131,131,0
+validated_probable,normalized,cotton textiles and manufactured goods,1,1.0,0.0,0.0003192509361034824,True,131,131,0
+validated_probable,normalized,crops,2,2.0,0.0021208907741251328,0.0007415257099668663,True,131,132,1
+validated_probable,normalized,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,cultivator,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,dairy produce,2,2.0,0.0001249808255488372,0.0005124355825620578,True,131,131,0
+validated_probable,normalized,dried apricots,2,2.0,0.0016553668254771221,0.0005921084052522665,True,131,131,0
+validated_probable,normalized,enormous herds of yak and sheep,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,ferry-boat,4,4.0,0.008039821146674455,0.001127835073658139,True,131,131,0
+validated_probable,normalized,fish,2,3.0,0.0008617150696569279,0.000881173651006145,True,131,131,0
+validated_probable,normalized,fuel,4,4.0,0.004124526428070124,0.0010932459908581606,True,131,132,1
+validated_probable,normalized,goats,14,14.0,0.006252700581945759,0.002815923591089988,True,131,131,0
+validated_probable,normalized,goods,2,3.0,0.0015746282605337918,0.0007555789892321071,True,131,131,0
+validated_probable,normalized,goods imported and expo.rtoa,1,1.0,0,0.0005044203982894758,False,131,131,0
+validated_probable,normalized,goose,3,3.0,0.00269743759470273,0.0009233868832938312,True,131,132,1
+validated_probable,normalized,grain,23,25.0,0.05080079819099669,0.005670231176810578,True,131,137,6
+validated_probable,normalized,"grain, salt, and borrr",2,2.0,3.933210887531477e-06,0.0004685406010833898,True,131,131,0
+validated_probable,normalized,hair,1,1.0,0.0,0.0003201117203796021,True,131,131,0
+validated_probable,normalized,home-brewed beer,1,1.0,0.0,0.0004196183890410667,True,131,131,0
+validated_probable,normalized,horses,11,11.0,0.03291342412595157,0.0026777624296010385,True,131,132,1
+validated_probable,normalized,indian salt,8,10.0,0.008657778629117445,0.002309740860173051,True,131,133,2
+validated_probable,normalized,indian tea,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,iron,1,1.0,0.0,0.00036482411408564775,True,131,131,0
+validated_probable,normalized,kashmiri goat,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,kashmiri shawl,1,1.0,0.0,0.00046660495939951255,True,131,131,0
+validated_probable,normalized,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,kiraiyakashi,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,knives,1,1.0,0.0,0.00033645318044279196,True,131,131,0
+validated_probable,normalized,livestock,6,6.0,0.010122455400013419,0.001461432594614484,True,131,132,1
+validated_probable,normalized,long dagger,1,1.0,0.0,0.00035679810008046716,True,131,131,0
+validated_probable,normalized,maize or millet,1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,manufactured goods,2,2.0,0.004237278595438959,0.0007034989827413707,True,131,132,1
+validated_probable,normalized,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,meat,6,6.0,0.030614727456367452,0.0015493491237643998,True,131,133,2
+validated_probable,normalized,milk,2,2.0,0.012657800352581206,0.0006281988753450366,True,131,132,1
+validated_probable,normalized,mining and minerals,1,1.0,0.0,0.0003273083762707813,True,131,131,0
+validated_probable,normalized,mufflers,2,2.0,3.933210887531477e-06,0.0004685406010833898,True,131,131,0
+validated_probable,normalized,mules,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,oats,1,1.0,0.0,0.0004108523891006793,True,131,131,0
+validated_probable,normalized,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037428021752632627,True,131,131,0
+validated_probable,normalized,other basic necessities,1,1.0,0.0,0.0003754608479439561,True,131,131,0
+validated_probable,normalized,other woolen goods,2,2.0,3.933210887531477e-06,0.0004685406010833898,True,131,131,0
+validated_probable,normalized,pack-horses,2,2.0,0.0021208907741251328,0.0006863101101848464,True,131,132,1
+validated_probable,normalized,pashm,5,6.0,0.010303346411453314,0.0015963019422103484,True,131,133,2
+validated_probable,normalized,porcelain cups,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,provisions,3,3.0,0.011756561150688844,0.0009921973565782697,True,131,132,1
+validated_probable,normalized,raw wool,1,1.0,0.0,0.00033722420573311046,True,131,131,0
+validated_probable,normalized,rib muscles of an old he-camel,1,1.0,0.0,0.0003268995113054374,True,131,131,0
+validated_probable,normalized,rice,3,3.0,0.0022096473528750264,0.0008622633501361506,True,131,132,1
+validated_probable,normalized,rice and ice,1,1.0,0.0,0.0003871205350964524,True,131,131,0
+validated_probable,normalized,salt,41,54.0,0.1703624606104545,0.012351205262277709,True,131,145,14
+validated_probable,normalized,salter water,1,1.0,0.0,0.00039253068146240954,True,131,131,0
+validated_probable,normalized,semi-luxuries like tea and rice,1,1.0,0.0,0.00031426862878108,True,131,131,0
+validated_probable,normalized,sheep,17,19.0,0.025014294666924522,0.0039722369749076334,True,131,133,2
+validated_probable,normalized,sheep and goats or horses,1,1.0,0.0,0.00032946698113326664,True,131,131,0
+validated_probable,normalized,sheep-owners from chala,1,1.0,0.0,0.00037024092048960737,True,131,131,0
+validated_probable,normalized,soil,2,2.0,0.0012191289080671801,0.0005903403821037623,True,131,131,0
+validated_probable,normalized,spices,1,1.0,0.0,0.0003152418476969488,True,131,131,0
+validated_probable,normalized,sugar,2,2.0,0.0006636089535881213,0.0005540528848177973,True,131,131,0
+validated_probable,normalized,sugar candy,1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003454095147503215,True,131,131,0
+validated_probable,normalized,sugarcane and tobacco cultivation,1,1.0,0.0,0.00043178987707286824,True,131,131,0
+validated_probable,normalized,sweaters,2,2.0,3.933210887531477e-06,0.0004685406010833898,True,131,131,0
+validated_probable,normalized,tarim ferry-boat,1,1.0,0,0.0006176631374314958,False,131,131,0
+validated_probable,normalized,tea,11,11.0,0.047378938664406234,0.0029580100412109683,True,131,135,4
+validated_probable,normalized,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.0003587151138594576,True,131,131,0
+validated_probable,normalized,tea-caravan,1,1.0,0.0,0.00033645318044279196,True,131,131,0
+validated_probable,normalized,the big ferry-boat,1,1.0,0.0,0.0003715814287226032,True,131,131,0
+validated_probable,normalized,the bodily warmth of camels,1,1.0,0.0,0.0003530013783800367,True,131,131,0
+validated_probable,normalized,the expedition (mainly meat),1,1.0,0.0,0.0003530013783800367,True,131,131,0
+validated_probable,normalized,tibetan horses,1,1.0,0.0,0.000348356535679028,True,131,131,0
+validated_probable,normalized,tibetan luxury goods,1,1.0,0.0,0.000400780626063475,True,131,131,0
+validated_probable,normalized,tibetan salt,15,20.0,0.02412000780802849,0.004482749955581402,True,131,135,4
+validated_probable,normalized,tibetan wool,3,4.0,0.00634916346394148,0.0009921567165362606,True,131,132,1
+validated_probable,normalized,tobacco,2,2.0,0.0021208907741251328,0.0007444989388404039,True,131,132,1
+validated_probable,normalized,tonkuzlik (belt of wood),1,1.0,0.0,0.0003715814287226032,True,131,131,0
+validated_probable,normalized,trade goods,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0007993605115907274,False,131,131,0
+validated_probable,normalized,unrefined sugar,2,2.0,0.0031712045173622606,0.0006302748422582921,True,131,131,0
+validated_probable,normalized,vegetables,1,1.0,0.0,0.0004279912317040436,True,131,131,0
+validated_probable,normalized,walnuts,1,1.0,0.0,0.000363829941749549,True,131,131,0
+validated_probable,normalized,warm clothes,1,1.0,0.0,0.0004208653821209529,True,131,131,0
+validated_probable,normalized,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.00041647138356136075,True,131,131,0
+validated_probable,normalized,water of salt lakes,1,1.0,0.0,0.0003871362095626771,True,131,131,0
+validated_probable,normalized,wells,2,2.0,0,0.0009573913548575548,False,131,132,1
+validated_probable,normalized,wheat,1,1.0,0.0,0.0003823479143820136,True,131,131,0
+validated_probable,normalized,white radish,1,1.0,0.0,0.000363829941749549,True,131,131,0
+validated_probable,normalized,wild camel,1,1.0,0.0,0.00042389117728609046,True,131,131,0
+validated_probable,normalized,wood,3,3.0,0.006353666416752786,0.0011876123864596963,True,131,133,2
+validated_probable,normalized,wooden tubes or buckets,1,1.0,0,0.000538647715798082,False,131,131,0
+validated_probable,normalized,wooden wares,1,1.0,0.0,0.0003754608479439561,True,131,131,0
+validated_probable,normalized,wool,12,12.0,0.014359103293141644,0.0024995788945717965,True,131,131,0
+validated_probable,normalized,woolen blankets,1,1.0,0.0,0.0003144803184827611,True,131,131,0
+validated_probable,normalized,woolen goods,1,1.0,0.0,0.00032928188770241955,True,131,131,0
+validated_probable,normalized,woollen cloth,1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,yak,16,18.0,0.07374248515655729,0.004238973055008794,True,131,136,5
+validated_probable,normalized,yak blood,1,1.0,0.0,0.0003441587545956352,True,131,131,0
+validated_probable,normalized,yak-caravan,1,1.0,0.0,0.00033645318044279196,True,131,131,0
+validated_probable,normalized,yak-dung,1,1.0,0,0.0006176631374314958,False,131,131,0
+validated_probable,pooled_salt,28 pathi of salt and r50 in cash,1,1.0,0.0,0.0004623614969681693,True,131,131,0
+validated_probable,pooled_salt,a few other commodities,1,1.0,0.0,0.00035930371875211566,True,131,131,0
+validated_probable,pooled_salt,"agricultural advances, chiefly seed-grain",1,1.0,0.0,0.0004062420900237714,True,131,131,0
+validated_probable,pooled_salt,animals,5,5.0,0.011018954313477441,0.0014035937742410522,True,131,133,2
+validated_probable,pooled_salt,apricots,1,1.0,0.0,0.00036413443467295654,True,131,131,0
+validated_probable,pooled_salt,baggage animals,1,1.0,0.0,0.00033682761863495944,True,131,131,0
+validated_probable,pooled_salt,barley,7,7.0,0.03140292458140376,0.00184623815695856,True,131,134,3
+validated_probable,pooled_salt,beds,1,1.0,0.0,0.000421522819485849,True,131,131,0
+validated_probable,pooled_salt,best-quality pashm,1,1.0,0.0,0.00041858813246035807,True,131,131,0
+validated_probable,pooled_salt,blankets,3,3.0,4.467599470286144e-05,0.0006608745061087351,True,131,131,0
+validated_probable,pooled_salt,blue chinese cloth,1,1.0,0,0.0006186521896931954,False,131,131,0
+validated_probable,pooled_salt,boat,8,10.0,0.015565769039636827,0.0027339070956572116,True,131,135,4
+validated_probable,pooled_salt,buckets,1,1.0,0,0.0005395102421644521,False,131,131,0
+validated_probable,pooled_salt,buckwheat,1,1.0,0.0,0.0004114163802704596,True,131,131,0
+validated_probable,pooled_salt,"buckwheat, turnips, or other vegetables",1,1.0,0.0,0.00041715315218015527,True,131,131,0
+validated_probable,pooled_salt,buffaloes,1,1.0,0.0,0.00044390168031752916,True,131,131,0
+validated_probable,pooled_salt,butter,6,6.0,0.016802475127025335,0.0014330104975224754,True,131,131,0
+validated_probable,pooled_salt,camel's back,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,camels,18,23.0,0.04901199212417571,0.005549114773995325,True,131,136,5
+validated_probable,pooled_salt,cartridges,1,1.0,0.0,0.00035354288576780804,True,131,131,0
+validated_probable,pooled_salt,cash crops and pastoral goods,2,2.0,0.0021253985122210413,0.0006761481895228434,True,131,132,1
+validated_probable,pooled_salt,cash instead of cloth,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,"cash, a musk deer, a yak-tail, a pony and a hawk",1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,cattle,1,1.0,0.0,0.0003307634834144285,True,131,131,0
+validated_probable,pooled_salt,chang-luk sheep,2,2.0,0.0021253985122210413,0.0006915936720447729,True,131,132,1
+validated_probable,pooled_salt,chang-pa goats,1,1.0,0.0,0.00034664950234483547,True,131,131,0
+validated_probable,pooled_salt,chang-thang sheep's wool,1,1.0,0.0,0.0003454761820327367,True,131,131,0
+validated_probable,pooled_salt,charas,1,1.0,0.0,0.00036428083441392134,True,131,131,0
+validated_probable,pooled_salt,chinese porcelain cups,1,1.0,0.0,0.00033682761863495944,True,131,131,0
+validated_probable,pooled_salt,chinu millet,1,1.0,0.0,0.00037471253769420516,True,131,131,0
+validated_probable,pooled_salt,chronometers,2,2.0,0.00037829724785656685,0.0006955763111401142,True,131,131,0
+validated_probable,pooled_salt,cigarettes,3,3.0,0.004083029580046762,0.0009090923568084679,True,131,132,1
+validated_probable,pooled_salt,cloth,6,6.0,0.010688389352625262,0.001404005574292897,True,131,131,0
+validated_probable,pooled_salt,clothes,2,2.0,0.006362629163180862,0.0006395862930512409,True,131,132,1
+validated_probable,pooled_salt,coarse wool,1,1.0,0.0,0.0004142416347086225,True,131,131,0
+validated_probable,pooled_salt,copper and brass vessels,1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,corn,2,2.0,0.002328279025299344,0.0005776717318298952,True,131,131,0
+validated_probable,pooled_salt,cotton clothes,1,1.0,0.0,0.0004066657507313961,True,131,131,0
+validated_probable,pooled_salt,cotton textiles and manufactured goods,1,1.0,0.0,0.0003208793620451108,True,131,131,0
+validated_probable,pooled_salt,crops,2,2.0,0.0021253985122210413,0.0007426635360001941,True,131,132,1
+validated_probable,pooled_salt,"crops of barley, buckwheat, and rod oats",1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,cultivator,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,dairy produce,2,2.0,0.0001198026005652893,0.0005131214811398414,True,131,131,0
+validated_probable,pooled_salt,dried apricots,2,2.0,0.0016534160426500992,0.0005930208268094844,True,131,131,0
+validated_probable,pooled_salt,enormous herds of yak and sheep,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,ferry-boat,4,4.0,0.008483958063365472,0.0011292740388429276,True,131,131,0
+validated_probable,pooled_salt,fish,2,3.0,0.0008649200830447582,0.0008824971199805476,True,131,131,0
+validated_probable,pooled_salt,fuel,4,4.0,0.00407182487150798,0.001094920107736479,True,131,132,1
+validated_probable,pooled_salt,goats,14,14.0,0.0059222040190689985,0.0028188477753700496,True,131,131,0
+validated_probable,pooled_salt,goods,2,3.0,0.001580533816893958,0.00075630039756759,True,131,131,0
+validated_probable,pooled_salt,goods imported and expo.rtoa,1,1.0,0,0.0005052281171017889,False,131,131,0
+validated_probable,pooled_salt,goose,3,3.0,0.002704155078722654,0.0009247316838267497,True,131,132,1
+validated_probable,pooled_salt,grain,23,25.0,0.048176931676254836,0.005689251486850159,True,131,137,6
+validated_probable,pooled_salt,"grain, salt, and borrr",2,2.0,3.94995684837264e-06,0.0004690684959618306,True,131,131,0
+validated_probable,pooled_salt,hair,1,1.0,0.0,0.00032057329649532834,True,131,131,0
+validated_probable,pooled_salt,home-brewed beer,1,1.0,0.0,0.00042025939608470646,True,131,131,0
+validated_probable,pooled_salt,horses,11,11.0,0.03258200486606761,0.002681523504852072,True,131,132,1
+validated_probable,pooled_salt,indian tea,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,iron,1,1.0,0.0,0.0003651462160553321,True,131,131,0
+validated_probable,pooled_salt,kashmiri goat,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,kashmiri shawl,1,1.0,0.0,0.00046724242590835777,True,131,131,0
+validated_probable,pooled_salt,kiraiya-kash; way of life of the kiraiyakash,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,kiraiyakashi,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,knives,1,1.0,0.0,0.00033682761863495944,True,131,131,0
+validated_probable,pooled_salt,livestock,6,6.0,0.009217232014643209,0.0014632170589718623,True,131,132,1
+validated_probable,pooled_salt,long dagger,1,1.0,0.0,0.0003571137987835573,True,131,131,0
+validated_probable,pooled_salt,maize or millet,1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,manufactured goods,2,2.0,0.004246274899947995,0.0007042601478304259,True,131,132,1
+validated_probable,pooled_salt,"mating of male yak and cows, or female yak and khirkoo bulls",1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,meat,6,6.0,0.029895965323138235,0.0015516040407886093,True,131,133,2
+validated_probable,pooled_salt,milk,2,2.0,0.012684559205914938,0.0006291436902173062,True,131,132,1
+validated_probable,pooled_salt,mining and minerals,1,1.0,0.0,0.0003278059939969942,True,131,131,0
+validated_probable,pooled_salt,mufflers,2,2.0,3.94995684837264e-06,0.0004690684959618306,True,131,131,0
+validated_probable,pooled_salt,mules,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,oats,1,1.0,0.0,0.0004114163802704596,True,131,131,0
+validated_probable,pooled_salt,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037482109110063665,True,131,131,0
+validated_probable,pooled_salt,other basic necessities,1,1.0,0.0,0.000375939246418275,True,131,131,0
+validated_probable,pooled_salt,other woolen goods,2,2.0,3.94995684837264e-06,0.0004690684959618306,True,131,131,0
+validated_probable,pooled_salt,pack-horses,2,2.0,0.0021253985122210413,0.0006871485851149936,True,131,132,1
+validated_probable,pooled_salt,pashm,5,6.0,0.010138306590588533,0.001598748627685332,True,131,133,2
+validated_probable,pooled_salt,porcelain cups,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,provisions,3,3.0,0.011607909880910547,0.00099369225404526,True,131,132,1
+validated_probable,pooled_salt,raw wool,1,1.0,0.0,0.0003386405910278404,True,131,131,0
+validated_probable,pooled_salt,rib muscles of an old he-camel,1,1.0,0.0,0.0003274152602142382,True,131,131,0
+validated_probable,pooled_salt,rice,3,3.0,0.0021899402626762523,0.0008623092557628547,True,131,132,1
+validated_probable,pooled_salt,rice and ice,1,1.0,0.0,0.00038771993967380515,True,131,131,0
+validated_probable,pooled_salt,salt,59,78.0,0.2353026266532748,0.017754447197083082,True,131,152,21
+validated_probable,pooled_salt,salter water,1,1.0,0.0,0.0003927751194842591,True,131,131,0
+validated_probable,pooled_salt,semi-luxuries like tea and rice,1,1.0,0.0,0.00031353013653471237,True,131,131,0
+validated_probable,pooled_salt,sheep,17,19.0,0.023996824246936877,0.003975567047444018,True,131,133,2
+validated_probable,pooled_salt,sheep and goats or horses,1,1.0,0.0,0.00032983246632780445,True,131,131,0
+validated_probable,pooled_salt,sheep-owners from chala,1,1.0,0.0,0.0003708355840540357,True,131,131,0
+validated_probable,pooled_salt,soil,2,2.0,0.001185935223796712,0.0005911902799695427,True,131,131,0
+validated_probable,pooled_salt,spices,1,1.0,0.0,0.0003154309565236935,True,131,131,0
+validated_probable,pooled_salt,sugar,2,2.0,0.000459632113811953,0.0005546385984143199,True,131,131,0
+validated_probable,pooled_salt,sugar candy,1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,"sugar, tea, stearine candles, petroleum, leather trunks, saddles, and so forth",1,1.0,0.0,0.0003459349741677502,True,131,131,0
+validated_probable,pooled_salt,sugarcane and tobacco cultivation,1,1.0,0.0,0.00043247728756449035,True,131,131,0
+validated_probable,pooled_salt,sweaters,2,2.0,3.94995684837264e-06,0.0004690684959618306,True,131,131,0
+validated_probable,pooled_salt,tarim ferry-boat,1,1.0,0,0.0006186521896931954,False,131,131,0
+validated_probable,pooled_salt,tea,11,11.0,0.04664262635751071,0.0029621584208293617,True,131,135,4
+validated_probable,pooled_salt,"tea, tibetan boots and coats, leather belts with pockets and similar goods",1,1.0,0.0,0.00035930371875211566,True,131,131,0
+validated_probable,pooled_salt,tea-caravan,1,1.0,0.0,0.00033682761863495944,True,131,131,0
+validated_probable,pooled_salt,the big ferry-boat,1,1.0,0.0,0.0003721717419690249,True,131,131,0
+validated_probable,pooled_salt,the bodily warmth of camels,1,1.0,0.0,0.00035354288576780804,True,131,131,0
+validated_probable,pooled_salt,the expedition (mainly meat),1,1.0,0.0,0.00035354288576780804,True,131,131,0
+validated_probable,pooled_salt,tibetan horses,1,1.0,0.0,0.00034886972393771253,True,131,131,0
+validated_probable,pooled_salt,tibetan luxury goods,1,1.0,0.0,0.000401354694584676,True,131,131,0
+validated_probable,pooled_salt,tibetan wool,3,4.0,0.006362629163180862,0.0009933105020610423,True,131,132,1
+validated_probable,pooled_salt,tobacco,2,2.0,0.0021253985122210413,0.0007456501523196466,True,131,132,1
+validated_probable,pooled_salt,tonkuzlik (belt of wood),1,1.0,0.0,0.0003721717419690249,True,131,131,0
+validated_probable,pooled_salt,trade goods,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,tsakhalho: salt production and the preservation of a catholic church,1,1.0,0,0.0008006405124099279,False,131,131,0
+validated_probable,pooled_salt,unrefined sugar,2,2.0,0.0031779229882198654,0.000631265827261906,True,131,131,0
+validated_probable,pooled_salt,vegetables,1,1.0,0.0,0.00042866647058346723,True,131,131,0
+validated_probable,pooled_salt,walnuts,1,1.0,0.0,0.00036413443467295654,True,131,131,0
+validated_probable,pooled_salt,warm clothes,1,1.0,0.0,0.000421522819485849,True,131,131,0
+validated_probable,pooled_salt,"warm, high-altitude clothing of western manufacture",1,1.0,0.0,0.000417127266695159,True,131,131,0
+validated_probable,pooled_salt,water of salt lakes,1,1.0,0.0,0.000387627239647911,True,131,131,0
+validated_probable,pooled_salt,wells,2,2.0,0,0.0009589244074674151,False,131,132,1
+validated_probable,pooled_salt,wheat,1,1.0,0.0,0.0003829426291094778,True,131,131,0
+validated_probable,pooled_salt,white radish,1,1.0,0.0,0.00036413443467295654,True,131,131,0
+validated_probable,pooled_salt,wild camel,1,1.0,0.0,0.00042456732783996225,True,131,131,0
+validated_probable,pooled_salt,wood,3,3.0,0.0063671512876749495,0.0011894996420053503,True,131,133,2
+validated_probable,pooled_salt,wooden tubes or buckets,1,1.0,0,0.0005395102421644521,False,131,131,0
+validated_probable,pooled_salt,wooden wares,1,1.0,0.0,0.000375939246418275,True,131,131,0
+validated_probable,pooled_salt,wool,12,12.0,0.01194584167460318,0.002502882772991696,True,131,131,0
+validated_probable,pooled_salt,woolen blankets,1,1.0,0.0,0.0003147453128283271,True,131,131,0
+validated_probable,pooled_salt,woolen goods,1,1.0,0.0,0.0003298094775957504,True,131,131,0
+validated_probable,pooled_salt,woollen cloth,1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,yak,16,18.0,0.07017208440878717,0.004244600116675131,True,131,136,5
+validated_probable,pooled_salt,yak blood,1,1.0,0.0,0.00034469615339199916,True,131,131,0
+validated_probable,pooled_salt,yak-caravan,1,1.0,0.0,0.00033682761863495944,True,131,131,0
+validated_probable,pooled_salt,yak-dung,1,1.0,0,0.0006186521896931954,False,131,131,0

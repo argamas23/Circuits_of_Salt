@@ -283,6 +283,21 @@ def normalize_edges(edge_rows: dict, classify, output: Path) -> dict:
 
 
 def self_check() -> None:
+    for label, target in {
+        "q e tibetans": "tibetans",
+        "tibetan populations": "tibetans",
+        "champas": "chang-pa",
+        "thakali traders": "thakali traders and family",
+        "thakali families": "thakali traders and family",
+        "thakalis": "thakali traders and family",
+        "thakali merchants": "thakali traders and family",
+    }.items():
+        for scenario in SCENARIOS:
+            expected = label if scenario == "legacy" else target
+            assert normalize_entity(label, scenario) == [expected], (label, scenario)
+        assert CANONICAL_TYPES[target] == "GROUP", label
+    assert normalize_entity("tibetan changpas") == ["tibetan changpas"]
+    assert normalize_entity("tarali traders") == ["tarali traders"]
     assert normalize_entity("The Camels") == ["camels"]
     assert normalize_entity("camel") == ["camels"]
     assert normalize_entity("Sheep and Goats") == ["sheep", "goats"]

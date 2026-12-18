@@ -3,6 +3,12 @@
 Last verified: 2026-11-29. Status: writer/reader source and stored headers inspected;
 historical meaning and regeneration not independently verified.
 
+Category correction verified: 2026-12-18 by rebuild, embedded-data assertions
+and viewer regression checks; unrelated contracts retain their earlier scope.
+
+Approved merges verified: 2026-12-18 by exact before/after endpoint projection,
+weight/evidence/provenance checks and rebuilt viewer payloads.
+
 Persistence is TXT, CSV, JSON/JSONL and embedded HTML JSON; no database migration
 layer exists. Follow writer code when stored legacy data has a smaller schema.
 See [modules](modules.md) for the producers and [decisions](decisions.md) for limits.
@@ -32,6 +38,19 @@ guaranteed input-validation properties.
 ## Entity and relation models
 
 Five types are used: `PERSON`, `GROUP`, `LOCATION`, `COMMODITY`, `CONCEPT`.
+The user-reviewed salt-neighbour categories are explicit in
+`ENTITY_TYPE_OVERRIDES` in [graph_rules.py](../pipeline/graph_rules.py):
+government of nepal (and its nepal government alias) is `CONCEPT`;
+tarangpurians, thakalis, purangbas, newars and tibetan populations are `GROUP`;
+jang bahadur rana and ma bufang are `PERSON`. Subsequent requested corrections
+make chinese authorities and chinese government `CONCEPT`, and the desert
+`LOCATION`. The alias row in
+[normalization rules](../pipeline/entity_normalization_rules.csv) also assigns
+government of nepal to `CONCEPT`, consistent with `CANONICAL_TYPES` in
+[normalize_entities.py](../pipeline/normalize_entities.py). These are requested
+research classifications, not independent historical verification. See
+[decisions](decisions.md) and [health](documentation-health.md).
+
 [cleaned_entities.json](../pipeline/outputs/cleaned_entities.json) is an array;
 the rebuild writer emits `entity,type,circuit,confidence`. Its confidence is 1.0
 for salt-component nodes and 0.8 otherwise, not calibrated NER certainty.
@@ -44,6 +63,17 @@ single canonical targets, allowed actions and consistent canonical types.
 Lexical keys use NFKC, lowercase, normalized typography and whitespace.
 Known explicit AND lists can produce multiple endpoints; cross-products inherit
 the original assertion weight, and resulting self-loops are omitted.
+
+Approved actor merges in that table map q e tibetans and tibetan populations to
+tibetans, and champas to chang-pa. Thakali traders, families and thakalis map to the `GROUP` canonical ID
+`thakali traders and family`; the existing thakali merchants alias follows that
+grouping. `rebuild_graph.main` displays it as **Thakali Traders and Family**,
+while IDs and CSV endpoints retain the normal lowercase convention. Original
+assertions preserve the merchant/household/community wording and source evidence.
+The Tibetan population merge is a user-requested grouping; it does not resolve
+the monopoly subject/predicate errors flagged in [health](documentation-health.md).
+Tibetan Changpas and Tarali traders remain separate. See the applied subset of
+the [merge review](decisions.md#salt-neighbour-merge-review-2026-12-18).
 
 Relation vocabularies differ by stage:
 
@@ -93,9 +123,8 @@ decisions belong in the rule table rather than edits to generated CSVs.
 
 ## Why normalization can increase relation counts
 
-Last verified: 2026-12-02. Status: current normalization functions executed in
-memory on the saved baseline; resulting assertion keys match production exactly.
-No artifacts were regenerated.
+Last verified: 2026-12-18. Status: normalization functions executed on the saved
+baseline; resulting assertion keys match rebuilt production exactly.
 
 `normalize_entity`/`normalize_rows` in
 [normalize_entities.py](../pipeline/normalize_entities.py) perform both alias
@@ -106,34 +135,34 @@ recomputation gives:
 | Stage | Expanded assertion rows | Unique directed relation keys |
 | --- | ---: | ---: |
 | Before this normalization stage | 1,475 | 1,475 |
-| Aliases only | 1,474 | 1,469 |
-| Aliases plus list decomposition | 1,517 | 1,511 |
+| Aliases only | 1,474 | 1,466 |
+| Aliases plus list decomposition | 1,517 | 1,508 |
 
 Twenty baseline records expand to multiple assertions, adding 43 rows; one
-self-loop is omitted, then six duplicate normalized keys aggregate. Thus
-1,475 - 1 + 43 - 6 = 1,511. An endpoint such as `tea and tobacco` becomes two
+self-loop is omitted, then nine duplicate normalized keys aggregate. Thus
+1,475 - 1 + 43 - 9 = 1,508. An endpoint such as `tea and tobacco` becomes two
 commodity endpoints with the same original relation/evidence; when both endpoints
 split, the implementation emits their cross-product. This increases represented
 relations without providing additional independent source evidence.
 
 The stored [sensitivity table](../pipeline/outputs/normalization_sensitivity.csv)
-reports validated simple-graph links changing from 1,184 (legacy) to 1,175
-(aliases) to 1,206 (aliases plus splitting), while validated nodes change from
-1,171 to 1,117 to 1,117. Merging alone reduces links; list decomposition more
+reports validated simple-graph links changing from 1,184 (legacy) to 1,170
+(aliases) to 1,201 (aliases plus splitting), while validated nodes change from
+1,171 to 1,113 to 1,113. Merging alone reduces links; list decomposition more
 than offsets that reduction. These graph links differ from CSV relation records.
 See [decisions](decisions.md#abstract-number-check-2026-12-02) and
 [health](documentation-health.md) for snapshot/evidence limitations.
 
 ## Viewer degree
 
-Last verified: 2026-12-02. Status: source-inspected and embedded viewer data
-counted; no browser execution or regeneration.
+Last verified: 2026-12-18. Status: rebuilt embedded viewer data counted and
+checked against the requested endpoint merges; Node presentation checks passed.
 
 Viewer `degree` counts incident directed relation rows, not distinct neighbours:
 [rebuild_graph.graph_stats](../pipeline/rebuild_graph.py) increments each endpoint
 once per `(source, relation, target)` key. In the inspected
-[Cytoscape viewer](../pipeline/network_cytoscape.html), Salt has 52 incident edges
-and 47 distinct neighbours; five neighbours each have two relation rows. This
+[Cytoscape viewer](../pipeline/network_cytoscape.html), Salt has 49 incident edges
+and 42 distinct neighbours, or 43 nodes including salt. This
 differs from the simple-graph degree used by analysis below. See also
 [architecture](architecture.md#static-viewers).
 

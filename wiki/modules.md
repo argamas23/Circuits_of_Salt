@@ -2,8 +2,30 @@
 
 Last verified: 2026-11-29. Status: source-inspected; module execution not tested.
 
+Category correction checked: 2026-12-18 by rebuild and assertions across all four
+viewer payloads. `rebuild_graph.self_check` exercises the reviewed neighbour
+types against stale input types and checks canonical-type agreement. Other
+module contracts retain their previous verification scope; see
+[data models](data-models.md) and [workflows](workflows.md).
+
+Subsequent checks on the same date cover chinese authorities/government as
+`CONCEPT`, the desert as `LOCATION`, and normalization of tibetan populations
+into tibetans. The original source-attribution issue remains documented in
+[health](documentation-health.md).
+
+Merge checks: 2026-12-18. `normalize_entities.self_check` covers approved actor
+aliases, canonical `GROUP` types, unchanged legacy scenarios and preserved
+Tibetan Changpa/Tarali distinctions. `rebuild_graph.main` uses the requested
+Thakali display name while retaining lowercase IDs. Before/after assertions
+check exact endpoint projection, aggregated weights and original provenance.
+
 Browser presentation sizing verified: 2026-12-01, automated Node checks and
 headless Chrome zoom/export checks; other modules retain their earlier scope.
+
+Embedded PNG legend export verified: 2026-12-18 by Node regression checks and
+native Chrome canvas composition/PNG rendering with deterministic harness callbacks.
+The fixture substitutes canvas reuse for bitmap decoding; native Blob decoding
+and operating-system downloads were not exercised.
 
 This is the first-party Python inventory. Paths link to implementations; symbol
 names locate the relevant behavior without brittle line numbers. Data contracts
@@ -47,6 +69,7 @@ are in [data models](data-models.md), invocation sequences in [workflows](workfl
 | [add_figure_legends.py](../figures/paper_pngs/add_figure_legends.py) | `font`, `add_legend`; Pillow legend overlay, copies legacy source PNGs if found, otherwise rewrites PNGs in place. Executes its file loop at import. Legacy root calculation needs review before use. |
 | [vis viewer](../pipeline/network_visualization.html), [Cytoscape viewer](../pipeline/network_cytoscape.html), [CSS](../pipeline/network_visualization.css) | Embedded graph data, event handlers and styling. Cytoscape `buildPaperView`, `runLayout`, `exportPng`, `stepComponentDrag`; `showPresentation`/`updatePresentationScale` keep highlighted nodes and labels readable on zoom; `spreadPresentationNodes`/`findPresentationOffset` move each highlighted node together with its attached label as a collision-free block. `presentationPositions` preserves the original layout for zoom recalculation and `clearHighlight` restoration. The [output copy](../pipeline/outputs/network_cytoscape.html) carries the same behavior. See [architecture](architecture.md). |
 | [cytoscape_presentation.cjs](../pipeline/tests/cytoscape_presentation.cjs) | Node assert checks against both viewer files using bundled Cytoscape: presentation membership, minimum screen sizes, node/label block collision geometry, no cumulative zoom drift, original-position restoration and unchanged data. No external dependencies or research pipeline execution. |
+| [cytoscape_export.cjs](../pipeline/tests/cytoscape_export.cjs) | Checks `drawExportLegend`/`exportPng` in both Cytoscape copies: one PNG download, overlay geometry and unchanged output dimensions for narrow/wide/tall graphs and a 13-relation key, compact two-column node-type/relation key including connects_to, reused entity palette, research focus, omitted circuit key/notes, hidden-element exclusion, Blob URL/bitmap cleanup, decode/encoding failure cleanup and restored data/positions. Browser APIs are mocked; native canvas composition was checked separately. |
 
 Bundled third-party JS under [pipeline/lib/](../pipeline/lib/) is a runtime asset,
 not project-authored logic. Legacy Ladakh HTML/JS/XML under

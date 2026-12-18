@@ -366,6 +366,18 @@ def self_check() -> None:
     embedded = rendered.split("\n", 1)[1].rsplit("\n", 1)[0]
     assert json.loads(embedded) == payload and "</script>" not in embedded
     stale_types = {
+        "chinese authorities": "GROUP",
+        "chinese government": "GROUP",
+        "the desert": "CONCEPT",
+        "government of nepal": "GROUP",
+        "nepal government": "GROUP",
+        "tarangpurians": "CONCEPT",
+        "thakalis": "CONCEPT",
+        "purangbas": "CONCEPT",
+        "newars": "CONCEPT",
+        "tibetan populations": "LOCATION",
+        "jang bahadur rana": "CONCEPT",
+        "ma bufang": "CONCEPT",
         "supreme affairs of tibet": "LOCATION",
         "tibetan horsemen": "LOCATION",
         "imports from tibet": "LOCATION",
@@ -377,6 +389,18 @@ def self_check() -> None:
         "their home": "CONCEPT",
     }
     expected = {
+        "chinese authorities": "CONCEPT",
+        "chinese government": "CONCEPT",
+        "the desert": "LOCATION",
+        "government of nepal": "CONCEPT",
+        "nepal government": "CONCEPT",
+        "tarangpurians": "GROUP",
+        "thakalis": "GROUP",
+        "purangbas": "GROUP",
+        "newars": "GROUP",
+        "tibetan populations": "GROUP",
+        "jang bahadur rana": "PERSON",
+        "ma bufang": "PERSON",
         "supreme affairs of tibet": "CONCEPT",
         "tibetan horsemen": "GROUP",
         "imports from tibet": "CONCEPT",
@@ -389,6 +413,7 @@ def self_check() -> None:
     }
     for entity, entity_type in expected.items():
         assert classify_entity(entity, stale_types) == entity_type, entity
+        assert CANONICAL_TYPES.get(entity, entity_type) == entity_type, entity
     for entity in (
         "the village",
         "their home",
@@ -604,12 +629,13 @@ def main() -> None:
         size = 10 + math.sqrt(max(node_weight, 1)) * 3 + math.sqrt(max(node_degree, 1)) * 2
         if is_core:
             size = max(size, 22)
-        title = f"<strong>{escape(node)}</strong><br>Type: {node_type}<br>Circuit: {circuit}<br>Degree: {node_degree}<br>Weighted degree: {node_weight:.1f}"
+        label = "Thakali Traders and Family" if node == "thakali traders and family" else node
+        title = f"<strong>{escape(label)}</strong><br>Type: {node_type}<br>Circuit: {circuit}<br>Degree: {node_degree}<br>Weighted degree: {node_weight:.1f}"
         if is_focus:
             title = title.replace("<br>Type:", "<br>Research focus<br>Type:")
         item = {
             "id": node,
-            "label": node,
+            "label": label,
             "type": node_type,
             "circuit": circuit,
             "color": {"background": fill_color, "border": border_color},

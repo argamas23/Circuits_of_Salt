@@ -954,12 +954,6 @@
     "confidence": 1.0
   },
   {
-    "entity": "champas",
-    "type": "GROUP",
-    "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
     "entity": "chandrpur",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
@@ -1129,7 +1123,7 @@
   },
   {
     "entity": "chinese authorities",
-    "type": "GROUP",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -1141,7 +1135,7 @@
   },
   {
     "entity": "chinese government",
-    "type": "GROUP",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -2365,7 +2359,7 @@
   },
   {
     "entity": "government of nepal",
-    "type": "GROUP",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -2977,8 +2971,8 @@
   },
   {
     "entity": "jang bahadur rana",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "PERSON",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -3889,8 +3883,8 @@
   },
   {
     "entity": "ma bufang",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "PERSON",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -4561,8 +4555,8 @@
   },
   {
     "entity": "newars",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -5125,12 +5119,6 @@
   },
   {
     "entity": "purangbas",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
-    "entity": "q e tibetans",
     "type": "GROUP",
     "circuit": "Social actors",
     "confidence": 1.0
@@ -6295,8 +6283,8 @@
   },
   {
     "entity": "tarangpurians",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -6438,27 +6426,15 @@
     "confidence": 0.8
   },
   {
-    "entity": "thakali families",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
-    "confidence": 1.0
-  },
-  {
     "entity": "thakali settlements",
     "type": "CONCEPT",
     "circuit": "Conceptual context",
     "confidence": 0.8
   },
   {
-    "entity": "thakali traders",
+    "entity": "thakali traders and family",
     "type": "GROUP",
     "circuit": "Social actors",
-    "confidence": 1.0
-  },
-  {
-    "entity": "thakalis",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
     "confidence": 1.0
   },
   {
@@ -6571,8 +6547,8 @@
   },
   {
     "entity": "the desert",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "LOCATION",
+    "circuit": "Route/place circuits",
     "confidence": 1.0
   },
   {
@@ -7120,12 +7096,6 @@
     "type": "LOCATION",
     "circuit": "Route/place circuits",
     "confidence": 0.8
-  },
-  {
-    "entity": "tibetan populations",
-    "type": "LOCATION",
-    "circuit": "Route/place circuits",
-    "confidence": 1.0
   },
   {
     "entity": "tibetan refugees",
