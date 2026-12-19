@@ -77,7 +77,7 @@ async function check(file, mode, paperView, failure = null, graphWidth = 1200, g
     assert.equal(downloads.length, 0);
   } else {
     await api.exportPng();
-    const base = 'himalayan-' + (mode ? mode + '-neighbours' : paperView === 'ALL' ? 'main-graph' : paperView.toLowerCase()) + '-core';
+    const base = 'himalayan-' + (mode ? (mode === 'salt' || mode === 'degree' ? mode + '-neighbours' : mode.toLowerCase()) : paperView === 'ALL' ? 'main-graph' : paperView.toLowerCase()) + '-core';
     assert.deepEqual(downloads.map(item => item.name), [base + '.png']);
     assert.equal(draws.length, 2);
     assert.equal(draws[0][0], bitmap);
@@ -122,6 +122,8 @@ async function check(file, mode, paperView, failure = null, graphWidth = 1200, g
     await check(file, null, 'GOVERNANCE');
     await check(file, 'salt', 'ALL');
     await check(file, 'degree', 'ALL');
+    await check(file, 'RUPSHU_TSO_KAR', 'RUPSHU_TSO_KAR');
+    await check(file, 'GOVERNANCE', 'GOVERNANCE');
     await check(file, 'salt', 'ALL', null, 6000);
     await check(file, 'salt', 'ALL', null, 6000, 3000, 11);
     await check(file, 'salt', 'ALL', null, 500, 3000);

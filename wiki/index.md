@@ -1,6 +1,6 @@
 # Project knowledge index
 
-Last verified: 2026-12-18 (shorter overlaid PNG legend preserving graph dimensions, following salt-neighbour category corrections and actor merges; other sections retain their verification dates). Status: source-inspected working-tree snapshot; selected runtime checks are recorded in the log; general runtime
+Last verified: 2026-12-19 (all monasteries classified as Groups with selections retained, following salt-neighbour category corrections and actor merges; other sections retain their verification dates). Status: source-inspected working-tree snapshot; selected runtime checks are recorded in the log; general runtime
 and historical claims are not independently verified.
 
 This persistent wiki compiles project knowledge from existing files using the

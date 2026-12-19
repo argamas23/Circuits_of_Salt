@@ -28,6 +28,36 @@ the requested type corrections. Original references are preserved; static
 figures and the source-attribution corrections in [health](documentation-health.md)
 remain outstanding.
 
+Six merged-view category corrections verified 2026-12-18: Shamma is GROUP;
+Korzok/Thugje monasteries initially CONCEPT (superseded by GROUP on 2026-12-19);
+Azem, Suraj Sen and Tsering Samphel PERSON.
+Matching type overrides and normalization keep rules persist these changes.
+Rebuild, evidence validation, normalization/general-network analysis and recall
+audit were refreshed. The full salt-analysis calculation was interrupted before
+writing its outputs; those reports remain stale for these six category edits
+(see H13 in [health](documentation-health.md)).
+Monastery nodes are now GROUP and no longer need the former Concept leaf
+retention exemption. The
+merged presentation keeps all 74 nodes/98 links by preserving its selection
+roles separately from display types. Existing node/link identities, weights,
+evidence/provenance and frozen reference files are checked for preservation.
+
+Four subsequent Rupshu-Tso Kar category edits (2026-12-18) use matching overrides
+and normalization keep rules: assistant commissioner of Nyoma PERSON;
+pastoral/forest products and wool of the pastoralists COMMODITY; Tibetan
+government CONCEPT. Rebuild, evidence validation, normalization/general-network
+analysis and recall audit are refreshed; salt-specific reports/static figures
+remain stale (H13/H09). Exact before/after assertions preserve all 48 Rupshu nodes/
+49 links, the salt union, Governance selection, graph identities and evidence.
+
+All-monastery correction verified: 2026-12-19. All six monastery-labelled nodes
+are GROUP, including the four previously stored as CONCEPT. Updated shared
+overrides/keywords, canonical keep rules and classifier/viewer checks; removed
+the obsolete Concept retention exemption. Rebuild, validation, normalization/
+general-network analysis and recall audit are refreshed. Graph identities and
+all three view selections are preserved. Static figures and salt-specific
+reports remain stale (H09/H13); no browser rendering was repeated.
+
 Browser presentation workflow checked: 2026-12-01 with Node assertions and
 headless Chrome, including actual PNG rendering. Other commands were not rerun.
 
@@ -108,22 +138,34 @@ is evidence for reviewing a deliberate baseline change.
 Open [vis viewer](../pipeline/outputs/network_visualization.html) or
 [Cytoscape viewer](../pipeline/outputs/network_cytoscape.html) with adjacent assets
 intact. Search/filter/highlight operations are browser state, not changes to graph
-data. Cytoscape paper views are ranked selections, not the strict validated
-analysis graph; exported PNGs need provenance and selection caveats.
+data. The **Paper view** selector now has one salt entry: **Fig. 3 Salt + neighbours**
+(retaining the `SALT_COMMODITY` UI value). It combines the restored ranked Salt layer selection
+with Salt + neighbours, retaining the final salt-neighbour presentation design.
+The focus is the union of both node and link sets, with duplicate IDs counted once.
+The separate Salt + neighbours button is removed. The redundant Salt focus button is also removed.
+**Fig. 4 Rupshu-Tso Kar** and **Fig. 5 Governance** retain their existing
+`buildPaperView` node/edge selections and now share the same presentation styling.
+These are browser figure selections, not the strict validated analysis graph.
 
-In Filters, **Salt + neighbours** and **Degree 30+ + neighbours** fade the rest
-of the currently visible graph. Highlighted nodes/names grow to minimum screen
-sizes as you zoom out. Each highlighted node and its name are spaced together
-as one block, keeping the name directly below its visible point. This avoids
-node/node, node/label and label/label overlaps among highlighted blocks. Zoom
-recalculates from saved positions rather than accumulating movement. Click the
-active button again or Reset view to restore the pre-presentation layout and
-normal styling. **Export PNG** retains the current presentation layout. Dragging
-in presentation moves only that node and updates its saved position before
+Selected nodes and links are emphasized over faded visible graph context, with
+bold readable names and larger nodes. Zoom-aware node/label collision spacing is
+shared across the three themes and **Degree 30+ + neighbours**. The selector fits
+the visible context before applying emphasis, avoiding cumulative zoom shrinkage;
+filters refresh the selected theme. Degree presentation switches the
+selector to Main graph. Choose Main graph or Reset view to leave a theme and
+restore positions/styles. Export retains presentation positions and writes the
+shared compact legend over the graph, preserving full image dimensions. Filenames
+are `himalayan-salt-neighbours[-core].png`,
+`himalayan-rupshu_tso_kar[-core].png` and `himalayan-governance[-core].png`.
+Dragging in presentation moves only that node and updates its saved position before
 repacking; outside presentation the existing component drag behavior remains.
 At extreme zoom, blocks may extend beyond the viewport; inspect screenshot framing.
-Sources: `showPresentation`, `updatePresentationScale`, `spreadPresentationNodes`, `clearHighlight`,
-`exportPng` in the [viewer](../pipeline/network_cytoscape.html).
+Sources: `showPresentation`, `updatePresentationScale`, `spreadPresentationNodes`,
+`applyFilters`, `clearHighlight`, `exportPng` in the [viewer](../pipeline/network_cytoscape.html).
+Verified 2026-12-18 by Node checks against the actual embedded graph and export mocks.
+The corrected union contains 74 nodes/98 links before user filters, preserving the
+63-node/75-link Salt layer and 43-node/63-link Salt + neighbours selections;
+see the log for browser checks and remaining limitations.
 
 PNG legend export verified: 2026-12-18 with Node export checks and a native
 Chrome canvas composition/PNG rendering harness. **Export PNG** saves one

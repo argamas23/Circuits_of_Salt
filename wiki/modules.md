@@ -2,6 +2,26 @@
 
 Last verified: 2026-11-29. Status: source-inspected; module execution not tested.
 
+All-monastery GROUP correction verified: 2026-12-19 by rebuild and four-viewer
+payload assertions. `GROUP_KEYWORDS` includes monastery/monasteries; matching
+overrides and canonical keep rules cover all six existing monastery-labelled
+nodes. Classifier self-check includes a new monastery label with stale Concept
+input; presentation regression asserts every existing monastery is GROUP.
+
+Rupshu-Tso Kar category corrections verified 2026-12-18: assistant commissioner
+of Nyoma PERSON; pastoral/forest products and wool of the pastoralists COMMODITY;
+Tibetan government CONCEPT. `classify_entity` gives matching canonical/override
+decisions precedence over group-word heuristics. Rebuild/self-check and both
+viewer regressions pass; all three view selections are unchanged.
+
+Six additional category corrections verified 2026-12-18: Shamma is GROUP; Korzok/
+Thugje monasteries initially CONCEPT (superseded by GROUP on 2026-12-19);
+Azem, Suraj Sen and Tsering Samphel PERSON. `rebuild_graph.self_check` tests stale
+input types. The obsolete monastery Concept retention exemption was removed.
+`saltLayerSelectionType`
+retains the layer’s original selection roles while displayed categories change,
+and membership assertions still require the full 74-node/98-link union.
+
 Category correction checked: 2026-12-18 by rebuild and assertions across all four
 viewer payloads. `rebuild_graph.self_check` exercises the reviewed neighbour
 types against stale input types and checks canonical-type agreement. Other
@@ -18,6 +38,12 @@ aliases, canonical `GROUP` types, unchanged legacy scenarios and preserved
 Tibetan Changpa/Tarali distinctions. `rebuild_graph.main` uses the requested
 Thakali display name while retaining lowercase IDs. Before/after assertions
 check exact endpoint projection, aggregated weights and original provenance.
+
+Unified salt/thematic presentation checked: 2026-12-18 by actual-payload Node checks.
+`showPresentation`/`applyFilters` reuse salt-neighbour styles for Rupshu-Tso Kar and
+Governance while retaining their selected node/edge sets; salt has one selector entry
+combining the restored ranked layer and neighbour sets. Node assertions freeze the
+original 75 layer links and verify exact union membership (74 nodes/98 links).
 
 Browser presentation sizing verified: 2026-12-01, automated Node checks and
 headless Chrome zoom/export checks; other modules retain their earlier scope.
@@ -68,8 +94,8 @@ are in [data models](data-models.md), invocation sequences in [workflows](workfl
 | [build_himalayan_salt_trade_map.py](../figures/maps/build_himalayan_salt_trade_map.py) | `xy`, `clipped`, `draw_geojson`, `main`; manually declared places/routes/zones, optional local GeoJSON background, PNG/PDF/SVG. Not generated from graph coordinates. |
 | [add_figure_legends.py](../figures/paper_pngs/add_figure_legends.py) | `font`, `add_legend`; Pillow legend overlay, copies legacy source PNGs if found, otherwise rewrites PNGs in place. Executes its file loop at import. Legacy root calculation needs review before use. |
 | [vis viewer](../pipeline/network_visualization.html), [Cytoscape viewer](../pipeline/network_cytoscape.html), [CSS](../pipeline/network_visualization.css) | Embedded graph data, event handlers and styling. Cytoscape `buildPaperView`, `runLayout`, `exportPng`, `stepComponentDrag`; `showPresentation`/`updatePresentationScale` keep highlighted nodes and labels readable on zoom; `spreadPresentationNodes`/`findPresentationOffset` move each highlighted node together with its attached label as a collision-free block. `presentationPositions` preserves the original layout for zoom recalculation and `clearHighlight` restoration. The [output copy](../pipeline/outputs/network_cytoscape.html) carries the same behavior. See [architecture](architecture.md). |
-| [cytoscape_presentation.cjs](../pipeline/tests/cytoscape_presentation.cjs) | Node assert checks against both viewer files using bundled Cytoscape: presentation membership, minimum screen sizes, node/label block collision geometry, no cumulative zoom drift, original-position restoration and unchanged data. No external dependencies or research pipeline execution. |
-| [cytoscape_export.cjs](../pipeline/tests/cytoscape_export.cjs) | Checks `drawExportLegend`/`exportPng` in both Cytoscape copies: one PNG download, overlay geometry and unchanged output dimensions for narrow/wide/tall graphs and a 13-relation key, compact two-column node-type/relation key including connects_to, reused entity palette, research focus, omitted circuit key/notes, hidden-element exclusion, Blob URL/bitmap cleanup, decode/encoding failure cleanup and restored data/positions. Browser APIs are mocked; native canvas composition was checked separately. |
+| [cytoscape_presentation.cjs](../pipeline/tests/cytoscape_presentation.cjs) | Node assert checks against both viewer files using bundled Cytoscape: presentation membership (including actual embedded-data salt/Rupshu/Governance selections and theme/filter switching), minimum screen sizes, node/label block collision geometry, no cumulative zoom drift, original-position restoration and unchanged data. No external dependencies or research pipeline execution. |
+| [cytoscape_export.cjs](../pipeline/tests/cytoscape_export.cjs) | Checks `drawExportLegend`/`exportPng` in both Cytoscape copies: one PNG download, overlay geometry and unchanged output dimensions for narrow/wide/tall graphs and a 13-relation key, compact two-column node-type/relation key including connects_to, reused entity palette, research focus, omitted circuit key/notes, hidden-element exclusion, Blob URL/bitmap cleanup, decode/encoding failure cleanup and restored data/positions, including Rupshu/Governance presentation exports. Browser APIs are mocked; native canvas composition was checked separately. |
 
 Bundled third-party JS under [pipeline/lib/](../pipeline/lib/) is a runtime asset,
 not project-authored logic. Legacy Ladakh HTML/JS/XML under

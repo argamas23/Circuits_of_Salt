@@ -3,9 +3,9 @@ validated,modularity,0.7673951910666446,0.7626838998374715,0.7728284398914601
 validated,communities,22.0,21.0,24.0
 validated_probable,modularity,0.7806687303405575,0.7725075176233861,0.7827530238762668
 validated_probable,communities,24.0,22.0,26.0
-validated_no_concept,modularity,0.6723061522436993,0.6651953418482345,0.6744523085854791
-validated_no_concept,communities,14.5,13.0,15.0
-validated_probable_no_concept,modularity,0.7042981277925495,0.6964919333960753,0.705487483591154
+validated_no_concept,modularity,0.6742548750085376,0.6677395669694693,0.6756667918858001
+validated_no_concept,communities,15.0,13.0,15.0
+validated_probable_no_concept,modularity,0.7075078549073304,0.7025312973739547,0.708761736515233
 validated_probable_no_concept,communities,16.0,14.0,17.0
 validated_trade_only,modularity,0.7608199828014799,0.7556355864839865,0.7631834243843219
 validated_trade_only,communities,16.0,15.0,17.0

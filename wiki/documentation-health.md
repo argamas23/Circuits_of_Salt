@@ -4,7 +4,8 @@ Last verified: 2026-11-29. Status: specific discrepancies verified statically;
 runtime, publication and historical conclusions remain unverified.
 
 Category correction reconciliation: 2026-12-18, rebuilt viewer/data checks and
-analysis refresh; static figure type encodings remain stale as recorded in H09. Subsequent approved actor merges also changed graph topology; those figures remain stale.
+analysis refresh; the subsequent Shamma/monastery/person corrections refreshed
+graph, validation and general analysis, while salt-specific reports remain stale (H13); static figure type encodings remain stale as recorded in H09. Subsequent approved actor merges also changed graph topology; those figures remain stale.
 
 Merge-source review: 2026-12-18, local passages and selected PDF images inspected;
 H10 and U11 record source-attribution errors and unresolved identity scope.
@@ -28,7 +29,7 @@ inspection snapshots, not permanent project metrics. See [maintenance](maintenan
 
 | ID / status | Evidence and implication | Verification / resolution step |
 | --- | --- | --- |
-| H09 — static figure types stale after category corrections (2026-12-18) | Eight salt-neighbour node types changed through [graph rules](../pipeline/graph_rules.py), followed by the approved actor merges in [normalization rules](../pipeline/entity_normalization_rules.csv); the four HTML viewers and cleaned/validated data were refreshed. Static figure identities, type encodings and topology predate these merges. Stored [salt neighbourhood](../figures/abstract_panels/salt_neighbourhood.svg) and composite exports predate these corrections. `salt_panel` in [build_abstract_figures.py](../figures/abstract_panels/build_abstract_figures.py) uses stored type to choose positions, colours and shapes. | Regenerate and visually inspect abstract exports when requested for publication. Until then use the updated HTML viewers for current categories; older figures and dated reports do not establish current type assignments. |
+| H09 — static figure types stale after category corrections (2026-12-18) | Successive user-reviewed salt-view node types changed through [graph rules](../pipeline/graph_rules.py), followed by the approved actor merges in [normalization rules](../pipeline/entity_normalization_rules.csv); the four HTML viewers and cleaned/validated data were refreshed. Static figure identities, type encodings and topology predate these merges. Stored [salt neighbourhood](../figures/abstract_panels/salt_neighbourhood.svg) and composite exports predate these corrections. `salt_panel` in [build_abstract_figures.py](../figures/abstract_panels/build_abstract_figures.py) uses stored type to choose positions, colours and shapes. | Regenerate and visually inspect abstract exports when requested for publication. Until then use the updated HTML viewers for current categories; older figures and dated reports do not establish current type assignments. |
 | H10 — salt-neighbour assertion errors confirmed in local passages (2026-12-18) | [Cleaned edges](../pipeline/outputs/cleaned_aggregated_edges.csv) now assigns to tibetans the two monopoly assertions originally labeled tibetan populations, following the user-approved population merge. [Haimendorf](../corpus/Himalayan-Traders-Life-In-Highland-Nepal.txt), printed page 153 / PDF page 177 (image checked), names Thakalis of Tukche as the salt monopolists; it does not establish a monopoly over Tibet. The shepherds/salt evidence in [Hedin volume I](../corpus/CentralAsia_Tibet_Vol1.txt) concerns predator-deterrent fires. The same volume's lake/water/desert passages describe salinity without establishing the graph's current administrative or trade-like predicates. | In a separately authorized correction, review original assertions, repair the salt-monopoly subject and remove unsupported predicates; the user-approved Tibetan populations alias preserves these unresolved errors under tibetans and does not correct their source attribution. Recheck Newars/salt separately: its attached general barter passage does not identify Newars as that transaction's participants. See the [merge review](decisions.md#salt-neighbour-merge-review-2026-12-18). No graph changes were made during this review. |
 | H01 — outdated deletion description | [README](../README.md#common-commands) says remove a source and rebuild; [pipeline.main](../pipeline/pipeline.py) also prints rebuild wording. [delete_book/filter_graph_outputs](../pipeline/delete_source.py) instead deletes result directories and filters existing outputs. PDFs/TXT remain; validation/analysis stay stale, merged weights/evidence can survive, aggregate schema loses provenance fields. | Review a synthetic isolated removal before separately authorized code fixes. Do not rely on delete output as a complete research rebuild. |
 | H02 — relation vocabularies disagree | README's 12-label active set matches [graph_rules.ALLOWED_RELATIONS](../pipeline/graph_rules.py), but [mapped_relation](../pipeline/rebuild_graph.py) uses a 13-label palette including `connects_to`; [extract_relations](../pipeline/extract_relations.py) accepts 17. Both viewers hardcode relation menus without `connects_to`. | Trace representative labels through extraction → rebuild → viewer before changing schema or documentation. [Data models](data-models.md) records the actual stage contracts. |
@@ -54,7 +55,7 @@ inspection snapshots, not permanent project metrics. See [maintenance](maintenan
 | U09 — generated report prose is not a checked conclusion | [analyze_salt.write_interpretation](../pipeline/analyze_salt.py) emits fixed superlative/robustness claims; [analyze_network.write_interpretation](../pipeline/analyze_network.py) asserts stable community structure in template text. | Check actual metrics and robustness outputs for the specific dataset before using generated interpretation. |
 | U10 — presentation crowding and viewport limits | Earlier label-only placement detached some names from their points. On 2026-12-01, `spreadPresentationNodes`/`findPresentationOffset` in the [Cytoscape viewer](../pipeline/network_cytoscape.html) replaced that with node-and-label block spacing, maintaining attached labels and saving/restoring original positions. Node regression checks cover block separation and restoration. The layout does not constrain all highlighted blocks to the viewport. | Inspect final screenshot/export framing, especially at extreme zoom or with many highlighted nodes: whole blocks can extend beyond the viewport. Background faded nodes and edge crossings are not avoided by foreground block packing. |
 | U11 — alias versus aggregation scope unresolved (2026-12-18) | The [merge review](decisions.md#salt-neighbour-merge-review-2026-12-18) supports q e tibetans and champas as alias corrections, while merchant/household/community labels have different scopes. Generic men, traders, nomads and lake nodes pool unrelated mentions. TransHimalayan_Traders_Fisher is absent locally, limiting the Tarangpurians/Tichurong and circuit review. | The user subsequently approved the q e tibetans and champas aliases, the tibetan populations -> tibetans grouping, and the Thakali aggregation into Thakali Traders and Family; these are applied in the normalization rules, with original labels preserved. Other recommendations remain unapplied. Obtain the missing source, resolve generic mentions by individual source/geography, and distinguish historic from modern Chinese authorities before further merges. |
-| U12 — multi-file PNG download restriction superseded (2026-12-18) | **Resolved for current implementation:** [exportPng/drawExportLegend](../pipeline/network_cytoscape.html) now overlay a compact node-type/relation legend on the graph and trigger one PNG download. Node checks verify one click and composition; native Chrome canvas rendering verifies the combined PNG. The earlier companion export and manual link have been removed. | Native Blob bitmap decoding and actual OS downloads remain untested. Verify the single combined PNG in the user’s browser before publication; no extraction or graph rebuild is needed. |
+| U12 — multi-file PNG download restriction superseded (2026-12-18) | **Resolved for current implementation:** [exportPng/drawExportLegend](../pipeline/network_cytoscape.html) now overlay a compact node-type/relation legend on the graph and trigger one PNG download. Node checks verify one click and composition; native Chrome canvas rendering verifies the combined PNG. The earlier companion export and manual link have been removed. | Native Blob bitmap decoding and actual OS downloads remain untested. All three themes share this export path; Node checks cover their presentation exports. Verify the single combined PNG in the user’s browser before publication; no extraction or graph rebuild is needed. |
 
 ## Scope of this inspection
 
@@ -68,3 +69,30 @@ commands were run. This is architecture documentation, not a full correctness,
 security or historical audit.
 
 Related: [dependencies](dependencies.md), [decisions](decisions.md), [workflows](workflows.md), [index](index.md).
+
+H13 — **Outdated salt-specific reports after category corrections (2026-12-18).**
+The [viewer](../pipeline/network_cytoscape.html), cleaned/validated graph,
+normalization/general-network analyses and recall audit use the subsequent
+Rupshu corrections (assistant commissioner of Nyoma PERSON; pastoral/forest
+products and wool of the pastoralists COMMODITY; Tibetan government CONCEPT),
+as well as Shamma GROUP,
+all monastery-labelled nodes GROUP (2026-12-19 supersedes the earlier
+Korzok/Thugje Concept categories), and Azem/Suraj Sen/Tsering Samphel PERSON.
+The expensive `analyze_salt.main` refresh was interrupted before output writes.
+Stored [salt metrics](../pipeline/outputs/salt_analysis/SALT_METRICS.md) and
+[salt interpretation](../pipeline/outputs/salt_analysis/SALT_INTERPRETATION.md)
+therefore predate these edits, particularly affecting Concept-excluding views.
+Verification step: rerun `python3 pipeline/analyze_salt.py` and review its
+regenerated reports before citing those metrics for the current taxonomy.
+
+Salt-view merge correction verified 2026-12-18: the earlier UI consolidation
+incorrectly replaced the ranked Salt layer with neighbour-only emphasis.
+`buildPaperView`/`showPresentation` in the [viewer](../pipeline/network_cytoscape.html)
+now preserve both selections by union. The unfiltered focus has 74 nodes/98 links;
+the earlier 43-node list describes neighbours only. Node regression checks assert
+the original 75 layer relation identities and exact merged membership in both copies.
+The later six type corrections retain the same 74-node/98-link selection via
+`saltLayerSelectionType`. Since 2026-12-19 all monastery-labelled nodes are
+GROUP and the obsolete `RETAINED_CONTEXT_ENTITIES` exemption is removed. Browser
+rendering was not repeated for this membership correction; shared presentation
+and export behavior retain their earlier verification scope.

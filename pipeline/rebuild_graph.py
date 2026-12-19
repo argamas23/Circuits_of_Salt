@@ -254,6 +254,8 @@ def classify_entity(entity: str, entity_types: dict[str, str]) -> str:
     words = set(re.findall(r"[a-z]+", entity))
     if entity in COMMODITIES:
         return "COMMODITY"
+    if entity in CANONICAL_TYPES and entity in ENTITY_TYPE_OVERRIDES:
+        return CANONICAL_TYPES[entity]
     if ENTITY_TYPE_OVERRIDES.get(entity, ("",))[0] == "CONCEPT":
         return "CONCEPT"
     is_group = bool(
@@ -366,6 +368,17 @@ def self_check() -> None:
     embedded = rendered.split("\n", 1)[1].rsplit("\n", 1)[0]
     assert json.loads(embedded) == payload and "</script>" not in embedded
     stale_types = {
+        "assistant commissioner of nyoma": "GROUP",
+        "pastoral and forest products for goods required by the pastoralists and peasants": "GROUP",
+        "tibetan government": "GROUP",
+        "wool of the pastoralists": "GROUP",
+
+        "shamma": "PERSON",
+        "korzok monastery": "CONCEPT",
+        "thugje monastery": "CONCEPT",
+        "azem": "CONCEPT",
+        "suraj sen": "CONCEPT",
+        "tsering samphel": "CONCEPT",
         "chinese authorities": "GROUP",
         "chinese government": "GROUP",
         "the desert": "CONCEPT",
@@ -389,6 +402,22 @@ def self_check() -> None:
         "their home": "CONCEPT",
     }
     expected = {
+        "lhagong monastery": "GROUP",
+        "monastery of 'l'ashi lhunpo": "GROUP",
+        "monasteries": "GROUP",
+        "a newly added monastery": "GROUP",
+        "assistant commissioner of nyoma": "PERSON",
+        "pastoral and forest products for goods required by the pastoralists and peasants": "COMMODITY",
+        "tibetan government": "CONCEPT",
+        "wool of the pastoralists": "COMMODITY",
+
+        "shamma": "GROUP",
+        "korzok monastery": "GROUP",
+        "thugje monastery": "GROUP",
+        "azem": "PERSON",
+        "suraj sen": "PERSON",
+        "tsering samphel": "PERSON",
+
         "chinese authorities": "CONCEPT",
         "chinese government": "CONCEPT",
         "the desert": "LOCATION",

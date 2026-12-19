@@ -379,6 +379,16 @@ ENTITY_EXPANSIONS = {
 }
 
 ENTITY_TYPE_OVERRIDES = {
+    "until the re-establishment of the tibetan monasteries in india": ("GROUP", 1.0),
+    "monastery of 'l'ashi lhunpo": ("GROUP", 1.0),
+    "lhagong monastery": ("GROUP", 1.0),
+    "assistant commissioner of nyoma": ("PERSON", 1.0),
+    "pastoral and forest products for goods required by the pastoralists and peasants": ("COMMODITY", 1.0),
+    "tibetan government": ("CONCEPT", 1.0),
+
+    "azem": ("PERSON", 1.0),
+    "suraj sen": ("PERSON", 1.0),
+    "tsering samphel": ("PERSON", 1.0),
     "chinese government": ("CONCEPT", 1.0),
     "the desert": ("LOCATION", 1.0),
     "government of nepal": ("CONCEPT", 1.0),
@@ -445,7 +455,7 @@ ENTITY_TYPE_OVERRIDES = {
     "salt": ("COMMODITY", 1.0),
     "salt from tso kar": ("COMMODITY", 1.0),
     "salt lakes": ("LOCATION", 0.9),
-    "shamma": ("PERSON", 0.8),
+    "shamma": ("GROUP", 1.0),
     "tea": ("COMMODITY", 1.0),
     "tibet": ("LOCATION", 1.0),
     "tibet baqals": ("GROUP", 1.0),
@@ -500,8 +510,8 @@ ENTITY_TYPE_OVERRIDES = {
     "tso kar": ("LOCATION", 1.0),
     "walnuts": ("COMMODITY", 0.8),
     "white radish": ("COMMODITY", 0.8),
-    "korzok monastery": ("GROUP", 0.9),
-    "thugje monastery": ("GROUP", 0.9),
+    "korzok monastery": ("GROUP", 1.0),
+    "thugje monastery": ("GROUP", 1.0),
     "their home": ("LOCATION", 0.8),
     "tibetan dynasty": ("GROUP", 1.0),
     "tibetan fountainhead of teaching": ("CONCEPT", 1.0),
@@ -515,7 +525,7 @@ ENTITY_TYPE_OVERRIDES = {
     "jada family": ("GROUP", 0.8),
     "ladakhis": ("GROUP", 0.8),
     "lakes of the changthang": ("LOCATION", 0.8),
-    "monasteries": ("LOCATION", 0.8),
+    "monasteries": ("GROUP", 1.0),
     "national cultural heritage": ("CONCEPT", 1.0),
     "nomads": ("GROUP", 0.85),
     "nomads or drokpas": ("GROUP", 0.85),
@@ -653,7 +663,7 @@ ENTITY_TYPE_OVERRIDES = {
     "wazeers": ("GROUP", 0.8),
     "with the emergent indian nation": ("CONCEPT", 0.8),
     "women": ("GROUP", 0.8),
-    "wool of the pastoralists": ("COMMODITY", 0.8),
+    "wool of the pastoralists": ("COMMODITY", 1.0),
     "at present": ("CONCEPT", 0.8),
     "consumers": ("GROUP", 0.8),
     "grain for salt": ("COMMODITY", 0.8),
@@ -721,6 +731,8 @@ NOISY_ENTITIES = {
 }
 
 GROUP_KEYWORDS = {
+    "monastery",
+    "monasteries",
     "army",
     "authorities",
     "baqals",

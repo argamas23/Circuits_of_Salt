@@ -44,7 +44,24 @@ government of nepal (and its nepal government alias) is `CONCEPT`;
 tarangpurians, thakalis, purangbas, newars and tibetan populations are `GROUP`;
 jang bahadur rana and ma bufang are `PERSON`. Subsequent requested corrections
 make chinese authorities and chinese government `CONCEPT`, and the desert
-`LOCATION`. The alias row in
+`LOCATION`. Further merged-view corrections make Shamma `GROUP`, Korzok monastery
+and Thugje monastery initially `CONCEPT`, and Azem, Suraj Sen and Tsering Samphel `PERSON`.
+The 2026-12-19 instruction supersedes the monastery categories: every current
+monastery-labelled node is `GROUP`, including Korzok, Thugje, Lhagong, monastery
+of 'l'ashi lhunpo and the two generic monastery labels. Matching overrides and
+canonical keep rules persist the decision; singular/plural monastery keywords
+classify future unreviewed monastery labels as groups.
+These six have matching `keep` normalization records and explicit type overrides.
+Further Rupshu-Tso Kar corrections (2026-12-18) make assistant commissioner of
+nyoma `PERSON`, pastoral and forest products for goods required by the pastoralists
+and peasants and wool of the pastoralists `COMMODITY`, and tibetan government
+`CONCEPT`, with matching keep rules and overrides. `classify_entity` applies
+reviewed canonical types when an explicit override is present before group-keyword
+heuristics; occupation/group words inside these labels no longer override the
+reviewed category. All four changes preserve node/link identities and selections.
+The earlier `RETAINED_CONTEXT_ENTITIES` exemption is removed: monastery groups
+are not subject to disconnected Concept leaf pruning.
+The alias row in
 [normalization rules](../pipeline/entity_normalization_rules.csv) also assigns
 government of nepal to `CONCEPT`, consistent with `CANONICAL_TYPES` in
 [normalize_entities.py](../pipeline/normalize_entities.py). These are requested

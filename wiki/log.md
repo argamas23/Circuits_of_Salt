@@ -420,3 +420,118 @@ callbacks; real OS downloads and native Blob decoding remain untested. The legen
 can obscure graph content beneath its opaque box, as expected for an overlay.
 Payload hashes, HTML parity, wiki links/catalog/metadata, append-only log and
 whitespace checks pass. No research artifacts were regenerated.
+
+## [2026-12-18] update | Unified salt view and matching thematic presentation
+
+Updated both [Cytoscape viewers](../pipeline/network_cytoscape.html). The Paper view
+selector’s SALT_COMMODITY entry now uses the final Salt + neighbours selection/design;
+removed the older ranked salt-layer branch and duplicate salt buttons. Rupshu-Tso
+Kar and Governance retain their `buildPaperView` selections and share salt’s
+zoom-aware sizing, collision spacing, bold labels and faded visible context.
+Filters preserve theme emphasis; fitting restores base styling first to avoid
+cumulative zoom shrinkage. Degree presentation returns to Main graph. Export
+preserves each presentation and uses the same compact overlaid legend/full dimensions.
+Reconciled architecture, modules, decisions, workflows, health and index.
+
+Both Node suites passed, including actual-payload theme membership/switching,
+filter refresh, data/position restoration and exports for both new presentation
+modes. Headless Chrome on the full viewer passed all three selections and reset:
+43 salt nodes/63 links; 48 Rupshu-Tso Kar nodes/49 links; 96 Governance nodes/75 links.
+Each theme generated an 800×438 legend canvas before proportional overlay scaling.
+Browser inspection confirmed presentation modes and styles without startup errors.
+Actual OS downloads and native Blob bitmap decoding were not retested.
+Graph payload hashes are unchanged and both HTML copies match. Wiki link/catalog/
+metadata, append-only log and whitespace checks passed; no research artifacts or
+extraction were regenerated.
+
+## [2026-12-18] correction | Preserve the Salt layer in the unified salt view
+
+Corrects the preceding consolidation and the neighbour-only 43-node listing: the
+implementation had replaced the ranked Salt layer rather than merging it.
+Restored `buildPaperView`’s original SALT_COMMODITY ranking rules and combined its
+node/link sets with the salt-neighbour selection in `showPresentation` in both
+[viewer copies](../pipeline/network_cytoscape.html). Existing presentation and
+overlaid legend styling are retained. Reconciled architecture, modules, decisions,
+workflows, health and index; prior log entries remain unchanged.
+
+Both Node suites passed. The presentation check freezes the restored original
+75 layer link IDs and asserts the exact union: Salt layer 63 nodes/75 links,
+neighbours 43 nodes/63 links, combined 74 nodes/98 links before user filters.
+This restores 31 additional nodes and 35 links over neighbour-only emphasis.
+Theme switching, filter refresh, original positions/data and export checks pass.
+HTML copies match and graph payload hashes are unchanged. Wiki link/catalog/
+metadata and whitespace checks pass. Browser rendering/downloads were not repeated
+for this membership fix; no extraction or generated research artifacts changed.
+
+## [2026-12-18] update | Six merged-salt category corrections
+
+Applied the user’s categories in [graph rules](../pipeline/graph_rules.py) and
+[normalization keep rules](../pipeline/entity_normalization_rules.csv): Shamma
+GROUP; Korzok/Thugje monasteries CONCEPT; Azem, Suraj Sen, Tsering Samphel PERSON.
+`rebuild_graph.self_check` covers stale input types. `RETAINED_CONTEXT_ENTITIES`
+retains the reviewed monastery nodes through Concept leaf pruning. Both
+[Cytoscape copies](../pipeline/network_cytoscape.html) use `saltLayerSelectionType`
+to preserve selection roles independently of the corrected display categories.
+The presentation regression freezes relation triples rather than generated edge
+IDs and confirms the full merged 74-node/98-link selection and all six types.
+
+Rebuilt graph, validated evidence, and refreshed normalization/general-network
+analysis and recall audit. Final four viewer payloads preserve exactly the same
+1362 node IDs and 1508 relation triples, all original weights/confidence/evidence/
+source-label provenance, and all other node types. Frozen normalization type and
+validation references are unchanged. Both Node viewer suites pass; source/outputs
+Cytoscape copies match. No extraction or paid service ran.
+
+The expensive salt-analysis refresh was interrupted before writing outputs.
+Stored salt-specific reports remain stale for these six edits (new health H13);
+static figures also remain stale (H09). Browser/download checks were not repeated.
+Reconciled architecture, data models, modules, decisions, workflows, health and
+index; wiki links, metadata/catalog, whitespace and append-only log checks pass.
+
+## [2026-12-18] update | Four Rupshu-Tso Kar category corrections
+
+Applied assistant commissioner of Nyoma PERSON; pastoral and forest products for
+goods required by the pastoralists and peasants COMMODITY; Tibetan government
+CONCEPT; wool of the pastoralists COMMODITY, in [graph rules](../pipeline/graph_rules.py)
+and [normalization keep rules](../pipeline/entity_normalization_rules.csv).
+`rebuild_graph.classify_entity` now applies matching reviewed canonical/explicit
+override decisions before group-keyword heuristics, covering the office title
+and commodity phrases containing pastoralists/peasants. Self-checks test stale
+GROUP inputs; viewer assertions check all four stored types and focused presence.
+
+Rebuild, evidence validation, normalization/general-network analyses and recall
+audit passed. Both Node presentation/export suites passed. All four viewer
+payloads retain exactly 1362 nodes/1508 relation triples, all other types, and
+original weights/confidence/evidence/source-label provenance. Frozen references
+are unchanged. All three underlying view selections are identical before/after;
+Rupshu remains 48 nodes/49 links and merged salt remains 74 nodes/98 links.
+
+Reconciled data models, modules, decisions, workflows, health H13 and index.
+Wiki links/catalog/metadata, matching Cytoscape copies, append-only log and
+whitespace checks passed. No extraction/paid services or browser checks ran.
+Static figures and salt-specific analysis reports were not regenerated and
+remain flagged stale in H09/H13.
+
+## [2026-12-19] update | Classify all monasteries as Groups
+
+The user’s all-monastery instruction supersedes the earlier monastery Concept
+corrections. Updated [graph overrides/keywords](../pipeline/graph_rules.py) and
+[normalization keep rules](../pipeline/entity_normalization_rules.csv) for all six
+current monastery-labelled nodes: Korzok, Thugje, Lhagong, monastery of 'l'ashi
+lhunpo, monasteries, and until the re-establishment of the Tibetan monasteries
+in India. Four previously Concept nodes change to GROUP; two were already GROUP.
+Removed the obsolete Concept leaf retention exemption. Classifier self-check
+covers a new monastery label; viewer tests require all six stored groups.
+`saltLayerSelectionType` preserves the original layer’s selection roles.
+
+Rebuilt graph and refreshed validation, normalization/general-network analyses
+and recall audit. Both Node presentation/export suites pass. Four viewer payloads
+preserve all 1362 node IDs/1508 relation triples, all other types, weights,
+confidence, evidence and source-label provenance; all monastery fills are purple
+GROUP colours. Frozen references are unchanged. Exact before/after checks retain
+all three theme selections and the merged salt 74-node/98-link focus.
+
+Reconciled architecture, data models, modules, decisions, workflows, health and
+index. Wiki links/catalog/metadata, matching Cytoscape copies, whitespace and
+append-only log checks pass. Static figures and salt-specific reports remain
+stale (H09/H13); browser rendering was not repeated. No extraction or paid service ran.

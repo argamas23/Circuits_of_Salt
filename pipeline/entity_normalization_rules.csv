@@ -163,3 +163,17 @@ q e tibetans,tibetans,GROUP,merge,User-approved OCR correction; the source page 
 thakali families,thakali traders and family,GROUP,merge,User-approved Thakali household aggregation; retain original family wording and historical context
 thakalis,thakali traders and family,GROUP,merge,User-approved Thakali community aggregation; distinct from Tarali traders
 tibetan populations,tibetans,GROUP,merge,User-approved population grouping; original labels and source assertions remain attached
+shamma,shamma,GROUP,keep,User-reviewed category correction for the merged salt view
+korzok monastery,korzok monastery,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups
+thugje monastery,thugje monastery,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups
+azem,azem,PERSON,keep,User-reviewed category correction for the merged salt view
+suraj sen,suraj sen,PERSON,keep,User-reviewed category correction for the merged salt view
+tsering samphel,tsering samphel,PERSON,keep,User-reviewed category correction for the merged salt view
+assistant commissioner of nyoma,assistant commissioner of nyoma,PERSON,keep,User-reviewed category correction for the Rupshu-Tso Kar view
+pastoral and forest products for goods required by the pastoralists and peasants,pastoral and forest products for goods required by the pastoralists and peasants,COMMODITY,keep,User-reviewed category correction for the Rupshu-Tso Kar view
+tibetan government,tibetan government,CONCEPT,keep,User-reviewed category correction for the Rupshu-Tso Kar view
+wool of the pastoralists,wool of the pastoralists,COMMODITY,keep,User-reviewed category correction for the Rupshu-Tso Kar view
+lhagong monastery,lhagong monastery,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups
+monasteries,monasteries,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups
+monastery of 'l'ashi lhunpo,monastery of 'l'ashi lhunpo,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups
+until the re-establishment of the tibetan monasteries in india,until the re-establishment of the tibetan monasteries in india,GROUP,keep,User instruction on 2026-12-19: all monasteries are Groups

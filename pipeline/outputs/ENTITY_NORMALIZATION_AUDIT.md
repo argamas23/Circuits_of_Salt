@@ -2,7 +2,7 @@
 
 Every one of the 1436 pre-stage entity labels and all 1362 emitted node labels are listed in `entity_inventory.csv`.
 
-Inventory decisions (including labels no longer emitted): {'merge': 86, 'split': 18, 'keep': 60, 'review': 233, 'no_alias_candidate': 1069}.
+Inventory decisions (including labels no longer emitted): {'merge': 86, 'split': 18, 'keep': 74, 'review': 231, 'no_alias_candidate': 1057}.
 
 `node_inventory_before_full_audit.csv` preserves the 1,429-node graph inspected after the missed grain aliases were reported. `entity_normalization_rules.csv` is the reviewed rule table: aliases, canonical types, explicit distinctions and unresolved referents. `entity_normalization_review.csv` contains all flagged entities across all five types, with candidate labels and available source contexts.
 

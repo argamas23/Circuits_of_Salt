@@ -241,7 +241,7 @@
   },
   {
     "entity": "assistant commissioner of nyoma",
-    "type": "GROUP",
+    "type": "PERSON",
     "circuit": "Social actors",
     "confidence": 0.8
   },
@@ -277,8 +277,8 @@
   },
   {
     "entity": "azem",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "PERSON",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -3709,8 +3709,8 @@
   },
   {
     "entity": "lhagong monastery",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -4225,8 +4225,8 @@
   },
   {
     "entity": "monastery of 'l'ashi lhunpo",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "GROUP",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -4819,8 +4819,8 @@
   },
   {
     "entity": "pastoral and forest products for goods required by the pastoralists and peasants",
-    "type": "GROUP",
-    "circuit": "Social actors",
+    "type": "COMMODITY",
+    "circuit": "Commodity circuits",
     "confidence": 1.0
   },
   {
@@ -5791,7 +5791,7 @@
   },
   {
     "entity": "shamma",
-    "type": "PERSON",
+    "type": "GROUP",
     "circuit": "Social actors",
     "confidence": 1.0
   },
@@ -6163,8 +6163,8 @@
   },
   {
     "entity": "suraj sen",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "PERSON",
+    "circuit": "Social actors",
     "confidence": 1.0
   },
   {
@@ -7009,7 +7009,7 @@
   },
   {
     "entity": "tibetan government",
-    "type": "GROUP",
+    "type": "CONCEPT",
     "circuit": "Political economy",
     "confidence": 1.0
   },
@@ -7549,8 +7549,8 @@
   },
   {
     "entity": "tsering samphel",
-    "type": "CONCEPT",
-    "circuit": "Conceptual context",
+    "type": "PERSON",
+    "circuit": "Social actors",
     "confidence": 0.8
   },
   {
@@ -8005,7 +8005,7 @@
   },
   {
     "entity": "wool of the pastoralists",
-    "type": "GROUP",
+    "type": "COMMODITY",
     "circuit": "Commodity circuits",
     "confidence": 0.8
   },

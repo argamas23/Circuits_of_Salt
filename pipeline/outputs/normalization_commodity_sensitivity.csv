@@ -78,6 +78,7 @@ validated,legacy,movements of goods from namche bazar across the nangpa la to ky
 validated,legacy,nine camels,1,1.0,0.0,0.00039682138018365084,True,141,141,0
 validated,legacy,pack-horses,2,2.0,0.0023952095808383233,0.0007605662154159204,True,141,142,1
 validated,legacy,pashm,4,5.0,0.005943017680985807,0.0013689390324107059,True,141,142,1
+validated,legacy,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003541738427565944,True,141,141,0
 validated,legacy,porcelain cups,1,1.0,0,0.0008539709649871904,False,141,141,0
 validated,legacy,provisions,2,2.0,0.0023952095808383233,0.0007907262436291626,True,141,142,1
 validated,legacy,punjab salt mines,1,1.0,0,0.0008539709649871904,False,141,141,0
@@ -216,6 +217,7 @@ validated,aliases,mining and minerals,1,1.0,0.0,0.00036780890969595904,True,123,
 validated,aliases,mules,1,1.0,0,0.0008984725965858042,False,123,123,0
 validated,aliases,pack-horses,2,2.0,0.0024360535931790502,0.0007779222163063751,True,123,124,1
 validated,aliases,pashm,4,5.0,0.006034700810418558,0.0014133071353675476,True,123,124,1
+validated,aliases,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003586104270095424,True,123,123,0
 validated,aliases,porcelain cups,1,1.0,0,0.0008984725965858042,False,123,123,0
 validated,aliases,provisions,2,2.0,0.0024360535931790502,0.0008016798677925228,True,123,124,1
 validated,aliases,rib muscles of an old he-camel,1,1.0,0.0,0.0003927806284314471,True,123,123,0
@@ -338,6 +340,7 @@ validated,normalized,other basic necessities,1,1.0,0.0,0.00047231513638755826,Tr
 validated,normalized,other woolen goods,2,2.0,5.134793580248321e-06,0.0005222611724908135,True,115,115,0
 validated,normalized,pack-horses,2,2.0,0.002366863905325444,0.000766357490509677,True,115,116,1
 validated,normalized,pashm,4,5.0,0.005760383597021293,0.001402416143111867,True,115,116,1
+validated,normalized,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.00035259917918807,True,115,115,0
 validated,normalized,porcelain cups,1,1.0,0,0.0008984725965858042,False,115,115,0
 validated,normalized,provisions,3,3.0,0.01648363463707498,0.0011178097747160485,True,115,116,1
 validated,normalized,rib muscles of an old he-camel,1,1.0,0.0,0.00039110410643778965,True,115,115,0
@@ -455,6 +458,7 @@ validated,pooled_salt,other basic necessities,1,1.0,0.0,0.00047303040162047835,T
 validated,pooled_salt,other woolen goods,2,2.0,5.1592013670798744e-06,0.0005229942156104641,True,115,115,0
 validated,pooled_salt,pack-horses,2,2.0,0.002372479240806643,0.0007675028314773291,True,115,116,1
 validated,pooled_salt,pashm,4,5.0,0.005619434076957572,0.0014048103847885537,True,115,116,1
+validated,pooled_salt,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003528694809196256,True,115,115,0
 validated,pooled_salt,porcelain cups,1,1.0,0,0.0009000900090009,False,115,115,0
 validated,pooled_salt,provisions,3,3.0,0.016466503409027142,0.001119750200609472,True,115,116,1
 validated,pooled_salt,rib muscles of an old he-camel,1,1.0,0.0,0.0003917999587108471,True,115,115,0
@@ -594,6 +598,7 @@ validated_probable,legacy,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00036752
 validated_probable,legacy,pack-horses,2,2.0,0.002157497303128371,0.000678778170794172,True,163,164,1
 validated_probable,legacy,pashm,4,5.0,0.008517739547377896,0.0012493382456200013,True,163,164,1
 validated_probable,legacy,"pashm, or 'cashmere",1,1.0,0,0.0007564296520423601,False,163,163,0
+validated_probable,legacy,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003135059701986455,True,163,163,0
 validated_probable,legacy,porcelain cups,1,1.0,0,0.0007564296520423601,False,163,163,0
 validated_probable,legacy,provisions,2,2.0,0.002157497303128371,0.0007037682670158986,True,163,164,1
 validated_probable,legacy,punjab salt mines,1,1.0,0,0.0007564296520423601,False,163,163,0
@@ -670,6 +675,7 @@ validated_probable,legacy,wood,1,1.0,0,0.0007564296520423601,False,163,163,0
 validated_probable,legacy,"wood, milk, vegetables",1,1.0,0,0.0007564296520423601,False,163,163,0
 validated_probable,legacy,wooden tubes or buckets,1,1.0,0,0.0005080211432723976,False,163,163,0
 validated_probable,legacy,wool,10,10.0,0.03113177976218935,0.002238084826323589,True,163,163,0
+validated_probable,legacy,wool of the pastoralists,1,1.0,0,0.0007564296520423601,False,163,163,0
 validated_probable,legacy,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.00035347360745481435,True,163,163,0
 validated_probable,legacy,woolen blankets,1,1.0,0.0,0.00032017718170244036,True,163,163,0
 validated_probable,legacy,woolen goods,1,1.0,0.0,0.0003218645925172316,True,163,163,0
@@ -756,6 +762,7 @@ validated_probable,aliases,mules,1,1.0,0,0.0007987220447284345,False,139,139,0
 validated_probable,aliases,"ordinary goats, sheep, and cows",1,1.0,0.0,0.00037936392021704364,True,139,139,0
 validated_probable,aliases,pack-horses,2,2.0,0.002173913043478261,0.000696511241058863,True,139,140,1
 validated_probable,aliases,pashm,5,6.0,0.010673370063572427,0.0016066604971932898,True,139,141,2
+validated_probable,aliases,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003184293747542565,True,139,139,0
 validated_probable,aliases,porcelain cups,1,1.0,0,0.0007987220447284345,False,139,139,0
 validated_probable,aliases,provisions,2,2.0,0.002173913043478261,0.0007164756967461178,True,139,140,1
 validated_probable,aliases,raw wool,1,1.0,0.0,0.00034410566304342034,True,139,139,0
@@ -806,6 +813,7 @@ validated_probable,aliases,wood,2,2.0,0,0.0010369373914058105,False,139,140,1
 validated_probable,aliases,"wood, milk, vegetables",1,1.0,0,0.0007987220447284345,False,139,139,0
 validated_probable,aliases,wooden tubes or buckets,1,1.0,0,0.0005364248813147839,False,139,139,0
 validated_probable,aliases,wool,10,10.0,0.013502503475203854,0.00222944340659509,True,139,139,0
+validated_probable,aliases,wool of the pastoralists,1,1.0,0,0.0007987220447284345,False,139,139,0
 validated_probable,aliases,"wool, blankets, sweaters, mufflers, and other woolen goods",1,1.0,0.0,0.00036554466016667933,True,139,139,0
 validated_probable,aliases,woolen blankets,1,1.0,0.0,0.0003241570290810477,True,139,139,0
 validated_probable,aliases,woolen goods,1,1.0,0.0,0.00033273626970786035,True,139,139,0
@@ -896,6 +904,7 @@ validated_probable,normalized,other basic necessities,1,1.0,0.0,0.00037546084794
 validated_probable,normalized,other woolen goods,2,2.0,3.933210887531477e-06,0.0004685406010833898,True,131,131,0
 validated_probable,normalized,pack-horses,2,2.0,0.0021208907741251328,0.0006863101101848464,True,131,132,1
 validated_probable,normalized,pashm,5,6.0,0.010303346411453314,0.0015963019422103484,True,131,133,2
+validated_probable,normalized,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.00031336728221908897,True,131,131,0
 validated_probable,normalized,porcelain cups,1,1.0,0,0.0007993605115907274,False,131,131,0
 validated_probable,normalized,provisions,3,3.0,0.011756561150688844,0.0009921973565782697,True,131,132,1
 validated_probable,normalized,raw wool,1,1.0,0.0,0.00033722420573311046,True,131,131,0
@@ -944,6 +953,7 @@ validated_probable,normalized,wood,3,3.0,0.006353666416752786,0.0011876123864596
 validated_probable,normalized,wooden tubes or buckets,1,1.0,0,0.000538647715798082,False,131,131,0
 validated_probable,normalized,wooden wares,1,1.0,0.0,0.0003754608479439561,True,131,131,0
 validated_probable,normalized,wool,12,12.0,0.014359103293141644,0.0024995788945717965,True,131,131,0
+validated_probable,normalized,wool of the pastoralists,1,1.0,0,0.0007993605115907274,False,131,131,0
 validated_probable,normalized,woolen blankets,1,1.0,0.0,0.0003144803184827611,True,131,131,0
 validated_probable,normalized,woolen goods,1,1.0,0.0,0.00032928188770241955,True,131,131,0
 validated_probable,normalized,woollen cloth,1,1.0,0.0,0.0003441587545956352,True,131,131,0
@@ -1031,6 +1041,7 @@ validated_probable,pooled_salt,other basic necessities,1,1.0,0.0,0.0003759392464
 validated_probable,pooled_salt,other woolen goods,2,2.0,3.94995684837264e-06,0.0004690684959618306,True,131,131,0
 validated_probable,pooled_salt,pack-horses,2,2.0,0.0021253985122210413,0.0006871485851149936,True,131,132,1
 validated_probable,pooled_salt,pashm,5,6.0,0.010138306590588533,0.001598748627685332,True,131,133,2
+validated_probable,pooled_salt,pastoral and forest products for goods required by the pastoralists and peasants,1,1.0,0.0,0.0003135487318119521,True,131,131,0
 validated_probable,pooled_salt,porcelain cups,1,1.0,0,0.0008006405124099279,False,131,131,0
 validated_probable,pooled_salt,provisions,3,3.0,0.011607909880910547,0.00099369225404526,True,131,132,1
 validated_probable,pooled_salt,raw wool,1,1.0,0.0,0.0003386405910278404,True,131,131,0
@@ -1078,6 +1089,7 @@ validated_probable,pooled_salt,wood,3,3.0,0.0063671512876749495,0.00118949964200
 validated_probable,pooled_salt,wooden tubes or buckets,1,1.0,0,0.0005395102421644521,False,131,131,0
 validated_probable,pooled_salt,wooden wares,1,1.0,0.0,0.000375939246418275,True,131,131,0
 validated_probable,pooled_salt,wool,12,12.0,0.01194584167460318,0.002502882772991696,True,131,131,0
+validated_probable,pooled_salt,wool of the pastoralists,1,1.0,0,0.0008006405124099279,False,131,131,0
 validated_probable,pooled_salt,woolen blankets,1,1.0,0.0,0.0003147453128283271,True,131,131,0
 validated_probable,pooled_salt,woolen goods,1,1.0,0.0,0.0003298094775957504,True,131,131,0
 validated_probable,pooled_salt,woollen cloth,1,1.0,0.0,0.00034469615339199916,True,131,131,0

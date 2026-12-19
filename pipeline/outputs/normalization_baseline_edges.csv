@@ -30,10 +30,10 @@ arka-tagh,glens,controls,1.0,0.8,CONCEPT,CONCEPT,CentralAsia_Tibet_Vol1,"The nex
 arka-tagh,mountains,governs,1.0,0.7,CONCEPT,LOCATION,CentralAsia_Tibet_Vol1,"The spurs of the Arka-tagh lay like sphinxes looking towards the north, with their stony paws just hanging in the stream.",arka-tagh,mountains,Validated
 army,remote borders with tibet and china,governs,1.0,0.0,GROUP,LOCATION,Ladakh,,army,remote borders with tibet and china,Validated
 askot,ihli river,connects_to,1.0,0.9,CONCEPT,LOCATION,Himalayan_Gazatteer,"on the east lies the Ihli river, which separates it from Ncpbl.",askot,ihli river,Validated
-assistant commissioner of nyoma,agreement between kharnak and rupshu,governs,1.0,0.0,GROUP,CONCEPT,Rupshu,,assistant commissioner of nyoma,agreement between kharnak and rupshu,Probable
+assistant commissioner of nyoma,agreement between kharnak and rupshu,governs,1.0,0.0,PERSON,CONCEPT,Rupshu,,assistant commissioner of nyoma,agreement between kharnak and rupshu,Probable
 astor,irrigation,depends_on,1.0,0.8,LOCATION,CONCEPT,J&K_Gazatteer_1909,"Cultivation is carried on to an elevation of 9,000 feet. It depends entirely on irrigation by little channels known as KuL",astor,irrigation,Validated
 aydna,landholders,governs,1.0,0.9,CONCEPT,CONCEPT,Himalayan_Gazatteer,"The helid man of the khai or mahdl is the aaydna. Be is to keep the landholders contented, ...",aydna,landholders,Validated
-azem,tso kar,extracts_from,1.0,0.0,CONCEPT,LOCATION,Rupshu,,azem,salt from tso kar lake,Validated
+azem,tso kar,extracts_from,1.0,0.0,PERSON,LOCATION,Rupshu,,azem,salt from tso kar lake,Validated
 badri,road,connects_to,1.0,0.8,CONCEPT,LOCATION,British_Garhwal,The road to Badri never will be closed...,badri,road,Validated
 baltistan,astor,connects_to,1.0,0.9,LOCATION,LOCATION,J&K_Gazatteer_1909,"Several routes connect Baltistan with Kashmir, LadBkh, and Astor...",baltistan,astor,Validated
 baltistan,kashmir,connects_to,1.0,0.9,LOCATION,LOCATION,J&K_Gazatteer_1909,"Several routes connect Baltistan with Kashmir, LadBkh, and Astor...",baltistan,kashmir,Validated
@@ -236,7 +236,7 @@ cossacks,main strength,transports_via,1.0,0.8,GROUP,CONCEPT,CentralAsia_Tibet_Vo
 court of nepal,pargana assessment,governs,1.0,0.8,LOCATION,CONCEPT,British_Garhwal,"survcy a detailed account of ea-h pargana showing th, numb~rs, names, sizo and extcr~t of the villagzs was submitted for th2 approbation of the court of Nepal.",court of nepal,pargana assessment,Validated
 customs contractor,thakalis,licenses,1.0,0.8,CONCEPT,GROUP,Traders_in_Highland_Nepal,Anyone who makes one journey carrying salt is allowed to make two journeys carrying rice.,customs contractor,thakalis,Validated
 dal lake,cultivator,supplies,1.0,0.8,LOCATION,COMMODITY,J&K_Gazatteer_1909,"Around the demlb plot run little water-channels from the lake, so that moisture is always present ; and on the demb a great variety of crops is raised.",dal lake,cultivator,Validated
-dalai lama,tibetan government,governs,1.0,0.8,PERSON,GROUP,Memo_Relations_with_Tibet,The Dalai Lama has conceded to the Russian Government the right to have a Consular Officer in Tibet...,dalai lama,tibetan government,Validated
+dalai lama,tibetan government,governs,1.0,0.8,PERSON,CONCEPT,Memo_Relations_with_Tibet,The Dalai Lama has conceded to the Russian Government the right to have a Consular Officer in Tibet...,dalai lama,tibetan government,Validated
 dalai lama,tibetans,governs,1.0,0.8,PERSON,GROUP,Memo_Relations_with_Tibet,"and that they have been able to keep themselves together in a compact nation, acting in unfaltering obedience to the Dalai Lama...",dalai lama,tibetans,Validated
 dalai lama,russia,trades_with,1.0,0.8,PERSON,LOCATION,Memo_Relations_with_Tibet,"The offices and attributes of a Dalai Lama were more or less of a Buddhist pontiff, who was understood, even revered by the Buddhists, ol whom there was a very large number in the Russian Empire.",dalai lama,russia,Validated
 dangali khambas,chala,trades_with,1.0,0.8,GROUP,LOCATION,Traders_in_Highland_Nepal,"The sheep and cattle graze in the care of the owner, men go on further trading journeys to Taklakot and later also to Chala.",dangali khambas,chala,Validated
@@ -582,7 +582,7 @@ kirgui pavan,lopmen,negotiates_with,1.0,0.7,CONCEPT,CONCEPT,CentralAsia_Tibet_Vo
 kitamura,porcelain cups,trades_with,1.0,0.0,PERSON,COMMODITY,Salt_routes_and_barter_caravans_in_the_H,,kitamura,porcelain cups,Validated
 kizil-su,kashgar,connects_to,1.0,0.9,CONCEPT,CONCEPT,CentralAsia_Tibet_Vol1,Crossing the Kizil-su on the Way to Kashgar.,kizil-su,kashgar,Validated
 koncheh-daria,mountains,connects_to,1.0,0.8,CONCEPT,LOCATION,CentralAsia_Tibet_Vol1,"The only signs of animal life were a few timid deer, which made off the instant they were shot at. Gradually the ascent became more noticeable, though the ground at the same time grew more stony.",koncheh-daria,mountains,Validated
-korzok monastery,tsering samphel,supplies,1.0,0.0,GROUP,CONCEPT,Rupshu,,monasteries at korzok and thugje,tsering samphel,Missing
+korzok monastery,tsering samphel,supplies,1.0,0.0,GROUP,PERSON,Rupshu,,monasteries at korzok and thugje,tsering samphel,Missing
 kotdwara,gangee forest division,governs,1.0,0.75,CONCEPT,LOCATION,British_Garhwal,"The town is a busy scene during the winter months, for then the head quarters of' the office of the Gangee forest dvision is located on the other side of the river;",kotdwara,gangee forest division,Validated
 kotdwara,bhabar administration,trades_with,1.0,0.8,CONCEPT,CONCEPT,British_Garhwal,"Kot.dwara too is the head quarters of the Bhabar administration, and the superintendent of the government estate resides here.",kotdwara,bhabar administration,Validated
 kuen lun mountain,pang-ng lake,connects_to,1.0,0.9,LOCATION,LOCATION,Report_On_Tibet_1903,After crossing the Pang(-ng Lake the Ladak-T~bet Frontier takes a north-cast junction until it reaches the crest of the Kuen Lun mountains...,kuen lun mountain,pang-ng lake,Probable
@@ -631,7 +631,7 @@ lau-lan,chinese officials,disputes,1.0,0.9,CONCEPT,GROUP,CentralAsia_Tibet_Vol2,
 leh,"long, hard road from leh to yarkand",connects_to,1.0,0.8,LOCATION,LOCATION,J&K_Gazatteer_1909,"the long, hard road from Leh to Yarkand, I r, 15, 71, 86, loo.",leh,"long, hard road from leh to yarkand",Validated
 leh,route from leh to astor,connects_to,1.0,0.7,LOCATION,LOCATION,J&K_Gazatteer_1909,"the route from Leh to Astor, I r ;",leh,route from leh to astor,Validated
 lhaban authorities,tawang district,controls,1.0,0.8,GROUP,LOCATION,Report_On_Tibet_1903,The Lhaban authorities are said to have asserted their influence and the country is now governed in the recognized manner by Jongpons deputed from Lha~a.,lhaban authorities,tawang district,Probable
-lhagong monastery,salt,governs,1.0,0.8,CONCEPT,COMMODITY,Santiago_Lazcano,"The one from Lhagong (Lhaweng, Lawok) in Tsakalho administered the affairs of the salt trade.",lhagong monastery,salt trade,Validated
+lhagong monastery,salt,governs,1.0,0.8,GROUP,COMMODITY,Santiago_Lazcano,"The one from Lhagong (Lhaweng, Lawok) in Tsakalho administered the affairs of the salt trade.",lhagong monastery,salt trade,Validated
 lhasa,chang tang and tsaidam,connects_to,1.0,0.8,LOCATION,CONCEPT,Report_On_Tibet_1903,"the Chang Tang and Tsaidam, but since the great Muhammadan rehel- linll some !ears ago this rontc has fallco somewhat into d~suse",lhasa,chang tang and tsaidam,Validated
 lhasa,ta-tien-lu,connects_to,1.0,0.9,LOCATION,CONCEPT,Report_On_Tibet_1903,the road by Ta-tcien-lu.,lhasa,ta-tien-lu,Validated
 lhasa,yan-nan,connects_to,1.0,0.8,LOCATION,CONCEPT,Report_On_Tibet_1903,"I n Yan-nan the chief centres of Tibetan trade arcch the towns A trntse, Li-liiang, and Tali.",lhasa,yan-nan,Missing
@@ -914,16 +914,16 @@ shagdur,party,governs,1.0,0.7,CONCEPT,CONCEPT,CentralAsia_Tibet_Vol2,"Shagdur pl
 shagdur,rice and ice,supplies,1.0,0.8,CONCEPT,COMMODITY,CentralAsia_Tibet_Vol2,"Obtaining from Faisullah a small supply of rice and ice, Shagdur...",shagdur,rice and ice,Validated
 shagdur,mongols,trades_with,1.0,0.8,CONCEPT,GROUP,CentralAsia_Tibet_Vol2,"The first place we camped at was called Yiggdelik-tokai, on the left bank of the Charkhlik-su.",shagdur,mongols,Validated
 shagdur,cossacks,transports_via,1.0,0.5,CONCEPT,GROUP,CentralAsia_Tibet_Vol2,"The Buriats, like true soldiers, had obeyed orders. They knew that they were never to do anything without written or verbal orders from myself...",shagdur,cossacks,Validated
-shamma,barley,trades_with,1.0,0.0,PERSON,COMMODITY,Ladakh,,shamma,barley for salt,Missing
-shamma,chang-pa,trades_with,1.0,0.0,PERSON,GROUP,Ladakh,,shamma,rudok chang-pa,Validated
-shamma,chang-thang sheep's wool,trades_with,1.0,0.0,PERSON,COMMODITY,Ladakh,,shamma,chang-thang sheep's wool,Probable
-shamma,dried apricots,trades_with,1.0,0.0,PERSON,COMMODITY,Ladakh,,shamma,grain or dried apricots,Validated
-shamma,grain,trades_with,1.0,0.0,PERSON,COMMODITY,Ladakh,,shamma,grain or dried apricots,Validated
-shamma,in srinagar or leh,trades_with,1.0,0.0,PERSON,LOCATION,Ladakh,,shamma,in srinagar or leh,Probable
-shamma,leh area merchants,trades_with,1.0,0.0,PERSON,GROUP,Ladakh,,shamma,leh area merchants,Validated
-shamma,pashm,trades_with,1.0,0.0,PERSON,COMMODITY,Ladakh,,shamma,pashm,Validated
-shamma,rudok,trades_with,1.0,0.0,PERSON,LOCATION,Ladakh,,shamma,rudok chang-pa,Validated
-shamma,tibet baqals,trades_with,1.0,0.0,PERSON,GROUP,Ladakh,,shamma,tibet baqals,Validated
+shamma,barley,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,shamma,barley for salt,Missing
+shamma,chang-pa,trades_with,1.0,0.0,GROUP,GROUP,Ladakh,,shamma,rudok chang-pa,Validated
+shamma,chang-thang sheep's wool,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,shamma,chang-thang sheep's wool,Probable
+shamma,dried apricots,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,shamma,grain or dried apricots,Validated
+shamma,grain,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,shamma,grain or dried apricots,Validated
+shamma,in srinagar or leh,trades_with,1.0,0.0,GROUP,LOCATION,Ladakh,,shamma,in srinagar or leh,Probable
+shamma,leh area merchants,trades_with,1.0,0.0,GROUP,GROUP,Ladakh,,shamma,leh area merchants,Validated
+shamma,pashm,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,shamma,pashm,Validated
+shamma,rudok,trades_with,1.0,0.0,GROUP,LOCATION,Ladakh,,shamma,rudok chang-pa,Validated
+shamma,tibet baqals,trades_with,1.0,0.0,GROUP,GROUP,Ladakh,,shamma,tibet baqals,Validated
 shashkak,river,connects_to,1.0,0.8,CONCEPT,LOCATION,CentralAsia_Tibet_Vol1,"The place was inhabited by four shepherds and their families, who owned some two hundred sheep, in addition to goats and cattle. Besides that, they cultivated the ground, and grew maize and wheat, their fields being watered by an artificial canal led out of the river below Besh-koll.",shashkak,river,Validated
 sheep,caravans,depends_on,1.0,0.9,COMMODITY,CONCEPT,TransformationProcessesInNomadicPastoralism,"when wool and flocks were traded at a good price for grain, have seen their number decrease over the years to the benefit of goats",sheep,caravans,Validated
 sheep,"grain, salt, and borrr",transports_via,1.0,0.7,COMMODITY,COMMODITY,Himalayan_Gazatteer,"Sheep and goats serve as the means of transport for nearly the whole of the grain, salt, and borrr...",sheep,"grain, salt, and borrr",Validated
@@ -991,7 +991,7 @@ sherpas of khumbu,tibetan salt,trades_with,1.0,0.8,CONCEPT,COMMODITY,Traders_in_
 sherpas of lukla and chaurikharka,kathmandu,trades_with,1.0,0.8,CONCEPT,CONCEPT,Traders_in_Highland_Nepal,In the same season a consortium of Sherpas of Lukla and Chaurikharka chartered three flights to bring grain from Kathmandu.,sherpas of lukla and chaurikharka,kathmandu,Validated
 shigatse,gyantse,connects_to,1.0,0.7,CONCEPT,CONCEPT,Memo_Relations_with_Tibet,This market is said by Sarat Chandra Das to be inferior to Shigatse in importance and in the variety of articles for sale.,shigatse,gyantse,Validated
 shigatse,lhasa,connects_to,1.0,0.9,CONCEPT,LOCATION,Memo_Relations_with_Tibet,"A route leads through Nepal from Khatmandu to Ilirong in Tibet, and thence to Shigatse and Lhasa.",shigatse,lhasa,Validated
-shigatse,monastery of 'l'ashi lhunpo,controls,1.0,0.9,CONCEPT,CONCEPT,Report_On_Tibet_1903,"the residence of the Pellcheu Rinpoche, the second ecclesiastical dignitary of Tibet; and to the muth-west lies the ancient monastery of Sakya...",shigatse,monastery of 'l'ashi lhunpo,Validated
+shigatse,monastery of 'l'ashi lhunpo,controls,1.0,0.9,CONCEPT,GROUP,Report_On_Tibet_1903,"the residence of the Pellcheu Rinpoche, the second ecclesiastical dignitary of Tibet; and to the muth-west lies the ancient monastery of Sakya...",shigatse,monastery of 'l'ashi lhunpo,Validated
 shwa glen,mountains,depends_on,1.0,0.7,CONCEPT,LOCATION,CentralAsia_Tibet_Vol1,"After riding a short distance up the glen of Shwa on our right, we climbed the steep slope which overhung it.",shwa glen,mountains,Validated
 si-ning amban,tibetan tribes,controls,1.0,0.3,CONCEPT,GROUP,Report_On_Tibet_1903,"...under the control of the Si-ning Amban, or in the case of tribes near the borders of Se-chuan, under the Governor General of that province.",si-ning amban,tibetan tribes,Probable
 sikhs,sutlej valley,governs,1.0,0.0,GROUP,LOCATION,Becoming_India,,sikhs,sutlej valley,Validated
@@ -1020,9 +1020,9 @@ state economy,space in bhutan,governs,1.0,0.9,CONCEPT,LOCATION,Santiago_Lazcano,
 state officials,of the states,taxes,1.0,0.0,GROUP,LOCATION,Becoming_India,,state officials,of the states,Probable
 subba-fmnly of tukche,sherpas,trades_with,1.0,0.8,CONCEPT,CONCEPT,Traders_in_Highland_Nepal,"None of the Sherpa traders of Khumbu have attained such a position, and even the one outstanding family of Solu centred in Paphlu, though wealthier than any other Sherpa family, did not achieve a political dominance comparable to that of the subba-fmnly of Tukche.",subba-fmnly of tukche,sherpas,Missing
 suket state,state officials,governs,1.0,0.8,LOCATION,GROUP,Mandi_Gazatteer,The State of Suket is administered by a Rajah in person who exercises a complete authority over the various departments.,suket state,state officials,Probable
-suraj sen,kamla hill fort,controls,1.0,0.8,CONCEPT,CONCEPT,Mandi_Gazatteer,Suraj Sen built the celebrated hill fort of Kamla in 1625,suraj sen,kamla hill fort,Probable
-suraj sen,golel'la raja,negotiates_with,1.0,0.6,CONCEPT,PERSON,Mandi_Gazatteer,With the Golel'la Raja he was equally unsuccessful and the K Ilngra troops on two occasions sacked his capital.,suraj sen,golel'la raja,Validated
-suraj sen,revenue,supplies,1.0,0.7,CONCEPT,CONCEPT,Mandi_Gazatteer,The Kulu troops overran Mani and seized the Salt Mines of Guma and Drang which provided the greater portion of Mandi revenue.,suraj sen,revenue,Validated
+suraj sen,kamla hill fort,controls,1.0,0.8,PERSON,CONCEPT,Mandi_Gazatteer,Suraj Sen built the celebrated hill fort of Kamla in 1625,suraj sen,kamla hill fort,Probable
+suraj sen,golel'la raja,negotiates_with,1.0,0.6,PERSON,PERSON,Mandi_Gazatteer,With the Golel'la Raja he was equally unsuccessful and the K Ilngra troops on two occasions sacked his capital.,suraj sen,golel'la raja,Validated
+suraj sen,revenue,supplies,1.0,0.7,PERSON,CONCEPT,Mandi_Gazatteer,The Kulu troops overran Mani and seized the Salt Mines of Guma and Drang which provided the greater portion of Mandi revenue.,suraj sen,revenue,Validated
 "takayama, ryuzo",tibetans,supplies,1.0,0.8,CONCEPT,GROUP,Traders_in_Highland_Nepal,,"takayama, ryuzo",tibetans,Validated
 tanguts,tea,trades_with,1.0,0.8,CONCEPT,COMMODITY,CentralAsia_Tibet_Vol2,"They were on their way to ... the bazaars of Shigatse, where they would sell their tea.",tanguts,tea,Validated
 tarakot,trade with the bhotias,depends_on,1.0,0.9,LOCATION,GROUP,Traders_in_Highland_Nepal,We were dependent on trade with the Bhotias and had to work closely with them.,tarakot,trade with the bhotias,Validated
@@ -1234,7 +1234,7 @@ these mountain communities,cash,trades_with,1.0,0.0,GROUP,CONCEPT,Becoming_India
 these people,irrigation,depends_on,1.0,0.75,GROUP,CONCEPT,CentralAsia_Tibet_Vol1,they might easily have irrigated their fields by digging rivulets from the river...,these people,irrigation,Validated
 thousanns of mules,yarkand and ladakh,trades_with,1.0,0.8,COMMODITY,LOCATION,Mandi_Gazatteer,"They carry tobacco, tea, su!!'ar, coars(~ cloth and English-made piece-goods to Yarkand and on their I eturn bring ooarse woollen cloth and Cl!lrpetll, cAaras and spices from yarkand.",thousanns of mules,yarkand and ladakh,Validated
 thudam,tibet,trades_with,1.0,0.8,CONCEPT,LOCATION,Traders_in_Highland_Nepal,"Thudam people used to purchase wool in Tibet, and many ofthe women were engaged in spinning and weaving.",thudam,tibet,Validated
-thugje monastery,tsering samphel,supplies,1.0,0.0,GROUP,CONCEPT,Rupshu,,monasteries at korzok and thugje,tsering samphel,Missing
+thugje monastery,tsering samphel,supplies,1.0,0.0,GROUP,PERSON,Rupshu,,monasteries at korzok and thugje,tsering samphel,Missing
 tibet,dolpo and mugu,connects_to,1.0,0.85,LOCATION,LOCATION,Traders_in_Highland_Nepal,The modest level of trade established after the period of almost complete disruption in the years 1959-62 is likely to enable the people of such areas as Dolpo and Mugu to survive without the need for a drastic restructuring of their economy.,tibet,dolpo and mugu,Validated
 tibet,peoples from different areas of that great tibetosphere,connects_to,1.0,0.9,LOCATION,GROUP,Santiago_Lazcano,"The permanent connection with other peoples from different areas of that great Ti-betosphere maintained the social, cultural, linguistic and religious ties with them...",tibet,peoples from different areas of that great tibetosphere,Probable
 tibet,export of female yak,controls,1.0,0.9,LOCATION,CONCEPT,Traders_in_Highland_Nepal,The export of female yak from Tibet is forbidden.,tibet,export of female yak,Validated
@@ -1261,8 +1261,8 @@ tibet baqals,pashm,trades_with,1.0,0.0,GROUP,COMMODITY,Ladakh,,tibet baqals,pash
 tibetan authorities,bhotiyas,taxes,1.0,0.9,GROUP,GROUP,Himalayan_Gazatteer,The taxes paid by them to the foreign Government were formally recognised by their flindu rulers in both districts.,tibetan authorities,bhotiyas,Validated
 tibetan changpas,salt,transports_via,1.0,0.0,GROUP,COMMODITY,Rupshu,,tibetan changpas,salt,Validated
 tibetan dynasty,ladakh,governs,1.0,0.0,GROUP,LOCATION,Ladakh,,tibetan dynasty,ladakh,Validated
-tibetan government,bhotiyas,governs,1.0,0.9,GROUP,GROUP,Himalayan_Gazatteer,"It does not appear that this Government ever originates any inquiry into crimes or offences committed by the Bhotiyas elsewhere than in Hundes ; nor does it delegate any power, judicial or fiscal, to the Bhotiya village functionaries.",tibetan government,bhotiyas,Validated
-tibetan government,rupshu nomads,licenses,1.0,0.9,GROUP,GROUP,Santiago_Lazcano,Only in one case were those coming from across the border allowed to collect their own salt: the nomads of the Rupshu (western end of the Changthang Plateau entering Ladakh) had an agreement with the Tibetan government that allowed them to collect on Mimdum and Gyaltse lakes.,tibetan government,rupshu nomads,Probable
+tibetan government,bhotiyas,governs,1.0,0.9,CONCEPT,GROUP,Himalayan_Gazatteer,"It does not appear that this Government ever originates any inquiry into crimes or offences committed by the Bhotiyas elsewhere than in Hundes ; nor does it delegate any power, judicial or fiscal, to the Bhotiya village functionaries.",tibetan government,bhotiyas,Validated
+tibetan government,rupshu nomads,licenses,1.0,0.9,CONCEPT,GROUP,Santiago_Lazcano,Only in one case were those coming from across the border allowed to collect their own salt: the nomads of the Rupshu (western end of the Changthang Plateau entering Ladakh) had an agreement with the Tibetan government that allowed them to collect on Mimdum and Gyaltse lakes.,tibetan government,rupshu nomads,Probable
 tibetan government officials,offices held by laymen or monks,governs,1.0,0.8,GROUP,GROUP,Report_On_Tibet_1903,"Each rank is distinguished by a different *'button' after the Chinese fashion, but tliese buttons are worn only by lay-officials.",tibetan government officials,offices held by laymen or monks,Validated
 tibetan herdsmen,dolpo villagers,trades_with,1.0,0.8,GROUP,GROUP,Traders_in_Highland_Nepal,"Some of these Tibetan herdsmen came every autumn to the same Dolpo villages, bringing with them salt to barter for grain.",tibetan herdsmen,dolpo villagers,Validated
 tibetan herdspeople,foodgrains,supplies,1.0,0.0,GROUP,COMMODITY,Ladakh,,tibetan herdspeople,foodgrains,Validated
@@ -1350,7 +1350,7 @@ togdasin,islam bai,trades_with,1.0,0.8,CONCEPT,CONCEPT,CentralAsia_Tibet_Vol1,"H
 toktamet beg,robbers,disputes,1.0,0.9,CONCEPT,CONCEPT,CentralAsia_Tibet_Vol1,"One of them, who had a dram knife in his hand, threatened to kill Toktamem if he offered any resistance.",toktamet beg,robbers,Missing
 tonga,river,trades_with,1.0,0.8,CONCEPT,LOCATION,CentralAsia_Tibet_Vol2,"On the right was a precipice, dropping sheer into the river...",tonga,river,Validated
 tons,mandhaul forest,connects_to,1.0,0.9,CONCEPT,LOCATION,Himalayan_Gazatteer,To the werrt of the Tons is the Mandhaul f0rest.,tons,mandhaul forest,Validated
-trade,pastoral and forest products for goods required by the pastoralists and peasants,trades_with,1.0,0.0,CONCEPT,GROUP,Becoming_India,,trade,pastoral and forest products for goods required by the pastoralists and peasants,Validated
+trade,pastoral and forest products for goods required by the pastoralists and peasants,trades_with,1.0,0.0,CONCEPT,COMMODITY,Becoming_India,,trade,pastoral and forest products for goods required by the pastoralists and peasants,Validated
 traders,availability of a reasonable amount of cash,depends_on,1.0,0.85,GROUP,COMMODITY,Traders_in_Highland_Nepal,"A weekly market of the type now established at Namche Bazar depends for its operation on the availability of a reasonable amount of cash, and it would seem that in many parts of the northern borderlands the money in circulation is not sufficient to meet this condition.",traders,availability of a reasonable amount of cash,Validated
 traders,cash crops and pastoral goods,trades_with,1.0,0.0,GROUP,COMMODITY,Becoming_India,,traders,cash crops and pastoral goods,Validated
 traders,kamali zone,trades_with,1.0,0.9,GROUP,CONCEPT,Traders_in_Highland_Nepal,Traders of the Kamali Zone,traders,kamali zone,Validated
@@ -1436,7 +1436,7 @@ women,irrigation,depends_on,1.0,0.9,GROUP,CONCEPT,J&K_Gazatteer_1909,Cultivation
 women,freedom of action,governs,1.0,0.8,GROUP,CONCEPT,Traders_in_Highland_Nepal,"All those men who have undergone the initiation rite which entitles them to the wearing of the sacred thread (janai) observe strict dietary rules avoiding the eating of beef, pork, chicken and eggs and the drinking of all types of alcoholic beverages, and do not accept cooked food from the hands of anyone of a status other than that of Brahmans and Thakuris. There are equally rigid rules restricting the freedom of action of women.",women,freedom of action,Validated
 women,village boundaries,licenses,1.0,0.0,GROUP,LOCATION,Becoming_India,,women,village boundaries,Validated
 wool,labour,trades_with,1.0,0.0,COMMODITY,CONCEPT,Traders_in_Highland_Nepal,A man who had brought wool from Tibet and was anxious to process it quickly might call several women who already owed his household some labour because his wife or daughter had worked in their house.,wool,labour,Validated
-wool of the pastoralists,cash instead of cloth,trades_with,1.0,0.0,GROUP,COMMODITY,Becoming_India,,wool of the pastoralists,cash instead of cloth,Probable
+wool of the pastoralists,cash instead of cloth,trades_with,1.0,0.0,COMMODITY,COMMODITY,Becoming_India,,wool of the pastoralists,cash instead of cloth,Probable
 yak,top of the promontory,extracts_from,1.0,0.9,COMMODITY,CONCEPT,CentralAsia_Tibet_Vol2,"M'hen they reached the top, fifteen of them were unloaded, and brought back to fetch my boxes, tents and other baggage ; which they took right over to the next camp on the other side.",yaks,top of the promontory,Validated
 yak,butter,supplies,1.0,0.0,COMMODITY,COMMODITY,Ladakh,,yak,butter,Validated
 yak,hair,supplies,1.0,0.0,COMMODITY,COMMODITY,Ladakh,,yak,hair,Validated

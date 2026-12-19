@@ -147,6 +147,18 @@ labels are heuristic visual scores, not evidence verification. Components of siz
 two or less are hidden by default. Their directed arrows differ from the
 undirected projections used in analysis; see [data models](data-models.md).
 
+The Cytoscape Paper view selector unifies Salt layer and Salt + neighbours into
+one salt-neighbour presentation (`SALT_COMMODITY`). `applyFilters` selects the
+presentation mode rather than hiding other themes; `showPresentation` emphasizes
+the union of salt and its neighbours with the restored ranked Salt layer, or
+the existing `buildPaperView` Rupshu/Governance sets, over faded filtered context.
+The combined salt focus preserves every node/link from both original selections.
+`saltLayerSelectionType` keeps the original selection roles for Shamma and the
+monastery nodes when their user-reviewed display categories change; this does
+not override their stored types.
+Theme changes and reset restore prior presentation positions/styles. This is UI
+state; embedded graph payloads remain unchanged. Verified 2026-12-18 by Node checks.
+
 PNG export update verified: 2026-12-18. `exportPng` in the Cytoscape source and
 output copy calls `drawExportLegend`, decodes the graph PNG with `createImageBitmap`
 and draws both onto a browser canvas. Output dimensions exactly match the graph
