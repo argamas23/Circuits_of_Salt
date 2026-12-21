@@ -27,7 +27,7 @@ nomads of the lake area,salt,transports_via,Route/place circuits,1.0,0.8,6.4431,
 tichurong people,salt,trades_with,Commodity circuits,1.0,0.8,6.4431,GROUP,COMMODITY,TransHimalayan_Traders_Fisher,,"Tichurong people most commonly trade buckwheat and chinu millet for salt, ..."
 amdowa tribes,salt,supplies,Commodity circuits,1.0,0.8,6.3931,GROUP,COMMODITY,Santiago_Lazcano,,"In the past many Amdowa tribes had their salt station or tshwa sgo on the shores of Lake Wu yi tshwa mtsho (Lake Tsaka). There they burned bsang and sprinkled water from the lake skyward to venerate the 1,000 female deities believed inhab-"
 bhotias of panchsati and barthapale,salt,transports_via,Route/place circuits,1.0,0.8,6.3931,GROUP,COMMODITY,Traders_in_Highland_Nepal,,"Large numbers of sheep and goats belonging to Bhotias of Panchsati and Barthapale, some carrying salt and others going empty, were on their way to the winter grazing grounds in die middle-ranges."
-lhagong monastery,salt,governs,Political economy,1.0,0.8,6.3931,CONCEPT,COMMODITY,Santiago_Lazcano,,"The one from Lhagong (Lhaweng, Lawok) in Tsakalho administered the affairs of the salt trade."
+lhagong monastery,salt,governs,Political economy,1.0,0.8,6.3931,GROUP,COMMODITY,Santiago_Lazcano,,"The one from Lhagong (Lhaweng, Lawok) in Tsakalho administered the affairs of the salt trade."
 salt,grain-salt-rice circuit,trades_with,Commodity circuits,1.0,0.8,6.3931,COMMODITY,CONCEPT,TransHimalayan_Traders_Fisher,,Traded (see Grain-salt-rice circuit)
 rupshu,salt,extracts_from,Commodity circuits,2.0,0.0,4.9486,LOCATION,COMMODITY,Rupshu,missing_evidence,
 chang-pa,salt,extracts_from,Commodity circuits,2.0,0.0,4.8986,GROUP,COMMODITY,Ladakh|Rupshu,missing_evidence,

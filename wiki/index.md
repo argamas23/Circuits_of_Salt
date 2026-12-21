@@ -1,5 +1,12 @@
 # Project knowledge index
 
+
+Graph/abstract refresh: 2026-12-20. The complete local `make graph` sequence
+finished, including salt-specific reports; H13 is resolved. Current numerical
+findings and remaining source/figure caveats are linked in
+[decisions](decisions.md#abstract-verification-after-full-refresh-2026-12-20)
+and [health](documentation-health.md#h13-resolution-and-abstract-recheck-2026-12-20).
+
 Last verified: 2026-12-19 (all monasteries classified as Groups with selections retained, following salt-neighbour category corrections and actor merges; other sections retain their verification dates). Status: source-inspected working-tree snapshot; selected runtime checks are recorded in the log; general runtime
 and historical claims are not independently verified.
 
@@ -46,3 +53,15 @@ includes pre-existing uncommitted work; it is not a description of a clean relea
 
 Read the index, then the relevant page and its source links before answering.
 Use [documentation health](documentation-health.md) when evidence conflicts.
+
+
+Abstract deliverables refreshed: 2026-12-20. Verified numeric corrections are
+applied to HNR LaTeX/PDF and all abstract panel exports; H09 is resolved for
+those exports. See [applied corrections](decisions.md#abstract-and-figure-corrections-applied-2026-12-20)
+and [remaining caveats](documentation-health.md#h09-abstract-panel-resolution-2026-12-20).
+
+
+Circuits manuscript numerical audit: 2026-12-21. Fresh isolated network/salt
+runs agree with stored outputs; all manuscript tables and numerical findings
+were reconciled. See [audit decision](decisions.md#circuits-of-salt-manuscript-numerical-audit-2026-12-21)
+and [remaining scope limits](documentation-health.md#circuits-manuscript-audit-scope-2026-12-21).

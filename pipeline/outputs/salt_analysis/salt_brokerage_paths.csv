@@ -1,6 +1,6 @@
 view,source,source_type,target,target_type,path_length,path
 validated,abdall,PERSON,amdowa tribes,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> amdowa tribes
-validated,abdall,PERSON,azem,CONCEPT,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> tso kar -> azem
+validated,abdall,PERSON,azem,PERSON,7,abdall -> hunters -> meat -> dolpo -> salt -> men -> tso kar -> azem
 validated,abdall,PERSON,tso kar,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> men -> tso kar
 validated,abdall,PERSON,bathang,LOCATION,6,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang
 validated,abdall,PERSON,tsakalho,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang -> tsakalho
@@ -51,7 +51,7 @@ validated,abdall,PERSON,rupshu,LOCATION,5,abdall -> hunters -> meat -> dolpo -> 
 validated,abdall,PERSON,king prithvimalla,PERSON,7,abdall -> hunters -> meat -> dolpo -> salt -> traders -> kamali zone -> king prithvimalla
 validated,abdall,PERSON,kamali zone,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> traders -> kamali zone
 validated,abdall,PERSON,r*lnganga river,LOCATION,7,abdall -> hunters -> meat -> dolpo -> salt -> garhwal -> kumaon -> r*lnganga river
-validated,abdall,PERSON,lhagong monastery,CONCEPT,5,abdall -> hunters -> meat -> dolpo -> salt -> lhagong monastery
+validated,abdall,PERSON,lhagong monastery,GROUP,5,abdall -> hunters -> meat -> dolpo -> salt -> lhagong monastery
 validated,abdall,PERSON,local chetris,GROUP,7,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> rice -> local chetris
 validated,abdall,PERSON,rice,COMMODITY,6,abdall -> hunters -> meat -> dolpo -> salt -> rupshu -> rice
 validated,abdall,PERSON,long-distance caravans,CONCEPT,8,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> bathang -> tsakalho -> long-distance caravans
@@ -97,5 +97,5 @@ validated,abdall,PERSON,zanskaris,GROUP,5,abdall -> hunters -> meat -> dolpo -> 
 validated,abdall,PERSON,zhao erfeng,PERSON,5,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng
 validated,abdall,PERSON,tsakalho salt taxes,CONCEPT,6,abdall -> hunters -> meat -> dolpo -> salt -> zhao erfeng -> tsakalho salt taxes
 validated,hunters,CONCEPT,amdowa tribes,GROUP,4,hunters -> meat -> dolpo -> salt -> amdowa tribes
-validated,hunters,CONCEPT,azem,CONCEPT,6,hunters -> meat -> dolpo -> salt -> men -> tso kar -> azem
+validated,hunters,CONCEPT,azem,PERSON,6,hunters -> meat -> dolpo -> salt -> men -> tso kar -> azem
 validated,hunters,CONCEPT,tso kar,LOCATION,5,hunters -> meat -> dolpo -> salt -> men -> tso kar

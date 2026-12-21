@@ -535,3 +535,83 @@ Reconciled architecture, data models, modules, decisions, workflows, health and
 index. Wiki links/catalog/metadata, matching Cytoscape copies, whitespace and
 append-only log checks pass. Static figures and salt-specific reports remain
 stale (H09/H13); browser rendering was not repeated. No extraction or paid service ran.
+
+
+## [2026-12-20] query | Refresh graph and verify HNR abstract numbers
+
+At the user's request, ran the full [Makefile graph target](../Makefile): graph
+rebuild, evidence validation, normalization analysis, general-network analysis,
+full salt analysis and salt recall audit. No extraction/paid service ran.
+Read the 20 extraction datasets and counted 19 retained source IDs. Independently
+recomputed all six graph views, exact unweighted LCC betweenness rankings and
+salt-removal component counts; checked these against the refreshed reports.
+Current abstract corrections are recorded in
+[decisions](decisions.md#abstract-verification-after-full-refresh-2026-12-20).
+
+Updated decisions, workflows, modules, health and index; resolved H13 for this
+snapshot. H04/H09/U06/H10 remain open: separate corpus/citation reports and static
+figures were not refreshed, two mapped corpus texts remain unavailable, and
+historical relation semantics were not independently revalidated. The conference
+LaTeX/PDF was not edited. Checked local wiki links, append-only log history,
+current report consistency and whitespace; no new analysis code was introduced.
+
+
+## [2026-12-20] update | Apply verified abstract counts and regenerate figures
+
+At the user's request, applied the verified counts and qualifiers to the HNR
+abstract LaTeX, compiled PDF and named abstract PDF. Archived the previous input
+PDF. Clarified 20 processed datasets versus 19 retained sources, 1,508 cleaned
+records and 1,254 pipeline-Validated records, commodity-specific centrality
+leadership, fourth overall main-view rank, six tested views, unweighted LCC
+betweenness and removal 115 to 130 (+15).
+
+Executed both existing abstract figure builders. Input-hash assertions, all six
+standard removal comparisons and all 119 commodity-removal checks pass; the
+extended figure plots 20 nodes. Regenerated standard/extended charts, salt
+neighbourhood, composite and whole-network exports, supporting CSVs and captions.
+Updated HNR chart assets in PDF/SVG/PNG and switched LaTeX to vector PDF. Original
+node positions in the first graph are preserved.
+
+Verified three identical portrait A4 page sizes, one-inch page geometry, no
+abstract word splitting, no LaTeX warnings, corrected PDF text and +15 chart/CSV
+values, vector graph and chart, matching active abstract PDFs, local wiki links
+and append-only log preservation. Updated decisions, modules, workflows, health
+and index. H09 is resolved for abstract panels; unrelated documents/historical
+figures, corpus/citation reports and historical relation semantics remain outside
+this update. No pipeline implementation, extraction or paid service changed.
+
+
+## [2026-12-20] update | Remove requested removal-chart annotations
+
+Removed only the displayed selected-node subtitle and two footer notes from
+`build_extended_commodity_removal.main`; regenerated the Research/HNR chart
+PNG/SVG/PDFs and recompiled both active HNR abstract PDFs. Existing removal
+assertions pass; validation input and complete removal CSV hashes are unchanged.
+Checked absent annotations in vector exports and compiled page 3, retained +15
+and baseline 115, identical portrait page sizes, three pages, and no LaTeX
+warnings. Recorded the scope in decisions; calculation/source evidence and
+separate caption metadata were not changed. No full analysis or extraction reran.
+
+
+## [2026-12-21] query | Circuits of Salt full manuscript numerical audit
+
+- Read current graph, validation, normalization, co-occurrence and analysis code;
+  compared current source-extraction/configuration timestamps with the last graph build.
+- Re-ran `analyze_network.main` and `analyze_salt.main` into temporary directories;
+  all 19 CSV outputs match stored analyses after ignoring tied-row ordering.
+  Independently checked six commodity betweenness rankings, all selected commodity
+  metrics, category percentages, 30 empirical p-values, 973/56 topic counts,
+  20/19/17 dataset/source/mapping scopes and manuscript table values.
+- Updated external Circuits LaTeX/PDF, numerical audit and graph assets. Preserved
+  Figure 3's 74 foreground positions; rebuilt the current 16-node/19-link case
+  neighbourhood. Research code, graph data and stored reports/figures were unchanged.
+- Updated decisions, health and index with the durable findings. H03/H04 stale
+  Research writeups, H10 historical predicate concerns and U06 source mappings
+  remain unresolved. No extraction service or paid API was invoked.
+
+
+## [2026-12-21] correction | Circuits audit output-file count
+
+The preceding Circuits audit entry should read 18 fresh CSV outputs (3 network,
+15 salt), not 19. All 18 outputs agree with stored results after row-order
+normalization. The 19 contributing source IDs are a separate, correct count.

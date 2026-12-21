@@ -1,5 +1,13 @@
 # Workflows
 
+
+Full graph refresh verified: 2026-12-20. All six `make graph` stages completed,
+including the previously stale salt-specific analysis and recall audit. See
+[abstract verification](decisions.md#abstract-verification-after-full-refresh-2026-12-20)
+and [H13 resolution](documentation-health.md#h13-resolution-and-abstract-recheck-2026-12-20).
+No extraction, paid service, static figure or separate corpus/citation refresh ran.
+Earlier dated stale-report statements below are historical snapshots.
+
 Last verified: 2026-11-29. Status: commands traced through source; no data-changing
 commands, service requests or figure generation executed for wiki integration.
 
@@ -240,3 +248,14 @@ These checks cover selected logic only, not services, input completeness, browse
 behavior or historical validity. They were not run for this documentation change.
 
 Related: [decisions](decisions.md), [dependencies](dependencies.md), [index](index.md).
+
+
+## Abstract publication refresh, 2026-12-20
+
+Both `python3 figures/abstract_panels/build_abstract_figures.py` and
+`python3 figures/abstract_panels/build_extended_commodity_removal.py` completed
+after the full graph refresh. Their input-hash and removal-result assertions
+passed. Current HNR LaTeX and both active abstract PDFs use the verified numbers
+and regenerated vector chart; see [applied corrections](decisions.md#abstract-and-figure-corrections-applied-2026-12-20).
+The conference graph retains its recovered PNG node positions. No pipeline code,
+extraction, paid service, unrelated paper or historical snapshot was changed.

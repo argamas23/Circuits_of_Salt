@@ -10,7 +10,7 @@ Salt is the most structurally central commodity in the validated graph, but the 
 
 In the validated graph, salt has degree 41, strength 53.0, betweenness 0.1720899506336589, and PageRank 0.013631840097071591.
 
-In stricter views it remains central: no-CONCEPT degree 35 with betweenness 0.2988556395741537; trade-only degree 33 with betweenness 0.29155036843953464.
+In stricter views it remains central: no-CONCEPT degree 36 with betweenness 0.30451076060853827; trade-only degree 33 with betweenness 0.29155036843953464.
 
 ## Removal And Null Model
 
@@ -28,7 +28,7 @@ The strongest degree/strength-matched all-node comparison is sherpas (GROUP), wi
 
 Salt's validated Louvain community has median size 89.5, with participation 0.6513979773944081.
 
-The most common shortest-path class through salt is CONCEPT--GROUP, with 14829 pair paths.
+The most common shortest-path class through salt is CONCEPT--GROUP, with 15045 pair paths.
 
 Interpretation: salt works best as a brokerage claim: it connects commodity, place, and actor relations inside the extracted graph.
 

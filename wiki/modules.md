@@ -1,5 +1,13 @@
 # Modules and source map
 
+
+Full graph refresh verified: 2026-12-20. All six `make graph` stages completed,
+including the previously stale salt-specific analysis and recall audit. See
+[abstract verification](decisions.md#abstract-verification-after-full-refresh-2026-12-20)
+and [H13 resolution](documentation-health.md#h13-resolution-and-abstract-recheck-2026-12-20).
+No extraction, paid service, static figure or separate corpus/citation refresh ran.
+Earlier dated stale-report statements below are historical snapshots.
+
 Last verified: 2026-11-29. Status: source-inspected; module execution not tested.
 
 All-monastery GROUP correction verified: 2026-12-19 by rebuild and four-viewer
@@ -104,3 +112,12 @@ material, not invoked by the present orchestrator. No first-party `.py` files
 were found outside the 18 pipeline and four figure modules listed above.
 
 Related: [dependencies](dependencies.md), [decisions](decisions.md), [index](index.md).
+
+
+## Figure-builder execution check, 2026-12-20
+
+The existing standard and extended abstract figure builders executed successfully
+against the refreshed graph, without implementation changes. Standard removal
+checks and all 119 commodity-removal assertions pass; the extended selection
+contains 20 plotted nodes. PNG/SVG/PDF exports and supporting CSV/caption files
+were refreshed. See [applied abstract corrections](decisions.md#abstract-and-figure-corrections-applied-2026-12-20).

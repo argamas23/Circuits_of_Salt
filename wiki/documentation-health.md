@@ -96,3 +96,55 @@ The later six type corrections retain the same 74-node/98-link selection via
 GROUP and the obsolete `RETAINED_CONTEXT_ENTITIES` exemption is removed. Browser
 rendering was not repeated for this membership correction; shared presentation
 and export behavior retain their earlier verification scope.
+
+
+## H13 resolution and abstract recheck, 2026-12-20
+
+Status: runtime-verified `make graph` completed, including the full salt analysis
+and final salt-recall audit. **H13 is resolved for this snapshot.** Earlier H13
+paragraphs describe the prior stale state and are retained as history.
+See [current abstract verification](decisions.md#abstract-verification-after-full-refresh-2026-12-20)
+for counts and independently recomputed rankings. Current salt-specific reports
+now reflect the reviewed category changes. H09 static figures, H04 separate
+corpus/citation reports, U06 source coverage and H10 predicate/source-attribution
+concerns remain unresolved. No historical assertions were repaired in this run.
+
+
+## H09 abstract-panel resolution, 2026-12-20
+
+Status: both abstract figure builders executed successfully against the refreshed
+validation and salt-analysis data. **H09 is resolved for the abstract_panels
+exports**: standard and extended removal charts, salt neighbourhood, composite
+and whole-network overview were regenerated in PNG/SVG/PDF, with supporting
+data and captions. The HNR abstract embeds the current +15 vector removal chart
+and uses the verified counts/ranking qualifiers. See
+[applied abstract corrections](decisions.md#abstract-and-figure-corrections-applied-2026-12-20).
+Prior H09 descriptions remain as historical snapshots. Unrelated old figures,
+H03 older tables/claim ledger, H04 corpus/citation reports, U06 source coverage
+and H10 historical predicate concerns are not resolved by these document edits.
+
+
+## Circuits manuscript audit scope, 2026-12-21
+
+Last verified: 2026-12-21. Status: manuscript numerical corrections runtime-verified;
+H03 legacy writeup tables and H04 separate corpus/citation reports remain stale.
+
+The [Circuits numerical audit](../../Conferences/HNR_2027/Circuits_of_Salt_default/RESEARCH_NUMBER_AUDIT.md)
+reconciles the manuscript with fresh analyses. It does not refresh the old
+[conference tables](../pipeline/outputs/research_writeup/CONFERENCE_TABLES.md),
+[claim ledger](../pipeline/outputs/research_writeup/CTR_CLAIM_GRAPH_LEDGER.md),
+corpus/citation reports, or Research figure originals. H10 and U05 concerns about
+predicate direction and historical attribution remain open; automated evidence
+categories are not a full historical verification. U06 remains open for two
+unresolved corpus source IDs. Source edition differences are stated explicitly
+rather than silently changing the supplied bibliography.
+
+The manuscript now states the empirical null's actual sampling scheme:
+100 draws with replacement from non-salt commodities, add-one upper-tail p=1/101
+for the five reported comparisons in each of six views. This does not establish
+that salt exceeds every commodity on every metric, nor every node type in
+brokerage. Salt's independently recomputed betweenness rank is first among
+commodities in all six views and fourth overall in the main Validated view.
+
+See [audit decision](decisions.md#circuits-of-salt-manuscript-numerical-audit-2026-12-21)
+for source links and the exact snapshot scope.

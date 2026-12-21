@@ -1,5 +1,5 @@
 removed,degree,baseline_components,components,increase,plotted
-salt,45,115,131,16,True
+salt,41,115,130,15,True
 grain,23,115,122,7,True
 camels,18,115,120,5,True
 yak,16,115,120,5,True
@@ -7,7 +7,7 @@ tea,10,115,120,5,True
 tibetan salt,14,115,119,4,False
 boat,8,115,119,4,True
 barley,6,115,118,3,True
-sheep,18,115,117,2,True
+sheep,17,115,117,2,True
 indian salt,7,115,117,2,False
 animals,5,115,117,2,True
 wood,3,115,117,2,False
@@ -83,6 +83,7 @@ mining and minerals,1,115,115,0,False
 mules,1,115,115,0,False
 oats,1,115,115,0,False
 other basic necessities,1,115,115,0,False
+pastoral and forest products for goods required by the pastoralists and peasants,1,115,115,0,False
 porcelain cups,1,115,115,0,False
 rib muscles of an old he-camel,1,115,115,0,False
 rice and ice,1,115,115,0,False

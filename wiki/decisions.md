@@ -126,3 +126,116 @@ every new dataset. Verify the underlying tables before saving a research synthes
 see [documentation health](documentation-health.md).
 
 Related: [workflows](workflows.md), [maintenance](maintenance.md), [index](index.md).
+
+
+## Abstract verification after full refresh, 2026-12-20
+
+Status: runtime-verified full `make graph` run; raw extraction and independent
+historical predicate verification were not rerun. This supersedes the older
+abstract-number snapshot above for current graph metrics.
+
+Twenty source-level `weighted_knowledge_graph.csv` extraction files were read;
+19 distinct source IDs remain in the cleaned graph. `No_Greenery_Rupshu` has
+an extraction file but contributes no retained cleaned relation record. The
+current [validation table](../pipeline/outputs/edge_validation.csv) contains
+1,508 cleaned directed relation records: 1,254 Validated, 139 Probable and
+115 Missing. These records differ from simple undirected graph links.
+
+The rebuilt [main validated projection](../pipeline/outputs/network_analysis/graph_diagnostics.csv)
+contains 1,113 nodes, 1,201 links and 115 components. Refreshed
+[salt removal](../pipeline/outputs/salt_analysis/salt_removal.csv) gives
+130 components after removing salt, an increase of 15. Independent in-memory
+recomputation agrees across all six views. Salt remains first among commodities
+in exact unweighted largest-component betweenness in all six views, but ranks
+fourth among all nodes in the main validated view (0.1720899506336589).
+The current no-CONCEPT view gives betweenness 0.30451076060853827 and removal
+83 to 95 components, superseding its previously stale salt-specific outputs.
+
+The abstract should qualify the commodity ranking, use current relation counts
+and 115 to 130 removal wording, and distinguish 20 processed datasets from 19
+retained graph sources. `Validated` remains an automatic or retained-reference
+pipeline category, not a new independent historical relation audit. Validator
+source alias checks find 17 of 19 current corpus texts; `Gutenberg_EBook` and
+`TransHimalayan_Traders_Fisher` remain unavailable under those mappings.
+H13 is resolved by the full salt refresh. Static figures and the separate
+corpus/citation reports were not regenerated; H09/H04 and source-attribution
+concerns remain open. No conference LaTeX, PDF or static figure was changed.
+
+
+## Abstract and figure corrections applied, 2026-12-20
+
+Status: runtime-verified figure regeneration and conference LaTeX compilation.
+The user requested applying the verified abstract corrections throughout its
+current deliverables. Updated the [HNR LaTeX](../../Conferences/HNR_2027/main.tex),
+[compiled abstract](../../Conferences/HNR_2027/main.pdf) and the named abstract PDF
+in that folder: 20 processed source datasets, 19 retained graph sources,
+1,508 cleaned records, 1,254 pipeline-Validated records, salt first among
+commodities across six tested views and fourth overall in the main validated
+view, and removal 115 to 130 components (+15). Betweenness wording now specifies
+unweighted largest-component paths. The previous input PDF is archived locally.
+
+Ran both existing figure builders: [standard panels](../figures/abstract_panels/build_abstract_figures.py)
+and [extended removal](../figures/abstract_panels/build_extended_commodity_removal.py).
+All five panel sets (PNG/SVG/PDF), supporting CSVs and captions now use the
+refreshed graph. Builder assertions check the six standard removals and all
+119 commodity removals; the extended display retains 20 selected commodities.
+Copied the extended chart and its caption/data into the HNR Images folder;
+LaTeX now embeds its vector PDF. The original-position graph is preserved.
+
+Checked extracted PDF text, chart +15 labels, plotted CSV values, three portrait
+A4 pages, unchanged one-inch page geometry, no abstract word splitting, vector
+graph/removal chart and a clean LaTeX build. H09 is resolved for these abstract
+panel exports; older unrelated figures, historical notes, separate corpus/
+citation reports and the full-length Research submission were not rewritten.
+
+
+## Chart annotation cleanup, 2026-12-20
+
+Status: runtime-verified. At the user's request, removed the selected-node/rice/
+blankets subtitle and both footer annotations from the extended commodity-removal
+figure builder. Regenerated Research and HNR PNG/SVG/PDF chart assets and both
+active HNR abstract PDFs. The title, baseline annotation, node labels, +15 salt
+bar, calculation, selection, complete CSV and separate explanatory caption remain
+unchanged. Existing builder assertions and input/data hashes pass; PDF/SVG text
+checks confirm the unwanted annotations are absent. The abstract remains three
+portrait A4 pages with unchanged page geometry and no LaTeX warnings.
+
+
+## Circuits of Salt manuscript numerical audit, 2026-12-21
+
+Last verified: 2026-12-21. Status: runtime-verified graph statistics and manuscript reconciliation; historical predicates are not independently verified.
+
+Fresh `analyze_network.main` and `analyze_salt.main` runs used the current
+[validation CSV](../pipeline/outputs/edge_validation.csv) with output directories
+under `/tmp`. All 18 CSV outputs agree with the stored analyses after ignoring
+row order (the top-degree removal table has tied-degree ordering differences).
+No extraction service, graph-data modification or application-code change was made.
+See the external manuscript's [numerical audit](../../Conferences/HNR_2027/Circuits_of_Salt_default/RESEARCH_NUMBER_AUDIT.md)
+and [measured values](../../Conferences/HNR_2027/Circuits_of_Salt_default/research_numbers.json).
+
+The current [topic inventory](../pipeline/unique_topics.txt) has 973 nonempty
+unique categories and [selection](../pipeline/selected_topics.txt) has 56,
+superseding the manuscript's 957/57. The 20 stored source-level extraction datasets
+supply 19 retained source IDs (No_Greenery_Rupshu supplies no retained records).
+Validator `load_corpus` resolves 17 of those IDs; Gutenberg_EBook and
+TransHimalayan_Traders_Fisher remain unresolved. A differently named copy of the
+former work exists, so mapping failure does not establish physical absence.
+
+The manuscript's three tables and numerical prose now use current values,
+including 1,508 relation records (1,254/139/115 evidence categories), 1,113 nodes,
+1,201 links, 115 components and an 846-node largest component in the main
+Validated projection. All six views, all seven original comparison commodities,
+20 community seeds and 100 null draws per view were checked. Table 1 distinguishes
+the local Himalayan Gazetteer original volume (1882) and reprint (1980), the
+separate 1973 bibliographic reprint, and Mandi's 1920 original/1996 local reprint.
+
+Figure 3 was reconciled in the manuscript only: current background, unchanged
+74 foreground positions and 98 selected identities (91 Validated, 3 Probable,
+4 Missing), with evidence categories disclosed. Figure 4 was rebuilt as a
+Validated induced neighbourhood of Rupshu, Tso Kar, Rupshu nomads and Kharnak:
+16 nodes, 19 undirected links from 20 relation records. The Research figure
+originals were not overwritten. Figures 1/2/5 match their Research assets;
+the timeline was compared with Singh et al. (2013), Figure 2, PDF page 4.
+
+Related: [health](documentation-health.md#circuits-manuscript-audit-scope-2026-12-21),
+[workflows](workflows.md), [data models](data-models.md).

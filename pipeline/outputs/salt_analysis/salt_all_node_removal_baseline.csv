@@ -9,8 +9,8 @@ validated,thakali traders and family,GROUP,top_degree,24,32.0,8.200000000000001,
 validated,grain,COMMODITY,top_degree,23,25.0,8.200000000000001,10.600000000000001,831,122,0.004183312678501944
 validated,government,GROUP,top_degree,22,22.0,8.200000000000001,10.600000000000001,823,130,0.006539868124908754
 validated,tarangpur,CONCEPT,top_degree,20,21.0,8.200000000000001,10.600000000000001,829,129,0.003950694561009105
-validated,kashmir,LOCATION,top_degree,19,19.0,8.200000000000001,10.600000000000001,826,129,0.005504832179643884
 validated,water,CONCEPT,top_degree,19,23.0,8.200000000000001,10.600000000000001,827,127,0.005194602852302846
+validated,kashmir,LOCATION,top_degree,19,19.0,8.200000000000001,10.600000000000001,826,129,0.005504832179643884
 validated,camels,COMMODITY,top_degree,18,23.0,8.200000000000001,10.600000000000001,840,120,0.0020918595612928748
 validated,sheep,COMMODITY,top_degree,17,19.0,8.200000000000001,10.600000000000001,843,117,0.001029232496527796
 validated,yak,COMMODITY,top_degree,16,18.0,8.200000000000001,10.600000000000001,833,120,0.0037164838299282993
@@ -19,8 +19,8 @@ validated_probable,tibet,LOCATION,top_degree,53,71.0,8.200000000000001,10.8,909,
 validated_probable,sherpas,GROUP,degree_strength_matched,41,50.0,8.200000000000001,10.8,904,162,0.01078282572794699
 validated_probable,salt,COMMODITY,top_degree,41,54.0,8.200000000000001,10.8,918,145,0.008476684705861104
 validated_probable,bhotias,GROUP,degree_strength_matched,36,48.0,8.200000000000001,10.8,930,144,0.006324126391442392
-validated_probable,river,LOCATION,top_degree,26,28.0,8.200000000000001,10.8,914,150,0.007975156251209758
 validated_probable,government,GROUP,top_degree,26,26.0,8.200000000000001,10.8,924,147,0.005712700365282611
+validated_probable,river,LOCATION,top_degree,26,28.0,8.200000000000001,10.8,914,150,0.007975156251209758
 validated_probable,thakali traders and family,GROUP,top_degree,24,32.0,8.200000000000001,10.8,936,138,0.0030360503574599074
 validated_probable,grain,COMMODITY,top_degree,23,25.0,8.200000000000001,10.8,934,137,0.0027073390865420266
 validated_probable,tarangpur,CONCEPT,top_degree,21,22.0,8.200000000000001,10.8,924,146,0.003986223429706823
@@ -29,36 +29,36 @@ validated_probable,water,CONCEPT,top_degree,19,23.0,8.200000000000001,10.8,925,1
 validated_probable,camels,COMMODITY,top_degree,18,23.0,8.200000000000001,10.8,938,136,0.0017584609066134127
 validated_probable,tarangpurians,GROUP,top_degree,17,20.0,8.200000000000001,10.8,935,139,0.0027308892788908967
 validated_probable,sheep,COMMODITY,top_degree,17,19.0,8.200000000000001,10.8,941,133,0.0008916779288810073
-validated_no_concept,tibetans,GROUP,degree_strength_matched,39,48.0,7.0,9.4,295,106,0.01984597496246436
-validated_no_concept,tibet,LOCATION,degree_strength_matched,37,53.0,7.0,9.4,303,99,0.017125283463765795
-validated_no_concept,salt,COMMODITY,top_degree,35,47.0,7.0,9.4,307,93,0.013521323352671491
-validated_no_concept,bhotias,GROUP,top_degree,23,30.0,7.0,9.4,317,89,0.007711903712802351
-validated_no_concept,grain,COMMODITY,top_degree,19,21.0,7.0,9.4,313,88,0.006773206065841364
-validated_no_concept,thakali traders and family,GROUP,top_degree,17,23.0,7.0,9.4,321,86,0.004288118993715312
-validated_no_concept,sherpas,GROUP,top_degree,17,25.0,7.0,9.4,312,94,0.00786998450939741
-validated_no_concept,government,GROUP,top_degree,14,14.0,7.0,9.4,314,91,0.006407723218163297
-validated_no_concept,sheep,COMMODITY,top_degree,12,14.0,7.0,9.4,325,82,0.0006067031806748641
-validated_no_concept,dolpo,LOCATION,top_degree,12,13.0,7.0,9.4,323,84,0.001906054790507719
-validated_no_concept,tibetan salt,COMMODITY,top_degree,11,15.0,7.0,9.4,322,85,0.002296430019931142
-validated_no_concept,tarangpurians,GROUP,top_degree,10,13.0,7.0,9.4,322,85,0.0022775025695910417
-validated_no_concept,yak,COMMODITY,top_degree,10,12.0,7.0,9.4,318,84,0.003421201810425642
-validated_no_concept,goats,COMMODITY,top_degree,10,10.0,7.0,9.4,325,82,0.0003985451803637935
-validated_no_concept,wool,COMMODITY,top_degree,10,10.0,7.0,9.4,325,82,0.0005221477493973087
-validated_probable_no_concept,tibetans,GROUP,degree_strength_matched,41,50.0,7.0,9.600000000000001,362,118,0.018642128002689065
-validated_probable_no_concept,tibet,LOCATION,degree_strength_matched,38,54.0,7.0,9.600000000000001,370,110,0.016477749096531727
-validated_probable_no_concept,salt,COMMODITY,top_degree,35,48.0,7.0,9.600000000000001,370,103,0.013752063852518634
-validated_probable_no_concept,bhotias,GROUP,top_degree,24,33.0,7.0,9.600000000000001,386,100,0.007783393492237625
-validated_probable_no_concept,sherpas,GROUP,top_degree,21,29.0,7.0,9.600000000000001,378,107,0.008759527590683602
-validated_probable_no_concept,grain,COMMODITY,top_degree,19,21.0,7.0,9.600000000000001,387,97,0.004576405283455917
-validated_probable_no_concept,thakali traders and family,GROUP,top_degree,17,23.0,7.0,9.600000000000001,392,95,0.003252268080129128
-validated_probable_no_concept,government,GROUP,top_degree,16,16.0,7.0,9.600000000000001,383,102,0.006320648070551771
-validated_probable_no_concept,dolpo,LOCATION,top_degree,13,14.0,7.0,9.600000000000001,392,95,0.0022127247106659004
-validated_probable_no_concept,sheep,COMMODITY,top_degree,12,14.0,7.0,9.600000000000001,395,92,0.0005031638796997723
-validated_probable_no_concept,tibetan salt,COMMODITY,top_degree,12,17.0,7.0,9.600000000000001,391,95,0.0024508654165665694
-validated_probable_no_concept,tarangpurians,GROUP,top_degree,11,14.0,7.0,9.600000000000001,391,96,0.002463086425493491
-validated_probable_no_concept,rupshu,LOCATION,top_degree,11,14.0,7.0,9.600000000000001,393,94,0.002137654793575805
-validated_probable_no_concept,yak,COMMODITY,top_degree,10,12.0,7.0,9.600000000000001,388,94,0.00304107067998452
-validated_probable_no_concept,goats,COMMODITY,top_degree,10,10.0,7.0,9.600000000000001,395,92,0.0003422078465761258
+validated_no_concept,tibetans,GROUP,degree_strength_matched,39,48.0,7.2,9.600000000000001,296,107,0.019741067777929944
+validated_no_concept,tibet,LOCATION,degree_strength_matched,37,53.0,7.2,9.600000000000001,304,100,0.016963259128797203
+validated_no_concept,salt,COMMODITY,top_degree,36,48.0,7.2,9.600000000000001,307,95,0.01402227632696057
+validated_no_concept,bhotias,GROUP,top_degree,22,29.0,7.2,9.600000000000001,318,90,0.007501191089507878
+validated_no_concept,grain,COMMODITY,top_degree,19,21.0,7.2,9.600000000000001,314,89,0.006706977449234333
+validated_no_concept,sherpas,GROUP,top_degree,17,25.0,7.2,9.600000000000001,313,95,0.007802437768862039
+validated_no_concept,thakali traders and family,GROUP,top_degree,17,23.0,7.2,9.600000000000001,322,87,0.004251935039878085
+validated_no_concept,government,GROUP,top_degree,14,14.0,7.2,9.600000000000001,315,92,0.006342231593624514
+validated_no_concept,sheep,COMMODITY,top_degree,12,14.0,7.2,9.600000000000001,326,83,0.0006005064269618415
+validated_no_concept,dolpo,LOCATION,top_degree,12,13.0,7.2,9.600000000000001,324,85,0.0018942599111039238
+validated_no_concept,tibetan salt,COMMODITY,top_degree,11,15.0,7.2,9.600000000000001,323,86,0.0022772329583817946
+validated_no_concept,tarangpurians,GROUP,top_degree,10,13.0,7.2,9.600000000000001,323,86,0.002258286834486603
+validated_no_concept,yak,COMMODITY,top_degree,10,12.0,7.2,9.600000000000001,319,85,0.003389075350264545
+validated_no_concept,goats,COMMODITY,top_degree,10,10.0,7.2,9.600000000000001,326,83,0.00039465274298164377
+validated_no_concept,wool,COMMODITY,top_degree,10,10.0,7.2,9.600000000000001,326,83,0.0005180280327146125
+validated_probable_no_concept,tibetans,GROUP,degree_strength_matched,41,50.0,7.2,9.8,363,119,0.018564011602357378
+validated_probable_no_concept,tibet,LOCATION,degree_strength_matched,38,54.0,7.2,9.8,371,111,0.016347644923244545
+validated_probable_no_concept,salt,COMMODITY,top_degree,36,49.0,7.2,9.8,370,105,0.014194334052364671
+validated_probable_no_concept,bhotias,GROUP,top_degree,23,32.0,7.2,9.8,387,101,0.007554205391571769
+validated_probable_no_concept,sherpas,GROUP,top_degree,21,29.0,7.2,9.8,379,108,0.008694441413970105
+validated_probable_no_concept,grain,COMMODITY,top_degree,19,21.0,7.2,9.8,388,98,0.004529635712039334
+validated_probable_no_concept,thakali traders and family,GROUP,top_degree,17,23.0,7.2,9.8,393,96,0.003230778772032719
+validated_probable_no_concept,government,GROUP,top_degree,16,16.0,7.2,9.8,384,103,0.006251673801750263
+validated_probable_no_concept,dolpo,LOCATION,top_degree,13,14.0,7.2,9.8,393,96,0.002201170964153426
+validated_probable_no_concept,sheep,COMMODITY,top_degree,12,14.0,7.2,9.8,396,93,0.0004980014322304716
+validated_probable_no_concept,tibetan salt,COMMODITY,top_degree,12,17.0,7.2,9.8,392,96,0.002433162444451256
+validated_probable_no_concept,tarangpurians,GROUP,top_degree,11,14.0,7.2,9.8,392,97,0.0024450474284762047
+validated_probable_no_concept,rupshu,LOCATION,top_degree,11,14.0,7.2,9.8,394,95,0.002207975661050257
+validated_probable_no_concept,yak,COMMODITY,top_degree,10,12.0,7.2,9.8,389,95,0.0030172289423792548
+validated_probable_no_concept,goats,COMMODITY,top_degree,10,10.0,7.2,9.8,396,93,0.0003385856403549242
 validated_trade_only,tibet,LOCATION,top_degree,36,53.0,6.6000000000000005,8.4,531,105,0.01205809562732002
 validated_trade_only,salt,COMMODITY,top_degree,33,42.0,6.6000000000000005,8.4,538,100,0.010583156620652442
 validated_trade_only,tibetans,GROUP,degree_strength_matched,30,34.0,6.6000000000000005,8.4,522,110,0.011625950278641967
@@ -67,8 +67,8 @@ validated_trade_only,bhotias,GROUP,top_degree,26,33.0,6.6000000000000005,8.4,539
 validated_trade_only,river,LOCATION,top_degree,24,26.0,6.6000000000000005,8.4,512,110,0.011790254353889945
 validated_trade_only,grain,COMMODITY,top_degree,23,25.0,6.6000000000000005,8.4,537,97,0.005303353353335233
 validated_trade_only,thakali traders and family,GROUP,top_degree,19,25.0,6.6000000000000005,8.4,545,94,0.003618316238402336
-validated_trade_only,camels,COMMODITY,top_degree,16,19.0,6.6000000000000005,8.4,543,96,0.003338394095292685
 validated_trade_only,water,CONCEPT,top_degree,16,20.0,6.6000000000000005,8.4,528,101,0.007091073005302484
+validated_trade_only,camels,COMMODITY,top_degree,16,19.0,6.6000000000000005,8.4,543,96,0.003338394095292685
 validated_trade_only,tarangpurians,GROUP,top_degree,15,18.0,6.6000000000000005,8.4,541,98,0.004152843169207124
 validated_trade_only,sheep,COMMODITY,top_degree,15,16.0,6.6000000000000005,8.4,548,91,0.0010966818600992162
 validated_trade_only,tarangpur,CONCEPT,top_degree,15,16.0,6.6000000000000005,8.4,538,101,0.0036448224785315397
@@ -82,10 +82,10 @@ validated_probable_trade_only,bhotias,GROUP,degree_strength_matched,27,36.0,6.60
 validated_probable_trade_only,river,LOCATION,top_degree,24,26.0,6.6000000000000005,8.6,573,126,0.009963312820794254
 validated_probable_trade_only,grain,COMMODITY,top_degree,23,25.0,6.6000000000000005,8.6,599,113,0.003349251891537383
 validated_probable_trade_only,thakali traders and family,GROUP,top_degree,19,25.0,6.6000000000000005,8.6,603,110,0.0028588731133101786
+validated_probable_trade_only,water,CONCEPT,top_degree,16,20.0,6.6000000000000005,8.6,585,118,0.006181597773049136
 validated_probable_trade_only,tarangpurians,GROUP,top_degree,16,19.0,6.6000000000000005,8.6,597,116,0.004043598473055771
 validated_probable_trade_only,camels,COMMODITY,top_degree,16,19.0,6.6000000000000005,8.6,600,113,0.002855228298354426
-validated_probable_trade_only,water,CONCEPT,top_degree,16,20.0,6.6000000000000005,8.6,585,118,0.006181597773049136
-validated_probable_trade_only,sheep,COMMODITY,top_degree,15,16.0,6.6000000000000005,8.6,605,108,0.000940649738752089
-validated_probable_trade_only,tibetan salt,COMMODITY,top_degree,15,20.0,6.6000000000000005,8.6,602,111,0.0020324440080412703
 validated_probable_trade_only,the river,LOCATION,top_degree,15,17.0,6.6000000000000005,8.6,593,118,0.003929466681595065
+validated_probable_trade_only,sheep,COMMODITY,top_degree,15,16.0,6.6000000000000005,8.6,605,108,0.000940649738752089
 validated_probable_trade_only,tarangpur,CONCEPT,top_degree,15,16.0,6.6000000000000005,8.6,595,118,0.0031700730600674604
+validated_probable_trade_only,tibetan salt,COMMODITY,top_degree,15,20.0,6.6000000000000005,8.6,602,111,0.0020324440080412703

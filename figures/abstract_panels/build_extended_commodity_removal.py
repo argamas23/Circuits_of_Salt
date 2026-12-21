@@ -47,11 +47,6 @@ def main():
     removal_panel(ax, plotted, baseline, "Commodity removal and network fragmentation")
     ax.set_title("Commodity removal and network fragmentation", loc="left",
                  fontsize=15, weight="bold", color=INK, pad=64)
-    ax.text(0, 1.085, f"{len(plotted)} selected nodes; {replacement_degrees} included",
-            transform=ax.transAxes, fontsize=10, color="#586570")
-    fig.text(.24, .068, "Selection uses degree before removal, not the fragmentation result.", fontsize=9)
-    fig.text(.24, .046, "Independent removal after audited normalization; the Tibetan and Indian salt groups remain separate.",
-             fontsize=8.5, color="#586570")
     save(fig, "commodity_removal_extended")
     with (OUT / "commodity_removal_all_nodes.csv").open("w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]))

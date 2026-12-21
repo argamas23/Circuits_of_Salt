@@ -30,7 +30,7 @@ validated,nomads of the lake area,GROUP,2,True
 validated,tichurong people,GROUP,2,True
 validated,amdowa tribes,GROUP,1,True
 validated,availability of a reasonable amount of cash,CONCEPT,1,False
-validated,azem,CONCEPT,1,False
+validated,azem,PERSON,1,False
 validated,bhairawa,CONCEPT,1,False
 validated,bhotias of panchsati and barthapale,GROUP,1,True
 validated,buddhist devotees,GROUP,1,False
@@ -49,7 +49,7 @@ validated,jumla and botechaur,LOCATION,1,True
 validated,kali gandaki valley,LOCATION,1,False
 validated,king prithvimalla,PERSON,1,False
 validated,kyaring tso and ngoring tso,CONCEPT,1,False
-validated,lhagong monastery,CONCEPT,1,True
+validated,lhagong monastery,GROUP,1,True
 validated,local chetris,GROUP,1,False
 validated,long-distance caravans,CONCEPT,1,False
 validated,mountains of sand,CONCEPT,1,False
@@ -133,7 +133,7 @@ validated_probable,karan traders,GROUP,1,False
 validated_probable,kazi amar singh thapa,PERSON,1,False
 validated_probable,king prithvimalla,PERSON,1,False
 validated_probable,kyaring tso and ngoring tso,CONCEPT,1,False
-validated_probable,lhagong monastery,CONCEPT,1,True
+validated_probable,lhagong monastery,GROUP,1,True
 validated_probable,long-distance caravans,CONCEPT,1,False
 validated_probable,merchants of kan-su and se-chuan,GROUP,1,False
 validated_probable,mountains of sand,CONCEPT,1,False
@@ -159,12 +159,14 @@ validated_probable,tsam tso lake,LOCATION,1,False
 validated_probable,wages,CONCEPT,1,False
 validated_probable,woolen blankets,COMMODITY,1,False
 validated_probable,woolen goods,COMMODITY,1,False
-validated_no_concept,salt,COMMODITY,35,False
+validated_no_concept,salt,COMMODITY,36,False
 validated_no_concept,thakali traders and family,GROUP,17,True
+validated_no_concept,wool,COMMODITY,10,False
 validated_no_concept,traders,GROUP,6,True
 validated_no_concept,tukuche,LOCATION,5,False
 validated_no_concept,livestock,COMMODITY,4,False
 validated_no_concept,goloks,GROUP,3,True
+validated_no_concept,ma bufang,PERSON,3,True
 validated_no_concept,newars,GROUP,3,True
 validated_no_concept,the lake,LOCATION,3,True
 validated_no_concept,baragaonlis,GROUP,2,False
@@ -172,6 +174,7 @@ validated_no_concept,bathang,LOCATION,2,False
 validated_no_concept,nomads of the lake area,GROUP,2,True
 validated_no_concept,tsakalho,LOCATION,2,False
 validated_no_concept,zhao erfeng,PERSON,2,True
+validated_no_concept,amdo,LOCATION,1,False
 validated_no_concept,amdowa tribes,GROUP,1,True
 validated_no_concept,bhotias of panchsati and barthapale,GROUP,1,True
 validated_no_concept,buddhist devotees,GROUP,1,False
@@ -181,6 +184,7 @@ validated_no_concept,highlanders,GROUP,1,False
 validated_no_concept,jang bahadur rana,PERSON,1,True
 validated_no_concept,jumla and botechaur,LOCATION,1,True
 validated_no_concept,kali gandaki valley,LOCATION,1,False
+validated_no_concept,lhagong monastery,GROUP,1,True
 validated_no_concept,people of dolpo,GROUP,1,False
 validated_no_concept,salter water,COMMODITY,1,False
 validated_no_concept,semi-luxuries like tea and rice,COMMODITY,1,True
@@ -193,33 +197,21 @@ validated_no_concept,tibetan wool,COMMODITY,1,False
 validated_no_concept,traders from northwestern sichuan,GROUP,1,False
 validated_no_concept,tsam tso lake,LOCATION,1,False
 validated_no_concept,woolen goods,COMMODITY,1,False
-validated_probable_no_concept,salt,COMMODITY,35,False
+validated_probable_no_concept,salt,COMMODITY,36,False
 validated_probable_no_concept,thakali traders and family,GROUP,17,True
-validated_probable_no_concept,sheep,COMMODITY,12,False
-validated_probable_no_concept,goats,COMMODITY,10,False
-validated_probable_no_concept,wool,COMMODITY,10,False
 validated_probable_no_concept,traders,GROUP,6,True
 validated_probable_no_concept,chang-pa,GROUP,5,True
 validated_probable_no_concept,livestock,COMMODITY,5,False
 validated_probable_no_concept,tukuche,LOCATION,5,False
 validated_probable_no_concept,goloks,GROUP,4,True
 validated_probable_no_concept,zanskaris,GROUP,4,True
-validated_probable_no_concept,blankets,COMMODITY,3,False
-validated_probable_no_concept,dolpo desa,LOCATION,3,False
-validated_probable_no_concept,ma bufang,PERSON,3,True
 validated_probable_no_concept,newars,GROUP,3,True
 validated_probable_no_concept,tibetan wool,COMMODITY,3,False
 validated_probable_no_concept,baragaonlis,GROUP,2,False
 validated_probable_no_concept,bathang,LOCATION,2,False
-validated_probable_no_concept,"grain, salt, and borrr",COMMODITY,2,False
-validated_probable_no_concept,mufflers,COMMODITY,2,False
 validated_probable_no_concept,nomads of the lake area,GROUP,2,True
-validated_probable_no_concept,other woolen goods,COMMODITY,2,False
-validated_probable_no_concept,shepherds,GROUP,2,True
-validated_probable_no_concept,sweaters,COMMODITY,2,False
 validated_probable_no_concept,tsakalho,LOCATION,2,False
 validated_probable_no_concept,zhao erfeng,PERSON,2,True
-validated_probable_no_concept,amdo,LOCATION,1,False
 validated_probable_no_concept,amdowa tribes,GROUP,1,True
 validated_probable_no_concept,bhotias of panchsati and barthapale,GROUP,1,True
 validated_probable_no_concept,buddhist devotees,GROUP,1,False
@@ -229,6 +221,7 @@ validated_probable_no_concept,highlanders,GROUP,1,False
 validated_probable_no_concept,jang bahadur rana,PERSON,1,True
 validated_probable_no_concept,jumla and botechaur,LOCATION,1,True
 validated_probable_no_concept,kali gandaki valley,LOCATION,1,False
+validated_probable_no_concept,lhagong monastery,GROUP,1,True
 validated_probable_no_concept,merchants of kan-su and se-chuan,GROUP,1,False
 validated_probable_no_concept,mugu traders,GROUP,1,False
 validated_probable_no_concept,people of dolpo,GROUP,1,False
@@ -267,7 +260,7 @@ validated_trade_only,the desert,LOCATION,2,True
 validated_trade_only,tichurong people,GROUP,2,True
 validated_trade_only,amdowa tribes,GROUP,1,True
 validated_trade_only,availability of a reasonable amount of cash,CONCEPT,1,False
-validated_trade_only,azem,CONCEPT,1,False
+validated_trade_only,azem,PERSON,1,False
 validated_trade_only,baggage animals,COMMODITY,1,False
 validated_trade_only,baragaon,LOCATION,1,False
 validated_trade_only,baskets to the owner's house,CONCEPT,1,False
